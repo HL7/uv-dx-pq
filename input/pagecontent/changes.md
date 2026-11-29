@@ -24,6 +24,10 @@ Adds PQI document maturity Types 1–4 and a Build section that shows how to pro
 - The Sakura Bloom examples include synthetic content for headings the mock-up does not cover, rebuilt figures and a fictitious US marketing authorization. They are labelled as synthetic test data from the ICH Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the HL7 FHIR PQI team. (FHIR-nnnnn)
 - Updated Home, Getting Started, General Principles & Design and Downloads for the maturity types. (FHIR-nnnnn)
 - Clarified that CompositionDrugPQ is the domain text-section building block. (FHIR-nnnnn)
+- Reworked the Domains tab for the maturity types: the overview matrix now follows vs-ctd-replaceable-pq at Type 4, the badges say what is structured (Structured, Narrative linked to structured, Structured only, Structured + narrative), and domains are numbered 1–14 in CTD group order with the menu in the same order. (FHIR-nnnnn)
+- Every domain page now follows one template: At a glance (CTD headings, Type 1 templates, profiles), In a PQI document (Type 1–4 behaviour and Type 3 textLink patterns), Resource model, Examples, Notes. Resource tables link straight to the profiles. (FHIR-nnnnn)
+- Reference standards (3.2.S.5 / 3.2.P.6) are listed under the Composition domain on the Type 4 build page, matching the Domains tab. (FHIR-nnnnn)
+- Removed "not yet published" placeholders and stale "section 1.2 Scope" references; fixed resource descriptions on the Identification, Composition and Organizations pages. (FHIR-nnnnn)
 - Added this Change Log. (FHIR-nnnnn)
 
 ### Version = 1.0.0

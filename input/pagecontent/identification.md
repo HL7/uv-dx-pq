@@ -1,144 +1,121 @@
-<!-- DOMAIN HEADER -->
-<div style="background:#f9fafb; border:1px solid #e5e7eb; border-left:4px solid #003087; border-radius:8px; padding:16px 20px; margin-bottom:24px;">
-  <div style="font-size:.72em; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#003087; margin-bottom:4px;">Domain 1</div>
-  <div style="font-weight:700; color:#111827; font-size:1.1em; margin-bottom:6px;">Identification</div>
-</div>
+{% include domain-header.html num="1" name="Identification" group="Product and substance" color="#1d4ed8" purpose="Nomenclature, structure, physicochemical properties and other identifying characteristics of the drug substance and drug product." %}
 
-Details about the drug substance and drug product nomenclature; structure; physicochemical properties; and manufacture.
+### At a glance
 
-### Product 
- 
-#### Drug Product
-<table>
-<tr><td><img src="identification_FHIR_resources.png" width="400"/></td></tr>
-</table>
+| | |
+|---|---|
+| **CTD headings, drug product** | 3.2.P.2.2 Drug Product<br/>3.2.P.2.5 Microbiological Attributes<br/>3.2.P.4.5 Excipients of Human or Animal Origin<br/>3.2.P.4.6 Novel Excipients |
+| **CTD headings, drug substance** | 3.2.S.1.1 Nomenclature<br/>3.2.S.1.2 Structure<br/>3.2.S.1.3 General Properties<br/>3.2.S.3.1 Elucidation of Structure and other Characteristics |
+| **Type 1 templates** | [3.2.P.2](Bundle-bundle-pqi-type1-template-3-2-p-2.html) · [3.2.P.4](Bundle-bundle-pqi-type1-template-3-2-p-4.html) · [3.2.S.1](Bundle-bundle-pqi-type1-template-3-2-s-1.html) · [3.2.S.3](Bundle-bundle-pqi-type1-template-3-2-s-3.html) |
+| **Main profiles** | [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) · [ManufacturedItemDefinition](StructureDefinition-ManufacturedItemDefinition-drug-pq.html) · [AdministrableProductDefinition](StructureDefinition-AdministrableProductDefinition-drug-pq.html) · [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) · [Substance](StructureDefinition-Substance-drug-pq.html) |
+| **PQI types** | Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="structured" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="mixed" %} |
 
-##### Resources
-<table>
-<tr><td>Composition</td><td>Narrative text section(s)</td></tr> 
-<tr><td>MedicinalProductDefinition</td><td>The drug product (Stelbat tablets, 20mg)</td></tr> 
-<tr><td>ManufacturedItemDefinition</td><td>Information about the physical packaged medication item, such as a tablet or capsule</td></tr> 
-<tr><td>Composition</td><td>Textual information about the product</td></tr> 
-</table>
+Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.html) (ICH M4Q(R1) headings).
 
-##### Examples
-**CTD section synthetic source data samples** (PDF):
+### In a PQI document
 
-- 3.2.P.2 Pharmaceutical Development
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.2_Drug_Product.pdf ">3.2.P.2.2 Drug Product</a>
+| Type | Badge | What happens to this domain | Guide |
+|---|---|---|---|
+| 1 | {% include type-badge.html kind="none" %} | The narrative and tables under 3.2.P.2.2, 3.2.P.2.5, 3.2.P.4.5, 3.2.P.4.6, 3.2.S.1.1, 3.2.S.1.2, 3.2.S.1.3, 3.2.S.3.1 are carried as authored in the Type 1 document, under coded headings. No domain resources. | [Build Type 1](build_type1.html) |
+| 2 | {% include type-badge.html kind="structured" %} | Adds the product master data to the product data section: MedicinalProductDefinition, ManufacturedItemDefinition, optionally AdministrableProductDefinition, and SubstanceDefinition for the drug substance and excipients. | [Build Type 2](build_type2.html) |
+| 3 | {% include type-badge.html kind="linked" %} | The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below). | [Build Type 3](build_type3.html) |
+| 4 | {% include type-badge.html kind="mixed" %} | 3.2.S.1.1&ndash;3.2.S.1.3 are replaceable (invariant <code>pqi-t4-gen</code>): their entries resolve to SubstanceDefinition. Pharmaceutical development (3.2.P.2), the excipient sections (3.2.P.4.5, 3.2.P.4.6) and 3.2.S.3.1 keep their narrative and follow the Type 3 rules. | [Build Type 4](build_type4.html) |
 
-**XML and JSON examples** of synthetic quality data:
-- Product Identification example: not yet published in this IG
+#### Type 3 textLink patterns
 
-**HTML presentation example** of synthetic quality data:
-- <a href="identification_rend_p1.html">Product Identification</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
+| Typical phrase in the narrative | Links to |
+|---|---|
+| &ldquo;Sakura Bloom 20 mg film-coated tablets&rdquo; | MedicinalProductDefinition |
+| &ldquo;a pink, round, biconvex film-coated tablet&rdquo; | ManufacturedItemDefinition |
+| &ldquo;molecular formula&rdquo;, &ldquo;melting point&rdquo;, &ldquo;freely soluble in water&rdquo; | SubstanceDefinition (structure, property) |
 
-#### Drug Product Microbiological Attributes
-<table>
-<tr><td><img src="microbial_attributes_resources.png" width="450"/></td></tr>
-</table>
+### Resource model
 
-##### Resources
+#### Drug product
 
-<table>
-<tr><td>MedicinalProductDefinition</td><td>The drug product (Stelbat tablets, 20mg)</td></tr> 
-<tr><td>Medication</td><td>Describes the batches of the product that underwent testing</td></tr>
-<tr><td>DiagnosticReport</td><td>Contains all rest results as a group and captures conclusions</td></tr> 
-<tr><td>Observation</td><td>The results of a specific test mentioned in the Observation Definition</td></tr> 
-</table>
+<img src="identification_FHIR_resources.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
 
-##### Examples
-**CTD section synthetic source data samples** (PDF):
+| Resource | Role in this domain |
+|---|---|
+| [Composition (the PQI document)](StructureDefinition-Composition-document-pq.html) | The narrative sections about the product |
+| [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) | The drug product |
+| [ManufacturedItemDefinition](StructureDefinition-ManufacturedItemDefinition-drug-pq.html) | Information about the physical packaged medication item, such as a tablet or capsule |
 
-- 3.2.P.2 Pharmaceutical Development
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.5_Microbiological_Attributes.pdf ">3.2.P.2.5 Microbiological Attributes</a>
+#### Drug product: microbiological attributes
 
-**XML and JSON examples** of synthetic quality data:
-- Product Microbiological Attributes Report example: not yet published in this IG
+<img src="microbial_attributes_resources.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
 
-**HTML presentation example** of synthetic quality data:
-- <a href="identification_rend_p2.html">Product Microbiological Attributes</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
+| Resource | Role in this domain |
+|---|---|
+| [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) | The drug product |
+| [Medication](StructureDefinition-Medication-batch-information-drug-pq.html) | Describes the batches of the product that underwent testing |
+| [DiagnosticReport](StructureDefinition-DiagnosticReport-analysis-drug-pq.html) | Contains all test results as a group and captures conclusions |
+| [Observation](StructureDefinition-Observation-test-result-drug-pq.html) | The results of a specific test mentioned in the ObservationDefinition |
 
-#### Drug Product Excipients
-<table>
-<tr><td><img src="product_excipients.png" width="600"/></td></tr>
-</table>
+#### Drug product: excipients
 
-##### Resources
-<table>
-<tr><td>MedicinalProductDefinition</td><td>The drug product (Stelbat tablets, 20mg)</td></tr> 
-<tr><td>Ingredient</td><td>The excipients that make up the drug product</td></tr> 
-<tr><td>Organization</td><td>The company that manufactures the excipients</td></tr> 
-<tr><td>Substance Definition</td><td>Chemical or biological details about substance(s) associated with the ingredient</td></tr> 
-</table>
+<img src="product_excipients.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
 
-##### Examples
-**CTD section synthetic source data samples** (PDF):
+| Resource | Role in this domain |
+|---|---|
+| [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) | The drug product |
+| [Ingredient](StructureDefinition-Ingredient-drug-pq.html) | The excipients that make up the drug product |
+| [Organization](StructureDefinition-Organization-drug-pq.html) | The company that manufactures the excipients |
+| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | Chemical or biological details about substance(s) associated with the ingredient |
 
-- 3.2.P.4 Control of Excipients
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.4.5_Excipients_of_Human_or_Animal_Origin.pdf ">3.2.P.4.5 Excipients of Human or Animal Origin</a>
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.4.6_Novel_Excipients.pdf ">3.2.P.4.6 Novel Excipients</a>
+#### Drug substance: general properties
 
-**XML and JSON examples** of synthetic quality data:
-- Product Excipients example: not yet published in this IG
+<img src="general_properties_substance.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
 
-**HTML presentation example** of synthetic quality data:
-- <a href="identification_rend_p3.html">Product Excipients</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
+| Resource | Role in this domain |
+|---|---|
+| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | Properties of the substance |
 
-### Substance
+#### Drug substance: elucidation of structure
 
-#### Drug Substance General Properties
-<table>
-<tr><td><img src="general_properties_substance.png" width="350"/></td></tr>
-</table>
+<img src="substance_characterization_resources.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
 
-##### Resources
-<table>
-<tr><td>Substance Definition</td><td>Properties of the substance</td></tr> 
-</table>
+| Resource | Role in this domain |
+|---|---|
+| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | The substance being characterized |
+| [Substance](StructureDefinition-Substance-drug-pq.html) | Identifying information about an actual batch of substance (an instance) |
+| [PlanDefinition](StructureDefinition-PlanDefinition-drug-pq.html) | Describes the tests for the characterization |
+| [ObservationDefinition](StructureDefinition-ObservationDefinition-test-method-drug-pq.html) | Each characterisation test and its acceptance criteria |
+| [Observation](StructureDefinition-Observation-test-result-drug-pq.html) | The results of a specific test mentioned in the ObservationDefinition |
+| [DiagnosticReport](StructureDefinition-DiagnosticReport-analysis-drug-pq.html) | Contains all test results as a group and captures conclusions |
+| [Organization](StructureDefinition-Organization-drug-pq.html) | The company/site that performed the testing or manufacturing |
 
-##### Examples
-**CTD section synthetic source data samples** (PDF):
+### Examples
 
-- 3.2.S.1 General Information
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.1.3_General_Properties.pdf">3.2.S.1.3 General Properties</a>
+**Sakura Bloom** (synthetic, ICH M4Q(R2) mock-up):
 
-**XML and JSON examples** of synthetic quality data:
-- Substance General Properties example XML
-- Substance General Properties example XML
+- Product data section of the 3.2.P.3 and 3.2.P.7 documents: [Type 2](Bundle-bundle-document-collection-pq-sakura-bloom-type2.html) · [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 
-**HTML presentation example** of synthetic quality data:
-- <a href="identification_rend_s2.html">Substance General Properties</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
+**Type 1 templates** (blank, to load into authoring tools): [3.2.P.2](Bundle-bundle-pqi-type1-template-3-2-p-2.html) · [3.2.P.4](Bundle-bundle-pqi-type1-template-3-2-p-4.html) · [3.2.S.1](Bundle-bundle-pqi-type1-template-3-2-s-1.html) · [3.2.S.3](Bundle-bundle-pqi-type1-template-3-2-s-3.html)
 
+**Synthetic source documents** (PDF):
 
-#### Drug Substance: Elucidation of Structure
-<table>
-<tr><td><img src="substance_characterization_resources.png" width="700"/></td></tr>
-</table>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.2_Drug_Product.pdf">3.2.P.2.2 Drug Product</a>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.5_Microbiological_Attributes.pdf">3.2.P.2.5 Microbiological Attributes</a>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.4.5_Excipients_of_Human_or_Animal_Origin.pdf">3.2.P.4.5 Excipients of Human or Animal Origin</a>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.4.6_Novel_Excipients.pdf">3.2.P.4.6 Novel Excipients</a>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.1.3_General_Properties.pdf">3.2.S.1.3 General Properties</a>
+- <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.3.1_Elucidation_of_Structure_and_Other_Characteristics.pdf">3.2.S.3.1 Elucidation of Structure and Other Characteristics</a>
 
-##### Resources
-<table>
-<tr><td>SubstanceDefinition</td><td>The substance being characterized</td></tr> 
-<tr><td>Substance</td><td>Identifying information about an actual batch of substance (an instance)</td></tr> 
-<tr><td>PlanDefinition</td><td>Describes the tests for the characterization</td></tr> 
-<tr><td>ObservationDefinition</td><td>Each individual stability test and their acceptance criteria</td></tr> 
-<tr><td>Observation</td><td>The results of a specific test mentioned in the ObservationDefinition</td></tr> 
-<tr><td>DiagnosticReport</td><td>Contains all rest results as a group and captures conclusions</td></tr> 
-<tr><td>Organization</td><td>(not illustrated above): The company/site that performed the testing or manufacturing</td></tr> 
-</table>
+**HTML renderings** of structured data. These still use the earlier synthetic product and will be replaced with Sakura Bloom renderings:
 
-##### Examples
-**CTD section synthetic source data samples** (PDF):
+- <a href="identification_rend_p1.html">Drug product</a>
+- <a href="identification_rend_p2.html">Drug product: microbiological attributes</a>
+- <a href="identification_rend_p3.html">Drug product: excipients</a>
+- <a href="identification_rend_s2.html">Drug substance: general properties</a>
+- <a href="identification_rend_s1.html">Drug substance: elucidation of structure</a>
 
-- 3.2.S.3 Characterisation
-  - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.3.1_Elucidation_of_Structure_and_Other_Characteristics.pdf">3.2.S.3.1 Elucidation of Structure and Other Characteristics</a>
+### Notes
 
-**XML and JSON examples** of synthetic quality data:
-- Substance Characterisation example XML
-- Substance Characterisation example XML
+- Reference standards (3.2.S.5 / 3.2.P.6) are part of the <a href="composition.html">Composition</a> domain.
 
-**HTML presentation example** of synthetic quality data:
-- <a href="identification_rend_s1.html">Substance Characterisation: Elucidation of Structure</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
+### Profiles
 
-### Profiles 
-See [Artifacts Index: Identification](artifacts.html#identification)
+All artifacts for this domain: [Artifacts index: Identification](artifacts.html#identification)
+
+<p style="font-size:.82em; color:#6b7280; margin-top:28px; border-top:1px solid #e5e7eb; padding-top:10px;">All examples on this page are synthetic. Their data comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the HL7 FHIR PQI team.</p>

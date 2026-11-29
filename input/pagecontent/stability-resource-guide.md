@@ -1,12 +1,12 @@
 <!-- DOMAIN HEADER -->
 <div style="margin-bottom:32px;">
-  <div style="font-size:.72em; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#2563eb; margin-bottom:4px;">Domain 12 • Station 2</div>
+  <div style="font-size:.72em; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#2563eb; margin-bottom:4px;">Domain 14 • Stability resource guide</div>
   <h2 style="font-size:1.7em; font-weight:800; color:#111827; margin-bottom:10px; margin-top:0;">Resource Fabrication Guide</h2>
   <p style="font-size:.95em; color:#6b7280; line-height:1.6; max-width:800px;">
     This guide details how to map source data from your LIMS, QMS, and ERP systems into the core FHIR resources required for the Stability Study Bundle. 
     Follow these recipes to ensure your instances pass profile validation.
   </p>
-  <a href="stability.html" style="display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:.85em; font-weight:600; color:#2563eb; text-decoration:none; background:#eff6ff; padding:6px 12px; border-radius:6px;">&larr; Back to Pipeline Overview</a>
+  <a href="stability.html" style="display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:.85em; font-weight:600; color:#2563eb; text-decoration:none; background:#eff6ff; padding:6px 12px; border-radius:6px;">&larr; Back to Stability Study</a>
 </div>
 
 <hr style="border:none; border-top:1px solid #e5e7eb; margin:0 0 32px;"/>

@@ -47,50 +47,6 @@ pages:
       title: "Regional: Health Canada CPID-CE and CPID-B"
   domains.md:
     title: Domains Overview
-    anal_proc.md:
-      title: Analytical Procedures
-      anal_proc_rend_p.md:
-        title: "Analytical Procedures: synthetic data rendering - drug product"
-      anal_proc_rend_s.md:
-        title: "Analytical Procedures: synthetic data rendering - drug substance"
-    batch_anal.md:
-      title: Batch Analysis
-      batch_anal_rend_p.md:
-        title: "Batch Analysis: synthetic data rendering - drug product"
-      batch_anal_rend_s.md:
-        title: "Batch Analysis: synthetic data rendering - drug substance"
-    batch_formula.md:
-      title: Batch Formula
-      batch_formula_rend_p.md:
-        title: "Batch Formula: synthetic data rendering - drug product"
-    batch_info.md:
-      title: Batch/Lot Information
-      batch_info_rend_p.md:
-        title: "Batch/Lot Information: synthetic data rendering - drug product"
-      batch_info_rend_s.md:
-        title: "Batch/Lot Information: synthetic data rendering - drug substance"
-    compatibility.md:
-      title: Compatibility
-      compatibility_rend_p.md:
-        title: "Compatibility: synthetic data rendering - drug product"
-    composition.md:
-      title: Composition
-      composition_rend_p.md:
-        title: "Composition: synthetic data rendering - drug product"
-      composition_rend_s.md:
-        title: "Composition: synthetic data rendering - drug substance"
-    container.md:
-      title: Container Closure System
-      container_rend_p.md:
-        title: "Container Closure System: synthetic data rendering - drug product"
-      container_rend_s.md:
-        title: "Container Closure System: synthetic data rendering - drug substance"
-    drug_specification.md:
-      title: Drug Specification
-      drug_specification_rend_p.md:
-        title: "Drug Specification: synthetic data rendering - drug product"
-      drug_specification_rend_s.md:
-        title: "Drug Specification: synthetic data rendering - drug substance"
     identification.md:
       title: Identification
       identification_rend_p1.md:
@@ -103,22 +59,36 @@ pages:
         title: "Identification: synthetic data rendering - drug substance general properties"
       identification_rend_s1.md:
         title: "Identification: synthetic data rendering - drug substance characterisation, elucidation of structure"
+    composition.md:
+      title: Composition
+      composition_rend_p.md:
+        title: "Composition: synthetic data rendering - drug product"
+      composition_rend_s.md:
+        title: "Composition: synthetic data rendering - drug substance"
     impurities.md:
       title: Impurities
       impurities_rend_p.md:
         title: "Impurities: synthetic data rendering - drug product"
       impurities_rend_s.md:
         title: "Impurities: synthetic data rendering - drug substance"
+    compatibility.md:
+      title: Compatibility
+      compatibility_rend_p.md:
+        title: "Compatibility: synthetic data rendering - drug product"
+    organizations.md:
+      title: Organizations
+      organizations_rend.md:
+        title: "Organizations: synthetic data rendering"
+    batch_formula.md:
+      title: Batch Formula
+      batch_formula_rend_p.md:
+        title: "Batch Formula: synthetic data rendering - drug product"
     mnf_process.md:
       title: Manufacturing Process
       mnf_process_rend_p.md:
         title: "Manufacturing Process: synthetic data rendering - drug product"
       mnf_process_rend_s.md:
         title: "Manufacturing Process: synthetic data rendering - drug substance"
-    organizations.md:
-      title: Organizations
-      organizations_rend.md:
-        title: "Organizations: synthetic data rendering"
     process_valid.md:
       title: Process Validation
       process_valid_rend_p.md:
@@ -127,6 +97,36 @@ pages:
         title: "Process Validation: synthetic data rendering - drug product, biologic"
       process_valid_rend_s.md:
         title: "Process Validation: synthetic data rendering - drug substance"
+    drug_specification.md:
+      title: Drug Specification
+      drug_specification_rend_p.md:
+        title: "Drug Specification: synthetic data rendering - drug product"
+      drug_specification_rend_s.md:
+        title: "Drug Specification: synthetic data rendering - drug substance"
+    anal_proc.md:
+      title: Analytical Procedures
+      anal_proc_rend_p.md:
+        title: "Analytical Procedures: synthetic data rendering - drug product"
+      anal_proc_rend_s.md:
+        title: "Analytical Procedures: synthetic data rendering - drug substance"
+    batch_info.md:
+      title: Batch/Lot Information
+      batch_info_rend_p.md:
+        title: "Batch/Lot Information: synthetic data rendering - drug product"
+      batch_info_rend_s.md:
+        title: "Batch/Lot Information: synthetic data rendering - drug substance"
+    batch_anal.md:
+      title: Batch Analysis
+      batch_anal_rend_p.md:
+        title: "Batch Analysis: synthetic data rendering - drug product"
+      batch_anal_rend_s.md:
+        title: "Batch Analysis: synthetic data rendering - drug substance"
+    container.md:
+      title: Container Closure System
+      container_rend_p.md:
+        title: "Container Closure System: synthetic data rendering - drug product"
+      container_rend_s.md:
+        title: "Container Closure System: synthetic data rendering - drug substance"
     stability.md:
       title: Stability Study
       stability-resource-guide.md:
@@ -156,19 +156,19 @@ menu:
     Health Canada CPID: build_cpid_ca.html
   Domains:
     Domains Overview: domains.html
-    Analytical Procedures: anal_proc.html
-    Batch Analysis: batch_anal.html
-    Batch Formula: batch_formula.html
-    Batch/Lot Information: batch_info.html
-    Compatibility: compatibility.html
-    Composition: composition.html
-    Container Closure System: container.html
-    Drug Specification: drug_specification.html
     Identification: identification.html
+    Composition: composition.html
     Impurities: impurities.html
-    Manufacturing Process: mnf_process.html
+    Compatibility: compatibility.html
     Organizations: organizations.html
+    Batch Formula: batch_formula.html
+    Manufacturing Process: mnf_process.html
     Process Validation: process_valid.html
+    Drug Specification: drug_specification.html
+    Analytical Procedures: anal_proc.html
+    Batch/Lot Information: batch_info.html
+    Batch Analysis: batch_anal.html
+    Container Closure System: container.html
     Stability Study: stability.html
   Artifacts: artifacts.html
   Downloads: downloads.html

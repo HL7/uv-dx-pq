@@ -40,7 +40,7 @@
 <hr style="border:none; border-top:1px solid #e5e7eb; margin:32px 0;"/>
 
 <!-- SCOPE -->
-<h2 style="font-size:1.3em; font-weight:700; color:#111827; margin-bottom:12px;">Scope</h2>
+<h2 id="scope" style="font-size:1.3em; font-weight:700; color:#111827; margin-bottom:12px;">Scope</h2>
 
 <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-bottom:32px;">
   <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; padding:16px;">
