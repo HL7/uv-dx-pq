@@ -31,6 +31,8 @@ Description: "Abstract base for the Composition of every PQI document (Types 1-4
 * category ^short = "PQI maturity type (type-1 ... type-4)"
 * subject MS
 * date MS
+* useContext MS
+* useContext ^short = "Market variants only: the jurisdiction(s) this document applies to (absent on global documents)"
 * author MS
 * title MS
 * relatesTo MS
