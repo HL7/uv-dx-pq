@@ -42,6 +42,7 @@ Description: "This PackagedProductDefinition profile represents information abou
 * packaging.property.valueBoolean MS
 * packaging.property.valueBoolean ^sliceName = "valueBoolean"
 * packaging.containedItem MS
+* packaging.containedItem.item ^comment = "Point to the ManufacturedItemDefinition that is packed (e.g. the film-coated tablet); packageFor points to the MedicinalProductDefinition."
 * packaging.containedItem.amount MS
 * packaging.packaging MS
 * packaging.packaging ^contentReference = "#PackagedProductDefinition.packaging"

@@ -173,6 +173,7 @@ Description: "This value set contains example codes for manufactured item proper
 * ^status = #active
 * ^experimental = false
 * include codes from system CsManufacturedItemPropertyPQ
+* include codes from system CsPhysicalCharacteristicPq
 
 ValueSet: VsProductSiteUtilizationPQ
 Id: vs-productSiteUtilizationType-pq
@@ -366,3 +367,10 @@ Description: "This value set contains codes for pharmaceutical report type."
 * ^experimental = false
 * include codes from system CsPharmReportType
 
+ValueSet: VsPhysicalCharacteristicPq
+Id: vs-physical-characteristic-pq
+Title: "Physical Characteristic PQ"
+Description: "Physical characteristics of a manufactured item or administrable product (colour, shape, size, weight, imprint and others), aligned with the ePI IG."
+* ^status = #active
+* ^experimental = false
+* include codes from system CsPhysicalCharacteristicPq

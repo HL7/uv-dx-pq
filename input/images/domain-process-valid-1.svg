@@ -1,0 +1,132 @@
+<svg role="img" aria-label="FHIR resources: process_valid part 1"
+ viewBox="0.00 0.00 661.30 412.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:c2pa="http://c2pa.org/manifest">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 398.4)">
+<title>G</title>
+<g id="node1" class="node">
+<title>mid</title>
+<path fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.6" d="M205,-36C205,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 205,0 205,0 211,0 217,-6 217,-12 217,-12 217,-24 217,-24 217,-30 211,-36 205,-36"/>
+<text text-anchor="start" x="13" y="-20.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">ManufacturedItemDefinition</text>
+<text text-anchor="start" x="33.5" y="-10" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">manufactured item, e.g. tablet</text>
+</g>
+<g id="node2" class="node">
+<title>pd</title>
+<path fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" d="M386,-123C386,-123 289,-123 289,-123 283,-123 277,-117 277,-111 277,-111 277,-99 277,-99 277,-93 283,-87 289,-87 289,-87 386,-87 386,-87 392,-87 398,-93 398,-99 398,-99 398,-111 398,-111 398,-117 392,-123 386,-123"/>
+<text text-anchor="start" x="290" y="-107.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">PlanDefinition</text>
+<text text-anchor="start" x="291.5" y="-97" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">validation protocol</text>
+</g>
+<g id="edge1" class="edge">
+<title>pd&#45;&gt;mid</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M291.43,-86.9C253.78,-72.92 200.52,-53.16 161.18,-38.55"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="161.91,-36.21 154.49,-36.07 160.2,-40.8 161.91,-36.21"/>
+<text text-anchor="middle" x="261.5" y="-59" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;subject &#160;</text>
+</g>
+<g id="node3" class="node">
+<title>od</title>
+<path fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" d="M620.5,-36C620.5,-36 470.5,-36 470.5,-36 464.5,-36 458.5,-30 458.5,-24 458.5,-24 458.5,-12 458.5,-12 458.5,-6 464.5,0 470.5,0 470.5,0 620.5,0 620.5,0 626.5,0 632.5,-6 632.5,-12 632.5,-12 632.5,-24 632.5,-24 632.5,-30 626.5,-36 620.5,-36"/>
+<text text-anchor="start" x="471.5" y="-20.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">ObservationDefinition</text>
+<text text-anchor="start" x="477.5" y="-10" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">test and acceptance criteria</text>
+</g>
+<g id="edge2" class="edge">
+<title>pd&#45;&gt;od</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M377.88,-86.95C399.9,-77.7 427.66,-66.13 452.5,-56 466.33,-50.36 481.35,-44.34 495.21,-38.83"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="496.31,-41.03 501.91,-36.17 494.5,-36.47 496.31,-41.03"/>
+<text text-anchor="middle" x="498" y="-59" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;action.definition &#160;</text>
+</g>
+<g id="node4" class="node">
+<title>ad</title>
+<path fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" d="M383.5,-36C383.5,-36 265.5,-36 265.5,-36 259.5,-36 253.5,-30 253.5,-24 253.5,-24 253.5,-12 253.5,-12 253.5,-6 259.5,0 265.5,0 265.5,0 383.5,0 383.5,0 389.5,0 395.5,-6 395.5,-12 395.5,-12 395.5,-24 395.5,-24 395.5,-30 389.5,-36 383.5,-36"/>
+<text text-anchor="start" x="266.5" y="-20.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">ActivityDefinition</text>
+<text text-anchor="start" x="297.5" y="-10" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">test timing</text>
+</g>
+<g id="edge3" class="edge">
+<title>pd&#45;&gt;ad</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M327.76,-86.85C324.82,-80.78 321.98,-73.77 320.5,-67 318.84,-59.4 318.91,-50.99 319.68,-43.36"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="322.16,-43.3 320.64,-36.05 317.3,-42.67 322.16,-43.3"/>
+<text text-anchor="middle" x="366" y="-59" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;action.definition &#160;</text>
+</g>
+<g id="node5" class="node">
+<title>med</title>
+<path fill="#fffbeb" stroke="#b45309" stroke-width="1.4" d="M254.5,-297C254.5,-297 178.5,-297 178.5,-297 172.5,-297 166.5,-291 166.5,-285 166.5,-285 166.5,-273 166.5,-273 166.5,-267 172.5,-261 178.5,-261 178.5,-261 254.5,-261 254.5,-261 260.5,-261 266.5,-267 266.5,-273 266.5,-273 266.5,-285 266.5,-285 266.5,-291 260.5,-297 254.5,-297"/>
+<text text-anchor="start" x="179.5" y="-281.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">Medication</text>
+<text text-anchor="start" x="202.5" y="-271" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">batch</text>
+</g>
+<g id="edge4" class="edge">
+<title>med&#45;&gt;mid</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M191.99,-260.89C176.24,-248.56 156.69,-230.53 145.5,-210 115.87,-155.65 109.7,-81.22 108.59,-43.32"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="111.03,-43.19 108.43,-36.25 106.14,-43.3 111.03,-43.19"/>
+<text text-anchor="middle" x="197.5" y="-146" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;medication&#45;definition (ext.) &#160;</text>
+</g>
+<g id="node6" class="node">
+<title>sub</title>
+<path fill="#fffbeb" stroke="#b45309" stroke-width="1.4" d="M257.5,-210C257.5,-210 175.5,-210 175.5,-210 169.5,-210 163.5,-204 163.5,-198 163.5,-198 163.5,-186 163.5,-186 163.5,-180 169.5,-174 175.5,-174 175.5,-174 257.5,-174 257.5,-174 263.5,-174 269.5,-180 269.5,-186 269.5,-186 269.5,-198 269.5,-198 269.5,-204 263.5,-210 257.5,-210"/>
+<text text-anchor="start" x="181" y="-194.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">Substance</text>
+<text text-anchor="start" x="176.5" y="-184" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">substance batch</text>
+</g>
+<g id="edge5" class="edge">
+<title>med&#45;&gt;sub</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M216.5,-260.8C216.5,-248.36 216.5,-231.36 216.5,-217.5"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="218.95,-217.18 216.5,-210.18 214.05,-217.18 218.95,-217.18"/>
+<text text-anchor="middle" x="260.5" y="-233" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;ingredient.item &#160;</text>
+</g>
+<g id="node7" class="node">
+<title>proc</title>
+<path fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" d="M435.5,-210C435.5,-210 317.5,-210 317.5,-210 311.5,-210 305.5,-204 305.5,-198 305.5,-198 305.5,-186 305.5,-186 305.5,-180 311.5,-174 317.5,-174 317.5,-174 435.5,-174 435.5,-174 441.5,-174 447.5,-180 447.5,-186 447.5,-186 447.5,-198 447.5,-198 447.5,-204 441.5,-210 435.5,-210"/>
+<text text-anchor="start" x="341.5" y="-194.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">Procedure</text>
+<text text-anchor="start" x="318.5" y="-184" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">process step performed</text>
+</g>
+<g id="edge6" class="edge">
+<title>proc&#45;&gt;pd</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M368.61,-173.8C362.79,-161.13 354.81,-143.73 348.39,-129.74"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="350.53,-128.52 345.38,-123.18 346.07,-130.56 350.53,-128.52"/>
+<text text-anchor="middle" x="417.5" y="-146" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;instantiatesCanonical &#160;</text>
+</g>
+<g id="node8" class="node">
+<title>obs</title>
+<path fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" d="M419,-297C419,-297 334,-297 334,-297 328,-297 322,-291 322,-285 322,-285 322,-273 322,-273 322,-267 328,-261 334,-261 334,-261 419,-261 419,-261 425,-261 431,-267 431,-273 431,-273 431,-285 431,-285 431,-291 425,-297 419,-297"/>
+<text text-anchor="start" x="335" y="-281.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">Observation</text>
+<text text-anchor="start" x="351.5" y="-271" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">test result</text>
+</g>
+<g id="edge10" class="edge">
+<title>obs&#45;&gt;od</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M405.19,-260.79C424.06,-248.42 448.35,-230.38 465.5,-210 512.82,-153.78 529.4,-137.96 548.5,-67 550.52,-59.5 550.67,-51.12 550.05,-43.48"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="552.45,-42.83 549.22,-36.15 547.58,-43.38 552.45,-42.83"/>
+<text text-anchor="middle" x="552.5" y="-146" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;instantiates &#160;</text>
+</g>
+<g id="edge7" class="edge">
+<title>obs&#45;&gt;proc</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M376.5,-260.8C376.5,-248.36 376.5,-231.36 376.5,-217.5"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="378.95,-217.18 376.5,-210.18 374.05,-217.18 378.95,-217.18"/>
+<text text-anchor="middle" x="398" y="-233" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;partOf &#160;</text>
+</g>
+<g id="node9" class="node">
+<title>dr</title>
+<path fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" d="M436,-384C436,-384 317,-384 317,-384 311,-384 305,-378 305,-372 305,-372 305,-360 305,-360 305,-354 311,-348 317,-348 317,-348 436,-348 436,-348 442,-348 448,-354 448,-360 448,-360 448,-372 448,-372 448,-378 442,-384 436,-384"/>
+<text text-anchor="start" x="318" y="-368.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">DiagnosticReport</text>
+<text text-anchor="start" x="323.5" y="-358" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">report and conclusion</text>
+</g>
+<g id="edge8" class="edge">
+<title>dr&#45;&gt;med</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M344.12,-347.8C318.34,-334.1 282.18,-314.89 254.93,-300.42"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="255.89,-298.15 248.56,-297.03 253.59,-302.48 255.89,-298.15"/>
+<text text-anchor="middle" x="330.5" y="-320" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;subject &#160;</text>
+</g>
+<g id="edge9" class="edge">
+<title>dr&#45;&gt;obs</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M376.5,-347.8C376.5,-335.36 376.5,-318.36 376.5,-304.5"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="378.95,-304.18 376.5,-297.18 374.05,-304.18 378.95,-304.18"/>
+<text text-anchor="middle" x="396.5" y="-320" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;result &#160;</text>
+</g>
+<g id="node10" class="node">
+<title>org</title>
+<path fill="#f9fafb" stroke="#4b5563" stroke-width="1.4" d="M568,-297C568,-297 479,-297 479,-297 473,-297 467,-291 467,-285 467,-285 467,-273 467,-273 467,-267 473,-261 479,-261 479,-261 568,-261 568,-261 574,-261 580,-267 580,-273 580,-273 580,-285 580,-285 580,-291 574,-297 568,-297"/>
+<text text-anchor="start" x="480" y="-281.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00">Organization</text>
+<text text-anchor="start" x="484" y="-271" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563">site or company</text>
+</g>
+<g id="edge11" class="edge">
+<title>dr&#45;&gt;org</title>
+<path fill="none" stroke="#9ca3af" stroke-width="1.1" d="M406.25,-347.8C429.76,-334.2 462.66,-315.18 487.63,-300.74"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" stroke-width="1.1" points="488.96,-302.8 493.8,-297.18 486.51,-298.56 488.96,-302.8"/>
+<text text-anchor="middle" x="489" y="-320" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4b5563"> &#160;performer &#160;</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMDU4NDM1YS1iZWM3LTRmMmEtOWIzYy1mN2Y1MGI2YzVlMjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGnkWDpAfH08tllYzbOwce4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MTJkMzE0OS0zNDkwLTRiMWItODUzMy1mN2ZiNGI4Y2ViNDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7euWK8PYHjAQZ2VVvCcHuAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglJs4tsMJLAxltVTJuBZp/2bIphClP0/fp6oUnSof4hGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGPc3qqoOsJiOn0WedKqWpsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEgCYI1+qemfi1xCoJLGo1ijPK9TDoFlbl/w2iweROO4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS5VZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQwNTg0MzVhLWJlYzctNGYyYS05YjNjLWY3ZjUwYjZjNWUyOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY0ODg0NGEzLTYyZjQtNGIwZS1iZTA1LTFiNzdjOWNiN2YzMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCUmzi2wwksDGW1VMm4Fmn/ZsimEKU/T9+nqhSdKh/iEaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg81yGSNCZZpaHLxRqAnQBK0jNsZqP7MRtGiXalzzCbyaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbqxo/B2LejZZh+UyCx8dBqWAVaBTEJ6Qb0ttJlZQyQR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFbxvhZVDOf92wWQfFNydtA1hDiU6Yp5KOI03tME7Bg3KdNtSdz9ccBAhR85+tqusloT1z1mDjJoc9dPusBr88I=</c2pa:manifest></metadata></svg>

@@ -20,3 +20,6 @@ Description: "This Ingredient profile represents the active ingredient(s) of a d
 * substance.code MS
 * substance.code ^short = "Ingredient Substance"
 * substance.strength.referenceStrength MS
+* for MS
+* for ^short = "The manufactured item (and optionally the product) this is an ingredient of"
+* for ^comment = "Include the ManufacturedItemDefinition: the composition belongs to the physical item that is manufactured. Also listing the MedicinalProductDefinition is allowed."

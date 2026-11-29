@@ -18,6 +18,7 @@ Description: "This PlanDefinition profile represents a protocol, analytical proc
 * type from VsPlanTypePQ (extensible)
 * status MS
 * subject[x] MS
+* subject[x] ^comment = "For a drug product, use subjectReference to the ManufacturedItemDefinition for manufacturing processes, specifications and analytical procedures, and to the PackagedProductDefinition when the container matters (e.g. stability protocols). For a drug substance, use the SubstanceDefinition."
 * jurisdiction MS
 * effectivePeriod MS
 * goal MS

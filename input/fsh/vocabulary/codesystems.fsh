@@ -668,3 +668,21 @@ Description: "This code system contains codes for impurity origin."
 * #starting-material "Starting Material"
 * #intermediate-material "Intermediate Material"
 
+CodeSystem: CsPhysicalCharacteristicPq
+Id: physical-characteristic-pq
+Title: "Physical Characteristic PQ"
+Description: "Physical characteristics of a manufactured item or administrable product, used as ManufacturedItemDefinition.property.type and AdministrableProductDefinition.property.type. The codes match the ePI IG product characteristic codes (color, flavor, score, shape, surfaceform, size, image, imprint) so that PQI and ePI describe the same tablet the same way; weight is added for CMC. Candidate for HL7 Terminology (THO)."
+* ^status = #active
+* ^experimental = false
+* ^caseSensitive = true
+* ^content = #complete
+* #color "Color" "The colour of the item, e.g. pale red."
+* #flavor "Flavor" "The flavour of the item, e.g. peppermint."
+* #score "Score" "The score line(s) on the item and whether it can be divided."
+* #shape "Shape" "The shape of the item, e.g. round, biconvex."
+* #surfaceform "Surface form" "The surface form of the item, e.g. smooth, embossed."
+* #size "Size" "A dimension of the item (diameter, length, width or thickness) as a quantity."
+* #weight "Weight" "The mass of one item, e.g. the total weight of a film-coated tablet, as a quantity."
+* #imprint "Imprint" "The imprint, debossing or embossing on the item."
+* #image "Image" "A picture of the item."
+

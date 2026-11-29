@@ -29,9 +29,9 @@ Context: Bundle.entry.resource, Medication.batch, Substance
 Extension: ExtensionMedicationDefinitionPq
 Id: Extension-medication-definition-pq
 Title: "Extension - Medication Definition PQ"
-Description: "The MedicinalProductDefinition that corresponds to a medication"
+Description: "The product definition a batch belongs to: preferably the ManufacturedItemDefinition the batch is a batch of (e.g. the film-coated tablet), or the MedicinalProductDefinition."
 Context: Medication.code
-* value[x] only Reference(MedicinalProductDefinitionDrugProductPq)
+* value[x] only Reference(ManufacturedItemDefinitionDrugPq or MedicinalProductDefinitionDrugProductPq)
 
 Extension: ExtensionNovelExcipientPq
 Id: Extension-novel-excipient-pq

@@ -13,6 +13,10 @@ Description: "This MedicinalProductDefinition profile represents information tha
 * combinedPharmaceuticalDoseForm ^binding.description = "EDQM (European Directorate for the Quality of Medicines and Healthcare) Dose Form codes."
 * route from MedicineRouteOfAdministrationEDQM (preferred)
 * route ^binding.description = "EDQM (European Directorate for the Quality of Medicines and Healthcare) Route of Administration codes."
+* comprisedOf MS
+* comprisedOf only Reference(ManufacturedItemDefinitionDrugPq or DeviceDefinitionDrugPq)
+* comprisedOf ^short = "The manufactured item(s) the product is made of"
+* comprisedOf ^comment = "Point to the ManufacturedItemDefinition that is manufactured and packed (e.g. the film-coated tablet). Composition, manufacture, specifications and batches attach to the manufactured item; the MedicinalProductDefinition identifies and classifies the regulated product."
 * name MS
 * name.type MS
 * name.type from VsProductNameTypePQ (preferred)

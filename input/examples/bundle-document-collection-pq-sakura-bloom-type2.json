@@ -411,6 +411,11 @@
                   "text": "Oral use"
                 }
               ],
+              "comprisedOf": [
+                {
+                  "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+                }
+              ],
               "name": [
                 {
                   "productName": "Sakura Bloom 20 mg film-coated tablets",
@@ -660,6 +665,13 @@
               "property": [
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "color",
+                        "display": "Color"
+                      }
+                    ],
                     "text": "Colour"
                   },
                   "valueCodeableConcept": {
@@ -668,6 +680,13 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "shape",
+                        "display": "Shape"
+                      }
+                    ],
                     "text": "Shape"
                   },
                   "valueCodeableConcept": {
@@ -676,14 +695,26 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "imprint",
+                        "display": "Imprint"
+                      }
+                    ],
                     "text": "Imprint / debossing"
                   },
-                  "valueCodeableConcept": {
-                    "text": "'SB' on one side and '20' on the other side"
-                  }
+                  "valueMarkdown": "'SB' on one side and '20' on the other side"
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "weight",
+                        "display": "Weight"
+                      }
+                    ],
                     "text": "Total weight of film-coated tablet"
                   },
                   "valueQuantity": {
@@ -5709,6 +5740,11 @@
                   "text": "Oral use"
                 }
               ],
+              "comprisedOf": [
+                {
+                  "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+                }
+              ],
               "name": [
                 {
                   "productName": "Sakura Bloom 20 mg film-coated tablets",
@@ -5958,6 +5994,13 @@
               "property": [
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "color",
+                        "display": "Color"
+                      }
+                    ],
                     "text": "Colour"
                   },
                   "valueCodeableConcept": {
@@ -5966,6 +6009,13 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "shape",
+                        "display": "Shape"
+                      }
+                    ],
                     "text": "Shape"
                   },
                   "valueCodeableConcept": {
@@ -5974,14 +6024,26 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "imprint",
+                        "display": "Imprint"
+                      }
+                    ],
                     "text": "Imprint / debossing"
                   },
-                  "valueCodeableConcept": {
-                    "text": "'SB' on one side and '20' on the other side"
-                  }
+                  "valueMarkdown": "'SB' on one side and '20' on the other side"
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "weight",
+                        "display": "Weight"
+                      }
+                    ],
                     "text": "Total weight of film-coated tablet"
                   },
                   "valueQuantity": {
@@ -10913,6 +10975,11 @@
                   "text": "Oral use"
                 }
               ],
+              "comprisedOf": [
+                {
+                  "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+                }
+              ],
               "name": [
                 {
                   "productName": "Sakura Bloom 20 mg film-coated tablets",
@@ -11162,6 +11229,13 @@
               "property": [
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "color",
+                        "display": "Color"
+                      }
+                    ],
                     "text": "Colour"
                   },
                   "valueCodeableConcept": {
@@ -11170,6 +11244,13 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "shape",
+                        "display": "Shape"
+                      }
+                    ],
                     "text": "Shape"
                   },
                   "valueCodeableConcept": {
@@ -11178,14 +11259,26 @@
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "imprint",
+                        "display": "Imprint"
+                      }
+                    ],
                     "text": "Imprint / debossing"
                   },
-                  "valueCodeableConcept": {
-                    "text": "'SB' on one side and '20' on the other side"
-                  }
+                  "valueMarkdown": "'SB' on one side and '20' on the other side"
                 },
                 {
                   "type": {
+                    "coding": [
+                      {
+                        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/physical-characteristic-pq",
+                        "code": "weight",
+                        "display": "Weight"
+                      }
+                    ],
                     "text": "Total weight of film-coated tablet"
                   },
                   "valueQuantity": {

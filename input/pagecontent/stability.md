@@ -7,7 +7,7 @@
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.8.1 Stability Summary and Conclusion<br/>3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.P.8.3 Stability Data</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.7.1 Stability Summary and Conclusions<br/>3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.S.7.3 Stability Data</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-8.html">3.2.P.8</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-7.html">3.2.S.7</a></td></tr>
-<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a> · <a href="StructureDefinition-SpecimenDefinition-drug-pq.html">SpecimenDefinition</a> · <a href="StructureDefinition-Specimen-drug-pq.html">Specimen</a> · <a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a> · <a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ManufacturedItemDefinition-drug-pq.html">ManufacturedItemDefinition</a> · <a href="StructureDefinition-PackagedProductDefinition-drug-pq.html">PackagedProductDefinition</a> · <a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a> · <a href="StructureDefinition-Specimen-drug-pq.html">Specimen</a> · <a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a> · <a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="mixed" %}</td></tr>
 </tbody></table>
 
@@ -34,44 +34,54 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">a result at a time point</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Observation</td></tr>
 </tbody></table>
 
-### Resource model and examples
+### Resource model
+
+<div style="margin:4px 0 12px;"><span style="display:inline-flex; align-items:center; gap:6px; margin:0 14px 6px 0; font-size:.82em; color:#374151;"><span style="display:inline-block; width:14px; height:14px; border-radius:4px; border:2px solid #1d4ed8; background:#eff6ff;"></span>Product and substance definitions</span><span style="display:inline-flex; align-items:center; gap:6px; margin:0 14px 6px 0; font-size:.82em; color:#374151;"><span style="display:inline-block; width:14px; height:14px; border-radius:4px; border:2px solid #b45309; background:#fffbeb;"></span>Batches and samples</span><span style="display:inline-flex; align-items:center; gap:6px; margin:0 14px 6px 0; font-size:.82em; color:#374151;"><span style="display:inline-block; width:14px; height:14px; border-radius:4px; border:2px solid #0f766e; background:#f0fdfa;"></span>Protocols and test definitions</span><span style="display:inline-flex; align-items:center; gap:6px; margin:0 14px 6px 0; font-size:.82em; color:#374151;"><span style="display:inline-block; width:14px; height:14px; border-radius:4px; border:2px solid #7c3aed; background:#f5f3ff;"></span>Results</span><span style="display:inline-flex; align-items:center; gap:6px; margin:0 14px 6px 0; font-size:.82em; color:#374151;"><span style="display:inline-block; width:14px; height:14px; border-radius:4px; border:2px solid #4b5563; background:#f9fafb;"></span>Organizations, documents</span></div>
+
+<p style="font-size:.88em; color:#374151; max-width:780px;">The <strong>ManufacturedItemDefinition</strong> (thick border) is the physical drug product that is manufactured, tested, held in bulk and packed. The <strong>MedicinalProductDefinition</strong> is the regulated product: it names and classifies the product, is the subject of the marketing authorization and the PQI document, and points to the manufactured item with <code>comprisedOf</code>.</p>
+
+#### Drug product
+
+<div style="clear:both; margin:12px 0 16px;"><img src="domain-stability-1.svg" alt="Diagram of the FHIR resources in this part of the domain and how they reference each other" style="display:block; float:none; max-width:100%; width:798px; height:auto;"/></div>
+
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:26%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:30%;">Points to</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ManufacturedItemDefinition-drug-pq.html">ManufacturedItemDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The physical item that is manufactured, tested, held in bulk and packed, e.g. the film-coated tablet. Carries dose form, unit of presentation, components and physical characteristics</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PackagedProductDefinition-drug-pq.html">PackagedProductDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The pack the product is stored in during the study</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>packaging.containedItem</code> &rarr; ManufacturedItemDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The stability protocol: conditions, time points and tests</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>subject</code> &rarr; PackagedProductDefinition<br/><code>action.definition</code> &rarr; ActivityDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ActivityDefinition-test-drug-pq.html">ActivityDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">A test at a time point and storage condition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Medication-batch-information-drug-pq.html">Medication</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The batches on stability</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>medication-definition (ext.)</code> &rarr; ManufacturedItemDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Specimen-drug-pq.html">Specimen</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The sample pulled at a time point, with its storage condition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The result of a test defined by an ObservationDefinition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>subject</code> &rarr; Medication<br/><code>specimen</code> &rarr; Specimen<br/><code>triggeredBy (ext.)</code> &rarr; ActivityDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The results at a time point, with the conclusions</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>triggeredBy (ext.)</code> &rarr; PlanDefinition<br/><code>result</code> &rarr; Observation<br/><code>performer</code> &rarr; Organization</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The site that performed the testing</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+</tbody></table>
+
+#### Drug substance
+
+<div style="clear:both; margin:12px 0 16px;"><img src="domain-stability-2.svg" alt="Diagram of the FHIR resources in this part of the domain and how they reference each other" style="display:block; float:none; max-width:100%; width:678px; height:auto;"/></div>
+
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:26%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:30%;">Points to</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Chemical or biological details of the substance</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Substance-drug-pq.html">Substance</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The batches on stability</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>code</code> &rarr; SubstanceDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The stability protocol: conditions, time points and tests</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>subject</code> &rarr; SubstanceDefinition<br/><code>action.definition</code> &rarr; ActivityDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ActivityDefinition-test-drug-pq.html">ActivityDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">A test at a time point and storage condition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Specimen-drug-pq.html">Specimen</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The sample pulled at a time point, with its storage condition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The result of a test defined by an ObservationDefinition</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>subject</code> &rarr; Substance<br/><code>specimen</code> &rarr; Specimen<br/><code>triggeredBy (ext.)</code> &rarr; ActivityDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The results at a time point, with the conclusions</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><code>triggeredBy (ext.)</code> &rarr; PlanDefinition<br/><code>result</code> &rarr; Observation<br/><code>performer</code> &rarr; Organization</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The site that performed the testing</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
+</tbody></table>
+
+### Examples and showcase
 
 <!-- DRUG PRODUCT SECTION -->
 <div style="margin-bottom:48px;">
   <h2 style="font-size:1.4em; font-weight:800; color:#111827; margin-bottom:16px;">Drug Product Stability (3.2.P.8)</h2>
   
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
-    
-    <!-- Left Column: Architecture -->
-    <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:24px;">
-      <h3 style="font-size:1.1em; font-weight:700; color:#111827; margin-bottom:16px; margin-top:0;">Resource Architecture</h3>
-      <img src="stability_FHIR_resources.png" style="width:100%; border-radius:6px; margin-bottom:16px; border:1px solid #e5e7eb;" alt="Product Stability Architecture"/>
-      
-      <div style="overflow-x:auto;">
-        <table style="font-size:.85em; width:100%; border-collapse:collapse;">
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#2563eb;">DiagnosticReport</td>
-            <td style="padding:8px 4px; color:#4b5563;">Contains all results as a group and captures overall conclusions.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#2563eb;">PlanDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">Describes the stability study protocol design and conditions.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#2563eb;">ObservationDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">Defines individual test methods and acceptance criteria.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#2563eb;">Observation</td>
-            <td style="padding:8px 4px; color:#4b5563;">Captures the specific test results at given timepoints.</td>
-          </tr>
-          <tr>
-            <td style="padding:8px 4px; font-weight:600; color:#2563eb;">MedicinalProductDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">The drug product (e.g., Stelbat tablets, 20mg).</td>
-          </tr>
-        </table>
-      </div>
-    </div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
     
     <!-- Right Column: Interactive Showcase & Examples -->
     <div style="display:flex; flex-direction:column; gap:16px;">
@@ -118,38 +128,7 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 <div style="margin-bottom:48px;">
   <h2 style="font-size:1.4em; font-weight:800; color:#111827; margin-bottom:16px;">Drug Substance Stability (3.2.S.7)</h2>
   
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
-    
-    <!-- Left Column: Architecture -->
-    <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:24px;">
-      <h3 style="font-size:1.1em; font-weight:700; color:#111827; margin-bottom:16px; margin-top:0;">Resource Architecture</h3>
-      <img src="stability_substance_FHIR_resources.png" style="width:100%; border-radius:6px; margin-bottom:16px; border:1px solid #e5e7eb;" alt="Substance Stability Architecture"/>
-      
-      <div style="overflow-x:auto;">
-        <table style="font-size:.85em; width:100%; border-collapse:collapse;">
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#10b981;">DiagnosticReport</td>
-            <td style="padding:8px 4px; color:#4b5563;">Contains all results as a group and captures overall conclusions.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#10b981;">SpecificationDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">Describes the storage conditions and duration for each test.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#10b981;">ObservationDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">Defines individual test methods and acceptance criteria.</td>
-          </tr>
-          <tr style="border-bottom:1px solid #e5e7eb;">
-            <td style="padding:8px 4px; font-weight:600; color:#10b981;">Observation</td>
-            <td style="padding:8px 4px; color:#4b5563;">Captures the specific test results at given timepoints.</td>
-          </tr>
-          <tr>
-            <td style="padding:8px 4px; font-weight:600; color:#10b981;">SubstanceDefinition</td>
-            <td style="padding:8px 4px; color:#4b5563;">The substance being tested.</td>
-          </tr>
-        </table>
-      </div>
-    </div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
     
     <!-- Right Column: Interactive Showcase & Examples -->
     <div style="display:flex; flex-direction:column; gap:16px;">

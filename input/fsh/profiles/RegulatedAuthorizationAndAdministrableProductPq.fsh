@@ -31,3 +31,5 @@ Description: "The drug product as administered to the patient (administrable dos
 * producedFrom only Reference(ManufacturedItemDefinitionDrugPq)
 * routeOfAdministration MS
 * routeOfAdministration.code MS
+* property MS
+* insert PhysicalCharacteristicSlices
