@@ -30,11 +30,8 @@ Description: "This PackagedProductDefinition profile represents information abou
 * packaging.property.valueCodeableConcept MS
 * packaging.property.valueCodeableConcept from VsGradePQ (preferred)
 * packaging.property.valueCodeableConcept ^sliceName = "valueCodeableConcept"
-* packaging.property.valueCodeableConcept ^binding.extension.extension[0].url = "purpose"
-* packaging.property.valueCodeableConcept ^binding.extension.extension[=].valueCode = #extensible
-* packaging.property.valueCodeableConcept ^binding.extension.extension[+].url = "valueSet"
-* packaging.property.valueCodeableConcept ^binding.extension.extension[=].valueCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-color-pq"
-* packaging.property.valueCodeableConcept ^binding.extension.url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* packaging.property.valueCodeableConcept ^binding.additional[0].purpose = #extensible
+* packaging.property.valueCodeableConcept ^binding.additional[0].valueSet = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-color-pq"
 * packaging.property.valueQuantity only Quantity
 * packaging.property.valueQuantity MS
 * packaging.property.valueQuantity ^sliceName = "valueQuantity"

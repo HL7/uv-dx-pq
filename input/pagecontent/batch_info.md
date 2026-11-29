@@ -49,11 +49,10 @@ Details about batches of the drug product and substance, with identifiers.
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.4.4_Batch_Analyses.pdf ">3.2.S.4.4 Batch Analyses</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-substance-batch-info-pq-ex1.xml.html">Substance Batch or Lot information example XML</a>
-- <a href="Bundle-bundle-drug-substance-batch-info-pq-ex1.json.html">Substance Batch or Lot information example JSON</a>
+- Substance Batch or Lot information example: not yet published in this IG
 
 **HTML rendering** of synthetic quality data:
 - <a href="batch_info_rend_s.html">Drug Substance Batch or Lot Information</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Batch/Lot Information](artifacts.html#batch-information)

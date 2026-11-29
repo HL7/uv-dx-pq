@@ -3,7 +3,7 @@ The HTML rendering below shows a synthetic Quality data example for Common Techn
 <body>
 <div class="divBody">
 <p>
-						This is the same data as in the example files here in <a href="Bundle-bundle-drug-product-excipients-pq-ex1.xml.html">xml</a> and in <a href="Bundle-bundle-drug-product-excipients-pq-ex1.json.html">json</a>, presented for easier viewing.
+						This is the same data as in example files that are not yet published in this IG, presented for easier viewing.
 						Hovering on words below will show the corresponding sections of the underlying data.
 					</p>
 </div>

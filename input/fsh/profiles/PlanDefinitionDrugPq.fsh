@@ -36,21 +36,12 @@ Description: "This PlanDefinition profile represents a protocol, analytical proc
 * action.extension[process-step-scale] ^short = "process-step-scale"
 * action.code MS
 * action.code from ActionCode (preferred)
-* action.code ^binding.extension[0].extension[0].url = "purpose"
-* action.code ^binding.extension[=].extension[=].valueCode = #extensible
-* action.code ^binding.extension[=].extension[+].url = "valueSet"
-* action.code ^binding.extension[=].extension[=].valueCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-manufacturingStep-pq"
-* action.code ^binding.extension[=].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-* action.code ^binding.extension[+].extension[0].url = "purpose"
-* action.code ^binding.extension[=].extension[=].valueCode = #extensible
-* action.code ^binding.extension[=].extension[+].url = "valueSet"
-* action.code ^binding.extension[=].extension[=].valueCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-characterizationStep-pq"
-* action.code ^binding.extension[=].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-* action.code ^binding.extension[+].extension[0].url = "purpose"
-* action.code ^binding.extension[=].extension[=].valueCode = #extensible
-* action.code ^binding.extension[=].extension[+].url = "valueSet"
-* action.code ^binding.extension[=].extension[=].valueCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-specification-type-pq"
-* action.code ^binding.extension[=].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
+* action.code ^binding.additional[0].purpose = #extensible
+* action.code ^binding.additional[0].valueSet = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-manufacturingStep-pq"
+* action.code ^binding.additional[1].purpose = #extensible
+* action.code ^binding.additional[1].valueSet = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-characterizationStep-pq"
+* action.code ^binding.additional[2].purpose = #extensible
+* action.code ^binding.additional[2].valueSet = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-specification-type-pq"
 * action.participant.extension contains ExtensionManufacturingParticipantPq named manufacturing-participant 0..* MS
 * action.participant.role MS
 * action.participant.role from VsManufacturingParticipantRolePQ (preferred)

@@ -27,7 +27,7 @@ Description: "The state of one PQI document version in one market."
 
 ValueSet: VsPqiMarketDocumentStatusPq
 Id: vs-pqi-market-document-status-pq
-Title: "PQI Market Document Status PQ"
+Title: "PQI Market Document Status PQ (all)"
 Description: "All PQI market document statuses."
 * ^status = #active
 * ^experimental = false

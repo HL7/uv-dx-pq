@@ -301,7 +301,7 @@ Description: "The CTD template a PQI document follows."
 
 ValueSet: VsPqiDocumentType
 Id: vs-pqi-document-type
-Title: "PQI Document Type"
+Title: "PQI Document Type (all)"
 Description: "All PQI document types."
 * ^status = #active
 * ^experimental = false
@@ -322,7 +322,7 @@ Description: "The maturity type of a PQI document, from a structured document (T
 
 ValueSet: VsPqiMaturityType
 Id: vs-pqi-maturity-type
-Title: "PQI Maturity Type"
+Title: "PQI Maturity Type (all)"
 Description: "All PQI maturity types."
 * ^status = #active
 * ^experimental = false

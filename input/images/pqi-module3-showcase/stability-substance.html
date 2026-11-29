@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" data-theme="dark"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Drug Substance Stability Study - PQI</title>
     <style>
         :root[data-theme="dark"] {
@@ -504,7 +503,7 @@
             <div class="card">
                 <h3>Study Conclusion</h3>
                 <div class="conclusion-box" onclick="openDrawer('DiagnosticReport/studyResultsReport')">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
                     <span>The retest period can be <strong>36 months</strong></span>
                 </div>
             </div>
@@ -538,7 +537,7 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>Long-Term</strong><br><small>30°C/65% RH</small></td>
+                        <td><strong>Long-Term</strong><br/><span style="font-size: 0.85em;">30°C/65% RH</span></td>
                         <td><span class="pill xy">XY</span></td>
                         <td><span class="pill x">X</span></td>
                         <td><span class="pill x">X</span></td>
@@ -549,7 +548,7 @@
                         <td><span class="pill optional">(X)</span></td>
                     </tr>
                     <tr>
-                        <td><strong>Accelerated</strong><br><small>40°C/75% RH</small></td>
+                        <td><strong>Accelerated</strong><br/><span style="font-size: 0.85em;">40°C/75% RH</span></td>
                         <td><span class="pill xy amber">XY</span></td>
                         <td><span class="pill x amber">X</span></td>
                         <td><span class="pill x amber">X</span></td>
@@ -562,8 +561,8 @@
                 </tbody>
             </table>
             <p style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 1rem;">
-                <strong>X</strong> = Description + Assay + Impurities &nbsp;&nbsp;|&nbsp;&nbsp; 
-                <strong>Y</strong> = Particle Size Distribution &nbsp;&nbsp;|&nbsp;&nbsp;
+                <strong>X</strong> = Description + Assay + Impurities   |   
+                <strong>Y</strong> = Particle Size Distribution   |  
                 <strong>(X)</strong> = Optional Testing
             </p>
         </div>
@@ -575,13 +574,13 @@
                 <div class="legend-item"><div class="legend-color" style="background: #10b981;"></div>Assay (% w/w)</div>
             </div>
             
-            <svg class="chart-svg" viewBox="0 0 800 300" preserveAspectRatio="none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="chart-svg" viewBox="0 0 800 300" preserveAspectRatio="none">
                 <!-- Grid -->
-                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="85" x2="800" y2="85" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="150" x2="800" y2="150" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="215" x2="800" y2="215" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--border-color)" />
+                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="85" x2="800" y2="85" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="150" x2="800" y2="150" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="215" x2="800" y2="215" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--border-color)"></line>
                 
                 <!-- Y-Axis Labels -->
                 <text x="40" y="25" fill="var(--text-secondary)" font-size="12" text-anchor="end">102%</text>
@@ -596,17 +595,17 @@
                 <text x="700" y="298" fill="var(--text-secondary)" font-size="12" text-anchor="middle">36 months</text>
 
                 <!-- Limit Lines -->
-                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2" />
+                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2"></line>
                 <text x="790" y="15" fill="var(--accent-warning)" font-size="12" text-anchor="end">Upper Limit (102.0%)</text>
                 
-                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2" />
+                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2"></line>
                 <text x="790" y="275" fill="var(--accent-warning)" font-size="12" text-anchor="end">Lower Limit (98.0%)</text>
 
                 <!-- Data Lines -->
-                <polyline points="100,145 400,150 700,165" fill="none" stroke="#10b981" stroke-width="4" />
-                <circle cx="100" cy="145" r="6" fill="#10b981" />
-                <circle cx="400" cy="150" r="6" fill="#10b981" />
-                <circle cx="700" cy="165" r="6" fill="#10b981" />
+                <polyline points="100,145 400,150 700,165" fill="none" stroke="#10b981" stroke-width="4"></polyline>
+                <circle cx="100" cy="145" r="6" fill="#10b981"></circle>
+                <circle cx="400" cy="150" r="6" fill="#10b981"></circle>
+                <circle cx="700" cy="165" r="6" fill="#10b981"></circle>
                 
                 <text x="115" y="140" fill="#10b981" font-size="12" font-weight="bold">100.1%</text>
                 <text x="415" y="145" fill="#10b981" font-size="12" font-weight="bold">100.0%</text>
@@ -733,7 +732,7 @@
         <h2 class="section-title">FHIR Resource Explorer</h2>
         <div style="margin-bottom: 3rem;">
             <!-- Tree Root -->
-            <details class="tree-node" open>
+            <details class="tree-node" open="open">
                 <summary class="tree-summary">
                     <span class="tree-icon">▼ 📄</span>
                     DiagnosticReport
@@ -742,7 +741,7 @@
                 </summary>
                 <div class="tree-children">
                     <!-- Child 1 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 📋</span>
                             PlanDefinition
@@ -790,7 +789,7 @@
                         </div>
                     </details>
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -858,9 +857,9 @@
                 </div>
             </details>
         </div>
-                    </details>
+                    
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -926,11 +925,11 @@
 </div>
                     </details>
                 </div>
-            </details>
-        </div>
-                    </details>
+            
+        
+                    
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -971,9 +970,9 @@
                             <span class="tree-badge">3 resources</span>
                         </summary>
                     </details>
-                </div>
-            </details>
-        </div>
+                
+            
+        
 
         <!-- Related Module 3 Resources -->
         <h2 class="section-title">Related Module 3 Documents</h2>
@@ -1087,17 +1086,17 @@
         </div>
 
         <div class="footer">
-            <p>Module 3 Quality Showcase &nbsp;|&nbsp; <a href="stability-product.html">&larr; View Drug Product Stability (P.8)</a></p>
-            <p><small>Based on bundle-drug-stability-pq-ex2-sub.xml</small></p>
+            <p>Module 3 Quality Showcase  |  <a href="stability-product.html">← View Drug Product Stability (P.8)</a></p>
+            <p><span style="font-size: 0.85em;">Based on bundle-drug-stability-pq-ex2-sub.xml</span></p>
         </div>
-    </div>
+    
 
     <!-- Drawer Overlay -->
     <div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
     <div class="drawer" id="resource-drawer">
         <div class="drawer-header">
             <h3 id="drawer-title">Resource Detail</h3>
-            <button class="drawer-close" onclick="closeDrawer()">&times;</button>
+            <button class="drawer-close" onclick="closeDrawer()">×</button>
         </div>
         <div class="drawer-content" id="drawer-content">
             <!-- Dynamic content injected by JS -->
@@ -1105,17 +1104,10 @@
     </div>
 
     <!-- Drawer Overlay -->
-    <div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
-    <div class="drawer" id="resource-drawer">
-        <div class="drawer-header">
-            <h3 id="drawer-title">Resource Detail</h3>
-            <button class="drawer-close" onclick="closeDrawer()">&times;</button>
-        </div>
-        <div class="drawer-content" id="drawer-content">
-            <!-- Dynamic content injected by JS -->
-        </div>
-    </div>
+    
+    
 
     <script src="pqi-showcase.js"></script>
-</body>
-</html>
+
+
+</body></html>

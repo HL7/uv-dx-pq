@@ -28,8 +28,7 @@ Details about the drug substance and drug product nomenclature; structure; physi
   - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.2_Drug_Product.pdf ">3.2.P.2.2 Drug Product</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-product-pq-ex1.xml.html">Product Identification example XML</a>
-- <a href="Bundle-bundle-drug-product-pq-ex1.json.html">Product Identification example JSON</a>
+- Product Identification example: not yet published in this IG
 
 **HTML presentation example** of synthetic quality data:
 - <a href="identification_rend_p1.html">Product Identification</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -55,8 +54,7 @@ Details about the drug substance and drug product nomenclature; structure; physi
   - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.2.5_Microbiological_Attributes.pdf ">3.2.P.2.5 Microbiological Attributes</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-product-microbiological-attributes-pq-ex1.xml.html">Product Microbiological Attributes Report example XML</a>
-- <a href="Bundle-bundle-drug-product-microbiological-attributes-pq-ex1.json.html">Product Microbiological Attributes Report example JSON</a>
+- Product Microbiological Attributes Report example: not yet published in this IG
 
 **HTML presentation example** of synthetic quality data:
 - <a href="identification_rend_p2.html">Product Microbiological Attributes</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -82,8 +80,7 @@ Details about the drug substance and drug product nomenclature; structure; physi
   - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.4.6_Novel_Excipients.pdf ">3.2.P.4.6 Novel Excipients</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-product-excipients-pq-ex1.xml.html">Product Excipients example XML</a>
-- <a href="Bundle-bundle-drug-product-excipients-pq-ex1.json.html">Product Excipients example JSON</a>
+- Product Excipients example: not yet published in this IG
 
 **HTML presentation example** of synthetic quality data:
 - <a href="identification_rend_p3.html">Product Excipients</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -107,8 +104,8 @@ Details about the drug substance and drug product nomenclature; structure; physi
   - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.1.3_General_Properties.pdf">3.2.S.1.3 General Properties</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-substance-general-properties-pq-ex1.xml.html">Substance General Properties example XML</a>
-- <a href="Bundle-bundle-drug-substance-general-properties-pq-ex1.json.html">Substance General Properties example XML</a>
+- Substance General Properties example XML
+- Substance General Properties example XML
 
 **HTML presentation example** of synthetic quality data:
 - <a href="identification_rend_s2.html">Substance General Properties</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -137,11 +134,11 @@ Details about the drug substance and drug product nomenclature; structure; physi
   - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.3.1_Elucidation_of_Structure_and_Other_Characteristics.pdf">3.2.S.3.1 Elucidation of Structure and Other Characteristics</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-substance-characterization-pq-ex1.xml.html">Substance Characterisation example XML</a>
-- <a href="Bundle-bundle-drug-substance-characterization-pq-ex1.json.html">Substance Characterisation example XML</a>
+- Substance Characterisation example XML
+- Substance Characterisation example XML
 
 **HTML presentation example** of synthetic quality data:
 - <a href="identification_rend_s1.html">Substance Characterisation: Elucidation of Structure</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Identification](artifacts.html#identification)

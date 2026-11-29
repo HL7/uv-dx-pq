@@ -266,7 +266,7 @@ Profile: BundleDocumentCollectionPq
 Parent: Bundle
 Id: Bundle-document-collection-pq
 Title: "Bundle - PQI Document Collection"
-Description: "A group of PQI documents sent together, such as a full Module 3.2 (one document per level-3 heading) or a subset of it. Documents in one collection may be at different PQI types. A single document Bundle spanning several level-3 headings is not allowed."
+Description: "A group of PQI documents sent together, such as a full Module 3.2 (one document per level-3 heading) or a subset of it. Documents in one collection may be at different PQI types: each document Bundle declares its type in meta.profile and is validated against that profile only. A single document Bundle spanning several level-3 headings is not allowed."
 * ^status = #active
 * obeys pqi-gran-2
 * identifier 1..1 MS
@@ -276,4 +276,21 @@ Description: "A group of PQI documents sent together, such as a full Module 3.2 
 * entry 1..* MS
 * entry.fullUrl 1..1 MS
 * entry.resource 1..1 MS
-* entry.resource only BundleDocumentType1Pq or BundleDocumentType2Pq or BundleDocumentType3Pq or BundleDocumentType4Pq
+* entry ^slicing.discriminator.type = #value
+* entry ^slicing.discriminator.path = "resource.meta.profile"
+* entry ^slicing.rules = #closed
+* entry ^slicing.ordered = false
+* entry ^slicing.description = "Each document Bundle is matched to its PQI type by its declared profile, so it is validated against that type only"
+* entry contains type1 0..* MS and type2 0..* MS and type3 0..* MS and type4 0..* MS
+* entry[type1] ^short = "PQI Type 1 document"
+* entry[type1].resource only BundleDocumentType1Pq
+* entry[type1].resource.meta.profile = Canonical(BundleDocumentType1Pq)
+* entry[type2] ^short = "PQI Type 2 document"
+* entry[type2].resource only BundleDocumentType2Pq
+* entry[type2].resource.meta.profile = Canonical(BundleDocumentType2Pq)
+* entry[type3] ^short = "PQI Type 3 document"
+* entry[type3].resource only BundleDocumentType3Pq
+* entry[type3].resource.meta.profile = Canonical(BundleDocumentType3Pq)
+* entry[type4] ^short = "PQI Type 4 document"
+* entry[type4].resource only BundleDocumentType4Pq
+* entry[type4].resource.meta.profile = Canonical(BundleDocumentType4Pq)

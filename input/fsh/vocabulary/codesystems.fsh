@@ -67,6 +67,7 @@ Description: "This example code system contains example codes for product name t
 * ^caseSensitive = true
 * ^content = #complete
 * #Proprietary "Proprietary"
+* #INV "Invented Name"
 
 CodeSystem: CsPharmReportType
 Id: pharmaceutical-report-type

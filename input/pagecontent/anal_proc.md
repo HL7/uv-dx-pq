@@ -28,8 +28,8 @@ Details about test methods used to analyze substances and products, including co
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.5.2_Analytical_Procedures-G1113-Assay-ID-Deg-Sample-Prep.pdf ">3.2.P.5.2 Analytical Procedures</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-analytical-procedure-pq-ex1-prod.xml.html">Product Analytical Procedure example XML</a>
-- <a href="Bundle-bundle-analytical-procedure-pq-ex1-prod.json.html">Product Analytical Procedure example JSON</a>
+- <a href="Bundle-bundle-analytical-procedure-pq-ex1.xml.html">Product Analytical Procedure example XML</a>
+- <a href="Bundle-bundle-analytical-procedure-pq-ex1.json.html">Product Analytical Procedure example JSON</a>
 
 **HTML presentation examples** of synthetic quality data:
 - <a href="anal_proc_rend_p.html">Drug Product Analytical Procedures</a> - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -56,11 +56,10 @@ Details about test methods used to analyze substances and products, including co
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.4.2_Analytical_Procedures-G1112-PSD-Method.pdf ">3.2.S.4.2 Analytical Procedures</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-analytical-procedure-pq-ex2-sub.xml.html">Substance Analytical Procedure example XML</a>
-- <a href="Bundle-bundle-analytical-procedure-pq-ex2-sub.json.html">Substance Analytical Procedure example JSON</a>
+- Substance Analytical Procedure example: not yet published in this IG
 
 **HTML rendering** of synthetic quality data:
 - <a href="anal_proc_rend_s.html">Drug Substance Analytical Procedures</a> - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Analytical Procedures](artifacts.html#analytical-procedures)

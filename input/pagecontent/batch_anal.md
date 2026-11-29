@@ -31,8 +31,8 @@ Details about drug substance and drug product batch release testing and results.
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.5.4_Batch_Analyses.pdf ">3.2.P.5.4 Batch Analyses</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-batch-analysis-pq-ex1-prod.xml.html">Product Batch Analysis example XML</a>
-- <a href="Bundle-bundle-batch-analysis-pq-ex1-prod.json.html">Product Batch Analysis example JSON</a>
+- <a href="Bundle-bundle-batch-analysis-pq-ex1.xml.html">Product Batch Analysis example XML</a>
+- <a href="Bundle-bundle-batch-analysis-pq-ex1.json.html">Product Batch Analysis example JSON</a>
 
 **HTML presentation example** of synthetic quality data:
 - <a href="batch_anal_rend_p.html">Product Batch Analysis</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
@@ -60,11 +60,10 @@ Details about drug substance and drug product batch release testing and results.
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.4.4_Batch_Analyses.pdf ">3.2.S.4.4 Batch Analyses</a>
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-batch-analysis-pq-ex2-sub.xml.html">Substance Batch Analysis example XML</a>
-- <a href="Bundle-bundle-batch-analysis-pq-ex2-sub.json.html">Substance Batch Analysis example JSON</a>
+- Substance Batch Analysis example: not yet published in this IG
 
 **HTML presentation example** of synthetic quality data:
 - <a href="batch_anal_rend_s.html">Substance Batch Analyses</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Batch Analysis](artifacts.html#batch-analysis)

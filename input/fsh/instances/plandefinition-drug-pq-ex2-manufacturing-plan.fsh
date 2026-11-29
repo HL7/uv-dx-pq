@@ -6,7 +6,7 @@ Usage: #example
 * extension.url = "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-history-of-process-pq"
 * extension.valueMarkdown = "This can be text about the history"
 * url = "http://example-server.com/fhir/PlanDefinition/plandefinition-drug-pq-ex2-manufacturing-plan"
-* title = "Process 1.0"
+* title = "Manufacturing Plan - Process 1.0"
 * type.coding[0] = $plan-definition-type#workflow-definition "Workflow Definition"
 * type.coding[+] = $pharmaceutical-plan-type#manufacturing-process "Manufacturing Process"
 * status = #active

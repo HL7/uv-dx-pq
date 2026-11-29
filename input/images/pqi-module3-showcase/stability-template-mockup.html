@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="en"><head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>PQI Stability Bundle Template — Drug Product</title>
   <style>
     :root {
@@ -40,7 +39,7 @@
       padding: 28px 20px 80px;
     }
 
-    header.hero {
+    .hero {
       background: linear-gradient(135deg, #0e7490 0%, #0c8199 100%);
       color: #fff;
       border-radius: 20px;
@@ -49,7 +48,7 @@
       position: relative;
       overflow: hidden;
     }
-    header.hero::after {
+    .hero::after {
       content: "";
       position: absolute;
       inset: auto -40px -60px auto;
@@ -337,7 +336,7 @@
     .chip.bad { background: #fef2f2; border-color: #fecaca; color: var(--bad); }
 
     .preview-card { margin-top: 18px; padding: 16px 18px; }
-    .preview-card h3 { margin: 0 0 8px; font-size: 1rem; }
+    .preview-card h2, .preview-card h3 { margin: 0 0 8px; font-size: 1rem; }
     .preview-meta {
       display: flex;
       flex-wrap: wrap;
@@ -485,7 +484,7 @@
 <body>
   <!--ReleaseHeader--><p id="publish-box">Publish Box goes here</p><!--EndReleaseHeader-->
   <div class="app">
-    <header class="hero">
+    <div class="hero" role="banner">
       <p class="eyebrow">HL7 PQI · Domain 12 · Drug Product Stability</p>
       <h1>Stability Collection Bundle Template</h1>
       <p>
@@ -499,7 +498,7 @@
         <button class="btn btn-secondary" type="button" id="btnExport">Export Bundle JSON</button>
         <button class="btn btn-secondary" type="button" id="btnCopy">Copy JSON</button>
       </div>
-    </header>
+    </div>
 
     <div class="view-toolbar" id="viewToolbar">
       <div class="seg" id="viewSwitch" role="group" aria-label="View mode">
@@ -514,27 +513,28 @@
     </div>
 
     <div class="layout">
-      <section class="stepper">
-        <nav class="step-nav" id="stepNav" aria-label="Wizard steps"></nav>
+      <div class="stepper">
+        <div class="step-nav" id="stepNav" aria-label="Wizard steps" role="navigation"></div>
         <div class="status-bar" id="statusChips"></div>
-      </section>
+      </div>
 
-      <main>
-        <section class="panel" id="stepPanel"></section>
+      <div role="main">
+        <div class="panel" id="stepPanel"></div>
 
-        <section class="preview-card">
-          <h3>Live Bundle preview</h3>
+        <div class="preview-card">
+          <h2>Live Bundle preview</h2>
           <div class="preview-meta" id="previewMeta"></div>
           <pre id="bundlePreview"></pre>
-        </section>
-      </main>
+        </div>
+      </div>
     </div>
 
-    <section class="paper-doc" id="paperView" hidden="hidden"></section>
+    <div class="paper-doc" id="paperView" hidden="hidden"></div>
   </div>
 
   <div class="toast" id="toast" role="status"></div>
 
   <script src="stability-template-mockup.js"></script>
-</body>
-</html>
+
+
+</body></html>

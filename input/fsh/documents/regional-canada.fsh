@@ -118,7 +118,7 @@ Description: "The Health Canada Certified Product Information Document template 
 
 ValueSet: VsHcCpidDocumentTypePq
 Id: vs-hc-cpid-document-type-pq
-Title: "Health Canada CPID Document Type PQ"
+Title: "Health Canada CPID Document Type PQ (all)"
 Description: "All Health Canada CPID document types."
 * ^status = #active
 * ^experimental = false
@@ -136,7 +136,6 @@ Description: "Maps each CPID-CE and CPID-B heading to the Module 3.2 heading who
 * status = #active
 * experimental = false
 * jurisdiction = urn:iso:std:iso:3166#CA "Canada"
-* sourceScopeCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-hc-cpid-ce-section-pq"
 * group[0].source = "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/hc-cpid-section-pq"
 * group[0].target = "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq"
 * group[0].element[0].code = #CE-2.3.S

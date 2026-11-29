@@ -22,6 +22,7 @@ Description: "Compatibility domain: This Bundle profile represents the structure
     Result-Observations 1..* and
     Organization 1..*
 * entry[Product-Identification].resource only MedicinalProductDefinitionDrugProductPq
+* entry[Product-Ingredient].resource only IngredientDrugPq
 * entry[Batch-Lot-Information].resource only MedicationBatchInformationDrugPq
 * entry[Protocol].resource only PlanDefinitionDrugPq
 * entry[Test-Method].resource only ObservationDefinitionTestMethodPq

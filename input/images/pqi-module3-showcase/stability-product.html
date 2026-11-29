@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" data-theme="dark"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Drug Product Stability Study - PQI</title>
     <style>
         :root[data-theme="dark"] {
@@ -503,7 +502,7 @@
             <div class="card">
                 <h3>Study Conclusion</h3>
                 <div class="conclusion-box" onclick="openDrawer('DiagnosticReport/diagnosticreport-analysis-drug-pq-stability-prod')">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
                     <span>The shelf life can be <strong>18 months</strong></span>
                 </div>
             </div>
@@ -537,7 +536,7 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>Long-Term</strong><br><small>25°C/60% RH</small></td>
+                        <td><strong>Long-Term</strong><br/><span style="font-size: 0.85em;">25°C/60% RH</span></td>
                         <td><span class="pill xyz">XYZ</span></td>
                         <td><span class="pill x">X</span></td>
                         <td><span class="pill x">X</span></td>
@@ -547,7 +546,7 @@
                         <td><span class="pill xy">XY</span></td>
                     </tr>
                     <tr>
-                        <td><strong>Accelerated</strong><br><small>40°C/75% RH</small></td>
+                        <td><strong>Accelerated</strong><br/><span style="font-size: 0.85em;">40°C/75% RH</span></td>
                         <td><span class="pill xyz amber">XYZ</span></td>
                         <td><span class="pill x amber">X</span></td>
                         <td><span class="pill x amber">X</span></td>
@@ -559,8 +558,8 @@
                 </tbody>
             </table>
             <p style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 1rem;">
-                <strong>X</strong> = Description + Degradation + Water Content &nbsp;&nbsp;|&nbsp;&nbsp; 
-                <strong>Y</strong> = Microbiological Quality &nbsp;&nbsp;|&nbsp;&nbsp; 
+                <strong>X</strong> = Description + Degradation + Water Content   |   
+                <strong>Y</strong> = Microbiological Quality   |   
                 <strong>Z</strong> = Uniformity of Dosage Units
             </p>
         </div>
@@ -575,13 +574,13 @@
                 <div class="legend-item"><div class="legend-color" style="background: currentColor;"></div>Total</div>
             </div>
             
-            <svg class="chart-svg" viewBox="0 0 800 300" preserveAspectRatio="none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="chart-svg" viewBox="0 0 800 300" preserveAspectRatio="none">
                 <!-- Grid -->
-                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="85" x2="800" y2="85" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="150" x2="800" y2="150" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="215" x2="800" y2="215" stroke="var(--border-color)" stroke-dasharray="4" />
-                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--border-color)" />
+                <line x1="50" y1="20" x2="800" y2="20" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="85" x2="800" y2="85" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="150" x2="800" y2="150" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="215" x2="800" y2="215" stroke="var(--border-color)" stroke-dasharray="4"></line>
+                <line x1="50" y1="280" x2="800" y2="280" stroke="var(--border-color)"></line>
                 
                 <!-- Y-Axis Labels -->
                 <text x="40" y="25" fill="var(--text-secondary)" font-size="12" text-anchor="end">2.5%</text>
@@ -595,34 +594,34 @@
                 <text x="700" y="298" fill="var(--text-secondary)" font-size="12" text-anchor="middle">18 months</text>
 
                 <!-- Limit Lines -->
-                <line x1="50" y1="41" x2="800" y2="41" stroke="var(--accent-danger)" stroke-dasharray="6" stroke-width="2" />
+                <line x1="50" y1="41" x2="800" y2="41" stroke="var(--accent-danger)" stroke-dasharray="6" stroke-width="2"></line>
                 <text x="790" y="35" fill="var(--accent-danger)" font-size="12" text-anchor="end">Total Limit (2.3%)</text>
                 
-                <line x1="50" y1="197" x2="800" y2="197" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2" />
+                <line x1="50" y1="197" x2="800" y2="197" stroke="var(--accent-warning)" stroke-dasharray="6" stroke-width="2"></line>
                 <text x="790" y="191" fill="var(--accent-warning)" font-size="12" text-anchor="end">Imp 1 Limit (0.8%)</text>
 
                 <!-- Data Lines (Initial -> 18m mapped to X: 100 -> 700, Y: mapped 0->280, 2.5->20, span 260. Y = 280 - (value / 2.5) * 260 ) -->
                 <!-- Imp 1: 0.101 -> 0.501 (Y: 269.5 -> 227.9) -->
-                <polyline points="100,269.5 700,227.9" fill="none" stroke="#6366f1" stroke-width="3" />
-                <circle cx="100" cy="269.5" r="5" fill="#6366f1" />
-                <circle cx="700" cy="227.9" r="5" fill="#6366f1" />
+                <polyline points="100,269.5 700,227.9" fill="none" stroke="#6366f1" stroke-width="3"></polyline>
+                <circle cx="100" cy="269.5" r="5" fill="#6366f1"></circle>
+                <circle cx="700" cy="227.9" r="5" fill="#6366f1"></circle>
                 <text x="715" y="232" fill="#6366f1" font-size="12">0.50%</text>
 
                 <!-- Imp 2: 0.201 -> 0.221 (Y: 259.1 -> 257) -->
-                <polyline points="100,259.1 700,257" fill="none" stroke="#a855f7" stroke-width="3" />
-                <circle cx="100" cy="259.1" r="5" fill="#a855f7" />
-                <circle cx="700" cy="257" r="5" fill="#a855f7" />
+                <polyline points="100,259.1 700,257" fill="none" stroke="#a855f7" stroke-width="3"></polyline>
+                <circle cx="100" cy="259.1" r="5" fill="#a855f7"></circle>
+                <circle cx="700" cy="257" r="5" fill="#a855f7"></circle>
                 <text x="715" y="261" fill="#a855f7" font-size="12">0.22%</text>
 
                 <!-- Imp 3: 0.201 -> 0.221 (Y: 259.1 -> 257) (slightly offset for visibility) -->
-                <polyline points="100,261 700,259" fill="none" stroke="#14b8a6" stroke-width="3" />
-                <circle cx="100" cy="261" r="5" fill="#14b8a6" />
-                <circle cx="700" cy="259" r="5" fill="#14b8a6" />
+                <polyline points="100,261 700,259" fill="none" stroke="#14b8a6" stroke-width="3"></polyline>
+                <circle cx="100" cy="261" r="5" fill="#14b8a6"></circle>
+                <circle cx="700" cy="259" r="5" fill="#14b8a6"></circle>
 
                 <!-- Total: 0.801 -> 1.201 (Y: 196.7 -> 155.1) -->
-                <polyline points="100,196.7 700,155.1" fill="none" stroke="currentColor" stroke-width="4" />
-                <circle cx="100" cy="196.7" r="6" fill="currentColor" />
-                <circle cx="700" cy="155.1" r="6" fill="currentColor" />
+                <polyline points="100,196.7 700,155.1" fill="none" stroke="currentColor" stroke-width="4"></polyline>
+                <circle cx="100" cy="196.7" r="6" fill="currentColor"></circle>
+                <circle cx="700" cy="155.1" r="6" fill="currentColor"></circle>
                 <text x="715" y="159" fill="currentColor" font-size="12" font-weight="bold">1.20%</text>
             </svg>
         </div>
@@ -766,7 +765,7 @@
         <h2 class="section-title">FHIR Resource Explorer</h2>
         <div style="margin-bottom: 3rem;">
             <!-- Tree Root -->
-            <details class="tree-node" open>
+            <details class="tree-node" open="open">
                 <summary class="tree-summary">
                     <span class="tree-icon">▼ 📄</span>
                     DiagnosticReport
@@ -775,7 +774,7 @@
                 </summary>
                 <div class="tree-children">
                     <!-- Child 1 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 📋</span>
                             PlanDefinition
@@ -825,7 +824,7 @@
                         </div>
                     </details>
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -893,9 +892,9 @@
                 </div>
             </details>
         </div>
-                    </details>
+                    
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -961,11 +960,11 @@
 </div>
                     </details>
                 </div>
-            </details>
-        </div>
-                    </details>
+            
+        
+                    
                     <!-- Child 2 -->
-                    <details class="tree-node" open>
+                    <details class="tree-node" open="open">
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
@@ -999,9 +998,9 @@
                             <span class="tree-badge">2 resources</span>
                         </summary>
                     </details>
-                </div>
-            </details>
-        </div>
+                
+            
+        
 
         <!-- Related Module 3 Resources -->
         <h2 class="section-title">Related Module 3 Documents</h2>
@@ -1155,17 +1154,17 @@
         </div>
 
         <div class="footer">
-            <p>Module 3 Quality Showcase &nbsp;|&nbsp; <a href="stability-substance.html">View Drug Substance Stability (S.7) &rarr;</a></p>
-            <p><small>Based on bundle-drug-stability-pq-ex1-prod.xml</small></p>
+            <p>Module 3 Quality Showcase  |  <a href="stability-substance.html">View Drug Substance Stability (S.7) →</a></p>
+            <p><span style="font-size: 0.85em;">Based on bundle-drug-stability-pq-ex1-prod.xml</span></p>
         </div>
-    </div>
+    
 
     <!-- Drawer Overlay -->
     <div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
     <div class="drawer" id="resource-drawer">
         <div class="drawer-header">
             <h3 id="drawer-title">Resource Detail</h3>
-            <button class="drawer-close" onclick="closeDrawer()">&times;</button>
+            <button class="drawer-close" onclick="closeDrawer()">×</button>
         </div>
         <div class="drawer-content" id="drawer-content">
             <!-- Dynamic content injected by JS -->
@@ -1173,17 +1172,10 @@
     </div>
 
     <!-- Drawer Overlay -->
-    <div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
-    <div class="drawer" id="resource-drawer">
-        <div class="drawer-header">
-            <h3 id="drawer-title">Resource Detail</h3>
-            <button class="drawer-close" onclick="closeDrawer()">&times;</button>
-        </div>
-        <div class="drawer-content" id="drawer-content">
-            <!-- Dynamic content injected by JS -->
-        </div>
-    </div>
+    
+    
 
     <script src="pqi-showcase.js"></script>
-</body>
-</html>
+
+
+</body></html>

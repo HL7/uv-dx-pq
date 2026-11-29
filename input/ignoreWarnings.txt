@@ -18,6 +18,12 @@ No definition can be found for the system http://standardterms.edqm.eu, and the 
 # This IG contains 8 example codes systems, which are not expected to be moved to THO. The concepts in the code systems are ONLY used to create value sets bound with Example binding strength and the name of each code system ends in the string "Example" to clarify that the code system is only to be used for example bindings and should not be used in production instances (see https://confluence.hl7.org/display/TSMG/Terminology+Play+Book).
 Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
+# The core textLink extension (Extensions Pack) is currently limited to Narrative. PQI Types 3 and 4 use it on Composition.section.entry
+# (0..*) to link an entry to the narrative span(s) that discuss it. FMG has confirmed the extension will be updated to allow this
+# context; remove this entry once the updated Extensions Pack is released. The pattern pins the extension version on purpose, so the
+# suppression stops applying (and the messages reappear) if a newer version is used without the context change.
+%textLink v5.4.1 is not allowed to be used at this point%
+
 # Known OID error
 ERROR: ImplementationGuide/hl7.fhir.uv.pharm-quality: ImplementationGuide.definition.extension[0].extension[0].value.ofType(code): The value provided ('auto-oid-root') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|0.1.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'auto-oid-root' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|0.1.0'; The provided code '#auto-oid-root' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|0.1.0')
 

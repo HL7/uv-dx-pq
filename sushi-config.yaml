@@ -21,6 +21,8 @@ publisher:
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
     valueCode: brr
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+    valueCode: trial-use
 
 pages:
   index.md:
@@ -180,6 +182,10 @@ parameters:
   special-url:
     - http://terminology.hl7.org/CodeSystem/batch-designation
     - http://terminology.hl7.org/CodeSystem/container-orientation
+    - http://terminology.hl7.org/CodeSystem/container-closure-type
+    - http://terminology.hl7.org/CodeSystem/device-property
+    - http://terminology.hl7.org/CodeSystem/diagram-type
+    - http://terminology.hl7.org/CodeSystem/drug-substance-or-product-color
     - http://terminology.hl7.org/CodeSystem/equipment-class
     - http://terminology.hl7.org/CodeSystem/history-of-process
     - http://terminology.hl7.org/CodeSystem/impurity-origin

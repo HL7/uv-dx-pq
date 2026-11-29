@@ -55,11 +55,10 @@ Manufacturing process description and details about unit operations, process par
     - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.2.2_Description_Manufacturing.pdf ">3.2.S.2.2 Description of Manufacturing Process and Process Controls</a>
 
 **XML and JSON examples** of synthetic CTD data:
-- <a href="Bundle-bundle-product-manufacturing-pq-ex2-sub.xml.html">Substance Manufacturing Process example XML</a>
-- <a href="Bundle-bundle-product-manufacturing-pq-ex2-sub.json.html">Substance Manufacturing Process example JSON</a>
+- Substance Manufacturing Process example: not yet published in this IG
 
 **HTML presentation example** of synthetic CTD data:
 - <a href="mnf_process_rend_s.html">Substance Manufacturing Process</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Manufacturing Process](artifacts.html#manufacturing-process)

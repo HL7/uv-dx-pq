@@ -55,11 +55,10 @@ Provide details about drug substance and drug product components, materials, and
 - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.5_Reference_Standards_or_Materials.pdf ">3.2.S.5 Reference Standards or Materials</a> (3.2.P.6 Reference Standards or Materials is similar.)
 
 **XML and JSON examples** of synthetic quality data:
-- <a href="Bundle-bundle-drug-reference-standards-pq-ex2-sub.xml.html">Substance Reference Standards or Materials example XML</a>
-- <a href="Bundle-bundle-drug-reference-standards-pq-ex2-sub.json.html">Substance Reference Standards or Materials example JSON</a>
+- Substance Reference Standards or Materials example: not yet published in this IG
 
 **HTML presentation example** of synthetic quality data:
 - <a href="composition_rend_s.html">Substance Reference Standards or Materials</a>  - Note that HTML examples represent ways to create human-readable output using structured quality data (see section 1.2 Scope).
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Composition](artifacts.html#composition)

@@ -330,4 +330,4 @@
 <hr style="border:none; border-top:1px solid #e5e7eb; margin:0 0 32px;"/>
 
 ### Profiles 
-See [Artifacts Index: Domain Bundle Profiles](artifacts.html#domain-bundle-profiles)
+See [Artifacts Index: Stability Study](artifacts.html#stability)

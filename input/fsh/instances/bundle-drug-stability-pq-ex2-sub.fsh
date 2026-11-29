@@ -4,8 +4,8 @@ Usage: #example
 Title: "Example: Bundle – Stability, substance"
 Description: "Example of Bundle – Stability for drug substance."
 * type = #collection
-* entry[0].fullUrl = "http://example.com/SubstanceDefinition/substance-drug-pq-ex1"
-* entry[0].resource = substance-drug-pq-ex1
+* entry[0].fullUrl = "http://example.com/SubstanceDefinition/substancedefinition-component-substance-drug-pq-ex1"
+* entry[0].resource = substancedefinition-component-substance-drug-pq-ex1
 * entry[1].fullUrl = "http://example.com/SpecimenDefinition/specimendefinition-drug-pq-ex1"
 * entry[1].resource = specimendefinition-drug-pq-ex1
 * entry[2].fullUrl = "http://example.com/Substance/substance-drug-pq-ex1"
@@ -24,7 +24,7 @@ Description: "Example of Bundle – Stability for drug substance."
 * entry[8].resource = observation-test-result-longterm25c-initial-1
 * entry[9].fullUrl = "http://example.com/Organization/organization-drug-pq-ex1"
 * entry[9].resource = organization-drug-pq-ex1
-* entry[10].fullUrl = "http://example.com/Organization/organization-drug-pq-ex1"
-* entry[10].resource = organization-drug-pq-ex1
-* entry[11].fullUrl = "http://example.com/Organization/organization-drug-pq-ex1"
-* entry[11].resource = organization-drug-pq-ex1
+* entry[10].fullUrl = "http://example.com/Organization/organization-drug-pq-ex2"
+* entry[10].resource = organization-drug-pq-ex2
+* entry[11].fullUrl = "http://example.com/Organization/organization-drug-pq-ex3"
+* entry[11].resource = organization-drug-pq-ex3

@@ -118,7 +118,7 @@ w("* ^status = #active"); w("* ^experimental = false"); w("* ^caseSensitive = tr
 w('* #cpid-ce "Certified Product Information Document - Chemical Entities" "CPID-CE for New Drug Submissions and Abbreviated New Drug Submissions of synthetic or semi-synthetic drugs (Part C, Division 8 of the Food and Drug Regulations)."')
 w('* #cpid-b "Certified Product Information Document - Biologics (Schedule D drugs)" "CPID-B for biologic (Schedule D) drugs."')
 w("")
-w("ValueSet: VsHcCpidDocumentTypePq"); w("Id: vs-hc-cpid-document-type-pq"); w('Title: "Health Canada CPID Document Type PQ"'); w('Description: "All Health Canada CPID document types."')
+w("ValueSet: VsHcCpidDocumentTypePq"); w("Id: vs-hc-cpid-document-type-pq"); w('Title: "Health Canada CPID Document Type PQ (all)"'); w('Description: "All Health Canada CPID document types."')
 w("* ^status = #active"); w("* ^experimental = false"); w('* ^jurisdiction = urn:iso:std:iso:3166#CA "Canada"'); w("* include codes from system HcCpidDocumentTypePq"); w("")
 w("Instance: hc-cpid-to-ctd-pq"); w("InstanceOf: ConceptMap"); w("Usage: #definition")
 w('Title: "Health Canada CPID headings to ICH M4Q(R1) Module 3.2 headings"')
@@ -126,7 +126,6 @@ w('Description: "Maps each CPID-CE and CPID-B heading to the Module 3.2 heading 
 w("* url = \"http://hl7.org/fhir/uv/pharm-quality/ConceptMap/hc-cpid-to-ctd-pq\"")
 w("* name = \"HcCpidToCtdPq\""); w("* title = \"Health Canada CPID headings to ICH M4Q(R1) Module 3.2 headings\"")
 w("* status = #active"); w("* experimental = false"); w('* jurisdiction = urn:iso:std:iso:3166#CA "Canada"')
-w('* sourceScopeCanonical = "http://hl7.org/fhir/uv/pharm-quality/ValueSet/vs-hc-cpid-ce-section-pq"')
 w("* group[0].source = \"%s\"" % CS_URL); w("* group[0].target = \"%s\"" % CTD_URL)
 i=0
 for c,d,dep,src in CE+B:
