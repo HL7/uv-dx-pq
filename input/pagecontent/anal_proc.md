@@ -2,58 +2,67 @@
 
 ### At a glance
 
-| | |
-|---|---|
-| **CTD headings, drug product** | 3.2.P.5.2 Analytical Procedures |
-| **CTD headings, drug substance** | 3.2.S.4.2 Analytical Procedures |
-| **Type 1 templates** | [3.2.P.5](Bundle-bundle-pqi-type1-template-3-2-p-5.html) · [3.2.S.4](Bundle-bundle-pqi-type1-template-3-2-s-4.html) |
-| **Main profiles** | [ObservationDefinition](StructureDefinition-ObservationDefinition-test-method-drug-pq.html) · [ActivityDefinition](StructureDefinition-ActivityDefinition-test-drug-pq.html) · [SpecimenDefinition](StructureDefinition-SpecimenDefinition-drug-pq.html) |
-| **PQI types** | Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="linked" %} |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.5.2 Analytical Procedures</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.4.2 Analytical Procedures</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-5.html">3.2.P.5</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-4.html">3.2.S.4</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ObservationDefinition-test-method-drug-pq.html">ObservationDefinition</a> · <a href="StructureDefinition-ActivityDefinition-test-drug-pq.html">ActivityDefinition</a> · <a href="StructureDefinition-SpecimenDefinition-drug-pq.html">SpecimenDefinition</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="linked" %}</td></tr>
+</tbody></table>
 
 Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.html) (ICH M4Q(R1) headings).
 
 ### In a PQI document
 
-| Type | Badge | What happens to this domain | Guide |
-|---|---|---|---|
-| 1 | {% include type-badge.html kind="none" %} | The narrative and tables under 3.2.P.5.2, 3.2.S.4.2 are carried as authored in the Type 1 document, under coded headings. No domain resources. | [Build Type 1](build_type1.html) |
-| 2 | {% include type-badge.html kind="none" %} | No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference. | [Build Type 2](build_type2.html) |
-| 3 | {% include type-badge.html kind="linked" %} | The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below). | [Build Type 3](build_type3.html) |
-| 4 | {% include type-badge.html kind="linked" %} | Not replaceable. Method descriptions stay narrative; entries link to ObservationDefinition and ActivityDefinition as in Type 3. | [Build Type 4](build_type4.html) |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:7%;">Type</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:18%;">Badge</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">What happens to this domain</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:14%;">Guide</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">1</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative and tables under 3.2.P.5.2, 3.2.S.4.2 are carried as authored in the Type 1 document, under coded headings. No domain resources.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type1.html">Build Type 1</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">2</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type2.html">Build Type 2</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="linked" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below).</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type3.html">Build Type 3</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">4</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="linked" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Not replaceable. Method descriptions stay narrative; entries link to ObservationDefinition and ActivityDefinition as in Type 3.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type4.html">Build Type 4</a></td></tr>
+</tbody></table>
 
 #### Type 3 textLink patterns
 
-| Typical phrase in the narrative | Links to |
-|---|---|
-| a method name, e.g. &ldquo;HPLC assay&rdquo; | ObservationDefinition |
-| &ldquo;Ph. Eur. 2.9.3&rdquo; | ObservationDefinition (method) |
-| a sample preparation step | ActivityDefinition |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:55%;">Typical phrase in the narrative</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Links to</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">a method name, e.g. &ldquo;HPLC assay&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">ObservationDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ldquo;Ph. Eur. 2.9.3&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">ObservationDefinition (method)</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">a sample preparation step</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">ActivityDefinition</td></tr>
+</tbody></table>
 
 ### Resource model
 
 #### Drug product
 
-<img src="analytical procedures.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
+<div style="clear:both; margin:12px 0 16px;"><img src="analytical procedures.png" alt="FHIR resources for this part of the domain" style="display:block; float:none; max-width:100%; width:700px; height:auto; border:1px solid #e5e7eb; border-radius:8px;"/></div>
 
-| Resource | Role in this domain |
-|---|---|
-| [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) | The drug product |
-| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | Substances used during the analysis process |
-| [PlanDefinition](StructureDefinition-PlanDefinition-drug-pq.html) | Describes the analysis process |
-| [SpecimenDefinition](StructureDefinition-SpecimenDefinition-drug-pq.html) | Describes the storage conditions and duration for each test |
-| [ObservationDefinition](StructureDefinition-ObservationDefinition-test-method-drug-pq.html) | Each individual analysis test and acceptance criteria; also used to group tests |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:32%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-MedicinalProductDefinition-drug-product-pq.html">MedicinalProductDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The drug product</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Substances used during the analysis process</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Describes the analysis process</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SpecimenDefinition-drug-pq.html">SpecimenDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Describes the storage conditions and duration for each test</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ObservationDefinition-test-method-drug-pq.html">ObservationDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Each individual analysis test and acceptance criteria; also used to group tests</td></tr>
+</tbody></table>
 
 #### Drug substance
 
-<img src="substance_analytical_procedures.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
+<div style="clear:both; margin:12px 0 16px;"><img src="substance_analytical_procedures.png" alt="FHIR resources for this part of the domain" style="display:block; float:none; max-width:100%; width:700px; height:auto; border:1px solid #e5e7eb; border-radius:8px;"/></div>
 
-| Resource | Role in this domain |
-|---|---|
-| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | Substances to be analyzed and also ones used during the analysis process |
-| [PlanDefinition](StructureDefinition-PlanDefinition-drug-pq.html) | Describes the analysis process |
-| [DeviceDefinition](StructureDefinition-DeviceDefinition-drug-pq.html) | Devices/equipment used during testing |
-| [SpecimenDefinition](StructureDefinition-SpecimenDefinition-drug-pq.html) | Describes the storage conditions and duration for each test |
-| [ObservationDefinition](StructureDefinition-ObservationDefinition-test-method-drug-pq.html) | Each individual analysis test and acceptance criteria; also used to group tests |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:32%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Substances to be analyzed and also ones used during the analysis process</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Describes the analysis process</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-DeviceDefinition-drug-pq.html">DeviceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Devices/equipment used during testing</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SpecimenDefinition-drug-pq.html">SpecimenDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Describes the storage conditions and duration for each test</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ObservationDefinition-test-method-drug-pq.html">ObservationDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Each individual analysis test and acceptance criteria; also used to group tests</td></tr>
+</tbody></table>
 
 ### Examples
 
@@ -63,13 +72,6 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.5.2_Analytical_Procedures-G1113-Assay-ID-Deg-Sample-Prep.pdf">3.2.P.5.2 Analytical Procedures</a>
 - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.4.2_Analytical_Procedures-G1112-PSD-Method.pdf">3.2.S.4.2 Analytical Procedures</a>
-
-**HTML renderings** of structured data. These still use the earlier synthetic product and will be replaced with Sakura Bloom renderings:
-
-- <a href="anal_proc_rend_p.html">Drug product</a>
-- <a href="anal_proc_rend_s.html">Drug substance</a>
-
-**Earlier domain resource examples** (to be retired with the domain Bundle profiles): [analytical-procedure](Bundle-bundle-analytical-procedure-pq-ex1.html)
 
 
 ### Profiles

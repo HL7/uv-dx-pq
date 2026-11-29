@@ -2,32 +2,37 @@
 
 ### At a glance
 
-| | |
-|---|---|
-| **CTD headings, drug product** | 3.2.P.8.1 Stability Summary and Conclusion<br/>3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.P.8.3 Stability Data |
-| **CTD headings, drug substance** | 3.2.S.7.1 Stability Summary and Conclusions<br/>3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.S.7.3 Stability Data |
-| **Type 1 templates** | [3.2.P.8](Bundle-bundle-pqi-type1-template-3-2-p-8.html) · [3.2.S.7](Bundle-bundle-pqi-type1-template-3-2-s-7.html) |
-| **Main profiles** | [PlanDefinition](StructureDefinition-PlanDefinition-drug-pq.html) · [SpecimenDefinition](StructureDefinition-SpecimenDefinition-drug-pq.html) · [Specimen](StructureDefinition-Specimen-drug-pq.html) · [Observation](StructureDefinition-Observation-test-result-drug-pq.html) · [DiagnosticReport](StructureDefinition-DiagnosticReport-analysis-drug-pq.html) |
-| **PQI types** | Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="mixed" %} |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.8.1 Stability Summary and Conclusion<br/>3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.P.8.3 Stability Data</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.7.1 Stability Summary and Conclusions<br/>3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment<br/>3.2.S.7.3 Stability Data</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-8.html">3.2.P.8</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-7.html">3.2.S.7</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a> · <a href="StructureDefinition-SpecimenDefinition-drug-pq.html">SpecimenDefinition</a> · <a href="StructureDefinition-Specimen-drug-pq.html">Specimen</a> · <a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a> · <a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="mixed" %}</td></tr>
+</tbody></table>
 
 Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.html) (ICH M4Q(R1) headings).
 
 ### In a PQI document
 
-| Type | Badge | What happens to this domain | Guide |
-|---|---|---|---|
-| 1 | {% include type-badge.html kind="none" %} | The narrative and tables under 3.2.P.8.1, 3.2.P.8.2, 3.2.P.8.3, 3.2.S.7.1, 3.2.S.7.2, 3.2.S.7.3 are carried as authored in the Type 1 document, under coded headings. No domain resources. | [Build Type 1](build_type1.html) |
-| 2 | {% include type-badge.html kind="none" %} | No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference. | [Build Type 2](build_type2.html) |
-| 3 | {% include type-badge.html kind="linked" %} | The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below). | [Build Type 3](build_type3.html) |
-| 4 | {% include type-badge.html kind="mixed" %} | 3.2.S.7.3 / 3.2.P.8.3 are replaceable (invariant <code>pqi-t4-stab</code>): entries resolve to DiagnosticReport, Observation and Specimen. The summary and conclusions (3.2.S.7.1 / 3.2.P.8.1) stay narrative. | [Build Type 4](build_type4.html) |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:7%;">Type</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:18%;">Badge</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">What happens to this domain</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:14%;">Guide</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">1</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative and tables under 3.2.P.8.1, 3.2.P.8.2, 3.2.P.8.3, 3.2.S.7.1, 3.2.S.7.2, 3.2.S.7.3 are carried as authored in the Type 1 document, under coded headings. No domain resources.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type1.html">Build Type 1</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">2</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type2.html">Build Type 2</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="linked" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below).</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type3.html">Build Type 3</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">4</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="mixed" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.7.3 / 3.2.P.8.3 are replaceable (invariant <code>pqi-t4-stab</code>): entries resolve to DiagnosticReport, Observation and Specimen. The summary and conclusions (3.2.S.7.1 / 3.2.P.8.1) stay narrative.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type4.html">Build Type 4</a></td></tr>
+</tbody></table>
 
 #### Type 3 textLink patterns
 
-| Typical phrase in the narrative | Links to |
-|---|---|
-| &ldquo;stored at 25&deg;C/60% RH for 36 months&rdquo; | PlanDefinition and SpecimenDefinition (storage condition) |
-| &ldquo;no significant change&rdquo; | DiagnosticReport (conclusion) |
-| a result at a time point | Observation |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:55%;">Typical phrase in the narrative</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Links to</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ldquo;stored at 25&deg;C/60% RH for 36 months&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">PlanDefinition and SpecimenDefinition (storage condition)</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ldquo;no significant change&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">DiagnosticReport (conclusion)</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">a result at a time point</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Observation</td></tr>
+</tbody></table>
 
 ### Resource model and examples
 
@@ -93,13 +98,8 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
       <!-- Card: Raw Data Examples -->
       <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:20px;">
-        <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Technical Artifacts</h3>
+        <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Source documents</h3>
         
-        <div style="margin-bottom:12px;">
-          <div style="font-size:.75em; font-weight:700; text-transform:uppercase; color:#6b7280; margin-bottom:6px;">FHIR Bundles</div>
-          <a href="Bundle-bundle-drug-stability-pq-ex1-prod.html" style="display:inline-block; background:#f3f4f6; color:#374151; font-size:.8em; padding:4px 10px; border-radius:4px; text-decoration:none; margin-right:6px; margin-bottom:6px;">XML Instance</a>
-          <a href="Bundle-bundle-drug-stability-pq-ex1-prod.html" style="display:inline-block; background:#f3f4f6; color:#374151; font-size:.8em; padding:4px 10px; border-radius:4px; text-decoration:none;">JSON Instance</a>
-        </div>
         
         <div>
           <div style="font-size:.75em; font-weight:700; text-transform:uppercase; color:#6b7280; margin-bottom:6px;">Source Data (CTD PDF)</div>
@@ -166,13 +166,8 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
       <!-- Card: Raw Data Examples -->
       <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:20px;">
-        <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Technical Artifacts</h3>
+        <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Source documents</h3>
         
-        <div style="margin-bottom:12px;">
-          <div style="font-size:.75em; font-weight:700; text-transform:uppercase; color:#6b7280; margin-bottom:6px;">FHIR Bundles</div>
-          <a href="Bundle-bundle-drug-stability-pq-ex2-sub.html" style="display:inline-block; background:#f3f4f6; color:#374151; font-size:.8em; padding:4px 10px; border-radius:4px; text-decoration:none; margin-right:6px; margin-bottom:6px;">XML Instance</a>
-          <a href="Bundle-bundle-drug-stability-pq-ex2-sub.html" style="display:inline-block; background:#f3f4f6; color:#374151; font-size:.8em; padding:4px 10px; border-radius:4px; text-decoration:none;">JSON Instance</a>
-        </div>
         
         <div>
           <div style="font-size:.75em; font-weight:700; text-transform:uppercase; color:#6b7280; margin-bottom:6px;">Source Data (CTD PDF)</div>

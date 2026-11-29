@@ -28,6 +28,7 @@ Adds PQI document maturity Types 1–4 and a Build section that shows how to pro
 - Every domain page now follows one template: At a glance (CTD headings, Type 1 templates, profiles), In a PQI document (Type 1–4 behaviour and Type 3 textLink patterns), Resource model, Examples, Notes. Resource tables link straight to the profiles. (FHIR-nnnnn)
 - Reference standards (3.2.S.5 / 3.2.P.6) are listed under the Composition domain on the Type 4 build page, matching the Domains tab. (FHIR-nnnnn)
 - Removed "not yet published" placeholders and stale "section 1.2 Scope" references; fixed resource descriptions on the Identification, Composition and Organizations pages. (FHIR-nnnnn)
+- Removed the HTML rendering pages built on the earlier synthetic product, and the links from domain pages to the earlier domain Bundle examples. Sakura Bloom renderings will replace them. (FHIR-nnnnn)
 - Added this Change Log. (FHIR-nnnnn)
 
 ### Version = 1.0.0

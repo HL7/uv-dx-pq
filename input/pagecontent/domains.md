@@ -71,5 +71,5 @@
 </tbody>
 </table>
 </div>
-<p style="font-size:.85em; color:#6b7280;">Reference standards (3.2.S.5 / 3.2.P.6) belong to Composition. Batch/Lot Information and Batch Analysis share 3.2.S.4.4 / 3.2.P.5.4. Synthetic data renderings are linked from each domain page.</p>
+<p style="font-size:.85em; color:#6b7280;">Reference standards (3.2.S.5 / 3.2.P.6) belong to Composition. Batch/Lot Information and Batch Analysis share 3.2.S.4.4 / 3.2.P.5.4.</p>
 

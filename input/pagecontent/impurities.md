@@ -2,56 +2,65 @@
 
 ### At a glance
 
-| | |
-|---|---|
-| **CTD headings, drug product** | 3.2.P.5.5 Characterisation of Impurities |
-| **CTD headings, drug substance** | 3.2.S.3.2 Impurities |
-| **Type 1 templates** | [3.2.P.5](Bundle-bundle-pqi-type1-template-3-2-p-5.html) · [3.2.S.3](Bundle-bundle-pqi-type1-template-3-2-s-3.html) |
-| **Main profiles** | [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) · [Observation](StructureDefinition-Observation-test-result-drug-pq.html) · [ObservationDefinition](StructureDefinition-ObservationDefinition-test-method-drug-pq.html) · [DiagnosticReport](StructureDefinition-DiagnosticReport-analysis-drug-pq.html) |
-| **PQI types** | Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="linked" %} |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.5.5 Characterisation of Impurities</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.3.2 Impurities</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-5.html">3.2.P.5</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-3.html">3.2.S.3</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a> · <a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a> · <a href="StructureDefinition-ObservationDefinition-test-method-drug-pq.html">ObservationDefinition</a> · <a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="linked" %}</td></tr>
+</tbody></table>
 
 Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.html) (ICH M4Q(R1) headings).
 
 ### In a PQI document
 
-| Type | Badge | What happens to this domain | Guide |
-|---|---|---|---|
-| 1 | {% include type-badge.html kind="none" %} | The narrative and tables under 3.2.P.5.5, 3.2.S.3.2 are carried as authored in the Type 1 document, under coded headings. No domain resources. | [Build Type 1](build_type1.html) |
-| 2 | {% include type-badge.html kind="none" %} | No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference. | [Build Type 2](build_type2.html) |
-| 3 | {% include type-badge.html kind="linked" %} | The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below). | [Build Type 3](build_type3.html) |
-| 4 | {% include type-badge.html kind="linked" %} | Not replaceable. The discussion of origin, fate and qualification of impurities stays narrative; entries link to SubstanceDefinition, Observation and DiagnosticReport as in Type 3. | [Build Type 4](build_type4.html) |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:7%;">Type</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:18%;">Badge</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">What happens to this domain</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:14%;">Guide</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">1</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative and tables under 3.2.P.5.5, 3.2.S.3.2 are carried as authored in the Type 1 document, under coded headings. No domain resources.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type1.html">Build Type 1</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">2</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="none" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">No change from Type 1. Product data from the Type 2 domains (Identification, Composition, Organizations, Container Closure System) is available to reference.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type2.html">Build Type 2</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="linked" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The narrative is kept. Each section lists the domain resources in <code>section.entry</code>, and phrases in the text point to them with textLink (see the patterns below).</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type3.html">Build Type 3</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">4</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">{% include type-badge.html kind="linked" %}</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Not replaceable. The discussion of origin, fate and qualification of impurities stays narrative; entries link to SubstanceDefinition, Observation and DiagnosticReport as in Type 3.</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="build_type4.html">Build Type 4</a></td></tr>
+</tbody></table>
 
 #### Type 3 textLink patterns
 
-| Typical phrase in the narrative | Links to |
-|---|---|
-| an impurity name, e.g. &ldquo;Impurity B&rdquo; | SubstanceDefinition |
-| &ldquo;not more than 0.2%&rdquo; | ObservationDefinition (acceptance criterion) |
-| &ldquo;below the reporting threshold in all batches&rdquo; | DiagnosticReport (conclusion) |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:55%;">Typical phrase in the narrative</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Links to</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">an impurity name, e.g. &ldquo;Impurity B&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">SubstanceDefinition</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ldquo;not more than 0.2%&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">ObservationDefinition (acceptance criterion)</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ldquo;below the reporting threshold in all batches&rdquo;</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">DiagnosticReport (conclusion)</td></tr>
+</tbody></table>
 
 ### Resource model
 
 #### Drug product
 
-<img src="impurities_FHIR_resources.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
+<div style="clear:both; margin:12px 0 16px;"><img src="impurities_FHIR_resources.png" alt="FHIR resources for this part of the domain" style="display:block; float:none; max-width:100%; width:700px; height:auto; border:1px solid #e5e7eb; border-radius:8px;"/></div>
 
-| Resource | Role in this domain |
-|---|---|
-| [MedicinalProductDefinition](StructureDefinition-MedicinalProductDefinition-drug-product-pq.html) | The drug product |
-| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | The documented impurities |
-| [Medication](StructureDefinition-Medication-batch-information-drug-pq.html) | Describes the batches of the product that underwent testing for impurities |
-| [Observation](StructureDefinition-Observation-test-result-drug-pq.html) | The results of testing for impurities in the batches |
-| [Organization](StructureDefinition-Organization-drug-pq.html) | The company/site that performed the testing, or manufactured the batch |
-| [DiagnosticReport](StructureDefinition-DiagnosticReport-analysis-drug-pq.html) | Contains all results as a group, with conclusions |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:32%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-MedicinalProductDefinition-drug-product-pq.html">MedicinalProductDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The drug product</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The documented impurities</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Medication-batch-information-drug-pq.html">Medication</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Describes the batches of the product that underwent testing for impurities</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Observation-test-result-drug-pq.html">Observation</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The results of testing for impurities in the batches</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The company/site that performed the testing, or manufactured the batch</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-DiagnosticReport-analysis-drug-pq.html">DiagnosticReport</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Contains all results as a group, with conclusions</td></tr>
+</tbody></table>
 
 #### Drug substance
 
-<img src="impurities_substance_resources.png" alt="FHIR resources for this part of the domain" style="max-width:100%; width:700px; border:1px solid #e5e7eb; border-radius:8px;"/>
+<div style="clear:both; margin:12px 0 16px;"><img src="impurities_substance_resources.png" alt="FHIR resources for this part of the domain" style="display:block; float:none; max-width:100%; width:700px; height:auto; border:1px solid #e5e7eb; border-radius:8px;"/></div>
 
-| Resource | Role in this domain |
-|---|---|
-| [SubstanceDefinition](StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html) | The substance itself and its impurities as substances |
-| [DocumentReference](StructureDefinition-DocumentReference-drug-pq.html) | Image files e.g. for molecular structure |
+<table style="width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0 20px; clear:both;">
+<thead><tr><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top; width:32%;">Resource</th><th style="padding:9px 12px; border:1px solid #d0d0d0; background:#f9fafb; text-align:left; font-weight:700; vertical-align:top;">Role in this domain</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-SubstanceDefinition-component-substance-drug-pq.html">SubstanceDefinition</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The substance itself and its impurities as substances</td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-DocumentReference-drug-pq.html">DocumentReference</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Image files e.g. for molecular structure</td></tr>
+</tbody></table>
 
 ### Examples
 
@@ -61,13 +70,6 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.P.5.5_Characterisation_of_Impurities.pdf">3.2.P.5.5 Characterisation of Impurities</a>
 - <a href="https://github.com/HL7/uv-dx-pq/raw/master/input/examples-pdf/3.2.S.3.2_Impurities.pdf">3.2.S.3.2 Impurities</a>
-
-**HTML renderings** of structured data. These still use the earlier synthetic product and will be replaced with Sakura Bloom renderings:
-
-- <a href="impurities_rend_p.html">Drug product</a>
-- <a href="impurities_rend_s.html">Drug substance</a>
-
-**Earlier domain resource examples** (to be retired with the domain Bundle profiles): [product-impurities](Bundle-bundle-product-impurities-pq-ex1.html)
 
 
 ### Profiles
