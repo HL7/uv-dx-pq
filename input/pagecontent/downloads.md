@@ -16,12 +16,12 @@ In addition there are format specific definitions files.
 
 **PQI Type 1 templates:** blank PQI Type 1 documents with every ICH M4Q(R1) heading coded and each lowest-level heading marked "Not started", ready to load into a structured authoring tool:
 
-* [pqi-type1-templates.zip](pqi-type1-templates.zip): all templates in XML and JSON, with a README. One document for 2.3 Quality Overall Summary, and one per level-3 Module 3.2 heading: 3.2.S.1 to 3.2.S.7, 3.2.P.1 to 3.2.P.8, 3.2.A.1 to 3.2.A.3 and 3.2.R, plus all Module 3.2 templates in one document collection
-* Individual templates: [2.3](Bundle-bundle-pqi-type1-template-m23.html) · [Module 3.2 collection](Bundle-bundle-pqi-type1-template-m32-collection.html) · each Module 3.2 heading, e.g. [3.2.S.2](Bundle-bundle-pqi-type1-template-3-2-s-2.html) and [3.2.P.3](Bundle-bundle-pqi-type1-template-3-2-p-3.html) (see the [Artifacts](artifacts.html) page for all)
+* [pqi-type1-templates.zip](pqi-type1-templates.zip): all templates in XML and JSON, with a README. 55 documents: one for 2.3 Quality Overall Summary, and one per Module 3.2 document root heading (21 for 3.2.S, 29 for 3.2.P, 3.2.A.1 to 3.2.A.3 and 3.2.R), plus the 3.2.S, 3.2.P and Module 3.2 collections
+* Individual templates: [2.3](Bundle-bundle-pqi-type1-template-m23.html) · [Module 3.2 collection](Bundle-bundle-pqi-type1-template-m32-collection.html) · each Module 3.2 heading, e.g. [3.2.S.2.1](Bundle-bundle-pqi-type1-template-3-2-s-2-1.html) and [3.2.P.3.3](Bundle-bundle-pqi-type1-template-3-2-p-3-3.html) (see the [Artifacts](artifacts.html) page for all)
 
-Before use, replace the bracketed metadata ([Product name], [Applicant], subject and document date), give each Bundle a new identifier, and for each heading you complete set the narrative status to "additional" and remove its emptyReason.
+Before use, replace the bracketed metadata ([Product name], [Applicant], subject and document date), give each Bundle a new identifier, keep the jurisdiction at World unless the content is specific to one or more jurisdictions (set the 3.2.R jurisdiction to the regulator's), and for each heading you complete set the narrative status to "additional" and remove its emptyReason.
 
-**Synthetic data examples:** 3.2.P.3, 3.2.P.7 and 3.2.R (US), at each type:
+**Synthetic data examples:** a Module 3.2 collection holding a 3.2.P collection (3.2.P.3.1 to 3.2.P.3.5 and 3.2.P.7) and the 3.2.R (US) document, at each type:
 
 * [Type 1](Bundle-bundle-document-collection-pq-sakura-bloom-type1.html) · [Type 2](Bundle-bundle-document-collection-pq-sakura-bloom-type2.html) · [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 

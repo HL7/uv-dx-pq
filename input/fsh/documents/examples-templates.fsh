@@ -11,6 +11,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 2.3 Quality Overall Summary (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Quality Overall Summary"
 * section[0].code = CtdSectionPq#2.3 "Quality Overall Summary"
 * section[0].section[0].title = "Introduction"
@@ -132,7 +133,7 @@ Description: "Blank PQI Type 1 document with every M4Q(R1) Module 2.3 heading co
 * entry[composition].fullUrl = "urn:uuid:eb96cc7c-5445-511d-8b7e-3c0ae6641dde"
 * entry[composition].resource = composition-pqi-type1-template-m23
 
-Instance: composition-pqi-type1-template-3-2-s-1
+Instance: composition-pqi-type1-template-3-2-s-1-1
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -142,38 +143,27 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
-* title = "[Product name] - 3.2.S.1 General Information (PQI Type 1 template)"
-* section[0].title = "General Information"
-* section[0].code = CtdSectionPq#3.2.S.1 "General Information"
-* section[0].section[0].title = "Nomenclature"
-* section[0].section[0].code = CtdSectionPq#3.2.S.1.1 "Nomenclature"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Structure"
-* section[0].section[1].code = CtdSectionPq#3.2.S.1.2 "Structure"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "General Properties"
-* section[0].section[2].code = CtdSectionPq#3.2.S.1.3 "General Properties"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.S.1.1 Nomenclature (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Nomenclature"
+* section[0].code = CtdSectionPq#3.2.S.1.1 "Nomenclature"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-s-1
+Instance: bundle-pqi-type1-template-3-2-s-1-1
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.S.1 General Information"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.1 General Information, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.S.1.1 Nomenclature"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.1.1 Nomenclature, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:76c2039d-1c2d-5716-ac30-bc6ad494ae4c"
+* identifier.value = "urn:uuid:f5674cb1-64b1-57c8-af53-d4b7ad101dcb"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:91e3a475-7b15-53e8-9349-05b09473410d"
-* entry[composition].resource = composition-pqi-type1-template-3-2-s-1
+* entry[composition].fullUrl = "urn:uuid:e70c0a2e-d0ed-53e5-ab85-94a125c28e1b"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-1-1
 
-Instance: composition-pqi-type1-template-3-2-s-2
+Instance: composition-pqi-type1-template-3-2-s-1-2
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -183,53 +173,27 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
-* title = "[Product name] - 3.2.S.2 Manufacture (PQI Type 1 template)"
-* section[0].title = "Manufacture"
-* section[0].code = CtdSectionPq#3.2.S.2 "Manufacture"
-* section[0].section[0].title = "Manufacturer(s)"
-* section[0].section[0].code = CtdSectionPq#3.2.S.2.1 "Manufacturer(s)"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Description of Manufacturing Process and Process Controls"
-* section[0].section[1].code = CtdSectionPq#3.2.S.2.2 "Description of Manufacturing Process and Process Controls"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Control of Materials"
-* section[0].section[2].code = CtdSectionPq#3.2.S.2.3 "Control of Materials"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Controls of Critical Steps and Intermediates"
-* section[0].section[3].code = CtdSectionPq#3.2.S.2.4 "Controls of Critical Steps and Intermediates"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Process Validation and/or Evaluation"
-* section[0].section[4].code = CtdSectionPq#3.2.S.2.5 "Process Validation and/or Evaluation"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[5].title = "Manufacturing Process Development"
-* section[0].section[5].code = CtdSectionPq#3.2.S.2.6 "Manufacturing Process Development"
-* section[0].section[5].text.status = #empty
-* section[0].section[5].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[5].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.S.1.2 Structure (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Structure"
+* section[0].code = CtdSectionPq#3.2.S.1.2 "Structure"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-s-2
+Instance: bundle-pqi-type1-template-3-2-s-1-2
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.S.2 Manufacture"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2 Manufacture, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.S.1.2 Structure"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.1.2 Structure, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:e3257d1c-d0a7-58f8-8b4b-a85f1bfbd4f3"
+* identifier.value = "urn:uuid:ab2bc43d-7f58-50d4-b524-47b6ca9940aa"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:3018a751-415e-5278-a1e9-05aa226c9a06"
-* entry[composition].resource = composition-pqi-type1-template-3-2-s-2
+* entry[composition].fullUrl = "urn:uuid:a5091848-b2dd-522f-bd56-328ad282f7f5"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-1-2
 
-Instance: composition-pqi-type1-template-3-2-s-3
+Instance: composition-pqi-type1-template-3-2-s-1-3
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -239,33 +203,27 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
-* title = "[Product name] - 3.2.S.3 Characterisation (PQI Type 1 template)"
-* section[0].title = "Characterisation"
-* section[0].code = CtdSectionPq#3.2.S.3 "Characterisation"
-* section[0].section[0].title = "Elucidation of Structure and other Characteristics"
-* section[0].section[0].code = CtdSectionPq#3.2.S.3.1 "Elucidation of Structure and other Characteristics"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Impurities"
-* section[0].section[1].code = CtdSectionPq#3.2.S.3.2 "Impurities"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.S.1.3 General Properties (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "General Properties"
+* section[0].code = CtdSectionPq#3.2.S.1.3 "General Properties"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-s-3
+Instance: bundle-pqi-type1-template-3-2-s-1-3
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.S.3 Characterisation"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.3 Characterisation, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.S.1.3 General Properties"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.1.3 General Properties, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:8a624d61-c743-5fd7-9c18-3c8a3fda356d"
+* identifier.value = "urn:uuid:6e33a686-de6a-5fb6-9ba9-e6d947344e6c"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:c7acd4f5-bf85-527f-8369-fcadcac01e27"
-* entry[composition].resource = composition-pqi-type1-template-3-2-s-3
+* entry[composition].fullUrl = "urn:uuid:66a97d9c-1734-5fdd-ae06-303c0082659c"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-1-3
 
-Instance: composition-pqi-type1-template-3-2-s-4
+Instance: composition-pqi-type1-template-3-2-s-2-1
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -275,46 +233,385 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
-* title = "[Product name] - 3.2.S.4 Control of Drug Substance (PQI Type 1 template)"
-* section[0].title = "Control of Drug Substance"
-* section[0].code = CtdSectionPq#3.2.S.4 "Control of Drug Substance"
-* section[0].section[0].title = "Specification"
-* section[0].section[0].code = CtdSectionPq#3.2.S.4.1 "Specification"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Analytical Procedures"
-* section[0].section[1].code = CtdSectionPq#3.2.S.4.2 "Analytical Procedures"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Validation of Analytical Procedures"
-* section[0].section[2].code = CtdSectionPq#3.2.S.4.3 "Validation of Analytical Procedures"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Batch Analyses"
-* section[0].section[3].code = CtdSectionPq#3.2.S.4.4 "Batch Analyses"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Justification of Specification"
-* section[0].section[4].code = CtdSectionPq#3.2.S.4.5 "Justification of Specification"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.S.2.1 Manufacturer(s) (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Manufacturer(s)"
+* section[0].code = CtdSectionPq#3.2.S.2.1 "Manufacturer(s)"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-s-4
+Instance: bundle-pqi-type1-template-3-2-s-2-1
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.S.4 Control of Drug Substance"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4 Control of Drug Substance, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.S.2.1 Manufacturer(s)"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.1 Manufacturer(s), with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:27ef6160-e5ae-528c-84b4-c6976bae78fb"
+* identifier.value = "urn:uuid:70b02ef9-1c54-5e8d-8b24-1c7d35eef8b1"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:f978f162-075f-571a-a423-df1d52d701db"
-* entry[composition].resource = composition-pqi-type1-template-3-2-s-4
+* entry[composition].fullUrl = "urn:uuid:397984df-1168-550b-9c19-17888d4bfe51"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-1
+
+Instance: composition-pqi-type1-template-3-2-s-2-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.2.2 Description of Manufacturing Process and Process Controls (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Description of Manufacturing Process and Process Controls"
+* section[0].code = CtdSectionPq#3.2.S.2.2 "Description of Manufacturing Process and Process Controls"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-2-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.2.2 Description of Manufacturing Process and Process Controls"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.2 Description of Manufacturing Process and Process Controls, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:5107c60d-b521-5de5-ae04-0b601364491c"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:6bdbd954-b666-5cd1-bfe5-4f38f1ce5057"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-2
+
+Instance: composition-pqi-type1-template-3-2-s-2-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.2.3 Control of Materials (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Control of Materials"
+* section[0].code = CtdSectionPq#3.2.S.2.3 "Control of Materials"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-2-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.2.3 Control of Materials"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.3 Control of Materials, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:55435709-6e2d-5ba5-92d5-39f9b81ca228"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:ba6bdcf9-1720-552f-9844-52ed4afdb696"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-3
+
+Instance: composition-pqi-type1-template-3-2-s-2-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.2.4 Controls of Critical Steps and Intermediates (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Controls of Critical Steps and Intermediates"
+* section[0].code = CtdSectionPq#3.2.S.2.4 "Controls of Critical Steps and Intermediates"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-2-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.2.4 Controls of Critical Steps and Intermediates"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.4 Controls of Critical Steps and Intermediates, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:99c52dc2-c56f-5d61-8650-1cb641df5455"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:570c3c52-f552-5e51-958c-26b6d390784e"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-4
+
+Instance: composition-pqi-type1-template-3-2-s-2-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.2.5 Process Validation and/or Evaluation (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Process Validation and/or Evaluation"
+* section[0].code = CtdSectionPq#3.2.S.2.5 "Process Validation and/or Evaluation"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-2-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.2.5 Process Validation and/or Evaluation"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.5 Process Validation and/or Evaluation, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:6e38281d-3a81-5597-aa13-88ff99f539de"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:8500524e-96f8-5b9f-ad5d-b90711393c76"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-5
+
+Instance: composition-pqi-type1-template-3-2-s-2-6
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.2.6 Manufacturing Process Development (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Manufacturing Process Development"
+* section[0].code = CtdSectionPq#3.2.S.2.6 "Manufacturing Process Development"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-2-6
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.2.6 Manufacturing Process Development"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.2.6 Manufacturing Process Development, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:d7143e45-430d-55db-a47f-2847833bed82"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:53fe01fd-cfe7-5538-b101-0160e13f3a44"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-2-6
+
+Instance: composition-pqi-type1-template-3-2-s-3-1
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.3.1 Elucidation of Structure and other Characteristics (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Elucidation of Structure and other Characteristics"
+* section[0].code = CtdSectionPq#3.2.S.3.1 "Elucidation of Structure and other Characteristics"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-3-1
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.3.1 Elucidation of Structure and other Characteristics"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.3.1 Elucidation of Structure and other Characteristics, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:95b3c423-af3d-5808-aeef-2917bcfe05c3"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:f71bd3fa-97bf-5242-8ae9-467fadff88a7"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-3-1
+
+Instance: composition-pqi-type1-template-3-2-s-3-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.3.2 Impurities (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Impurities"
+* section[0].code = CtdSectionPq#3.2.S.3.2 "Impurities"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-3-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.3.2 Impurities"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.3.2 Impurities, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:2bb83900-152b-5d34-85bf-9be5381496af"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:d2b1417c-2421-5177-b324-f7464dc2c493"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-3-2
+
+Instance: composition-pqi-type1-template-3-2-s-4-1
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.4.1 Specification (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Specification"
+* section[0].code = CtdSectionPq#3.2.S.4.1 "Specification"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-4-1
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.4.1 Specification"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4.1 Specification, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:79c9582f-95c5-5469-addf-23ca9378a182"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:8d7fdbb5-d978-5491-9fe5-34bd9294deb1"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-4-1
+
+Instance: composition-pqi-type1-template-3-2-s-4-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.4.2 Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.S.4.2 "Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-4-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.4.2 Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4.2 Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:da3c923a-3867-5a6f-8bf9-b90b35f2f793"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:a78a8054-b159-56ac-9f65-8d55ac4178db"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-4-2
+
+Instance: composition-pqi-type1-template-3-2-s-4-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.4.3 Validation of Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Validation of Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.S.4.3 "Validation of Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-4-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.4.3 Validation of Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4.3 Validation of Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:a9b056e8-e4e6-5daf-abd6-0f85283bcc9b"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:e8870437-e5ac-546d-84c8-c2f095d4fa04"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-4-3
+
+Instance: composition-pqi-type1-template-3-2-s-4-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.4.4 Batch Analyses (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Batch Analyses"
+* section[0].code = CtdSectionPq#3.2.S.4.4 "Batch Analyses"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-4-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.4.4 Batch Analyses"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4.4 Batch Analyses, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:7dba9654-7004-57a9-9352-b7ec5acea9b4"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:c3c76aed-bde3-5a45-977b-3b502ea593d3"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-4-4
+
+Instance: composition-pqi-type1-template-3-2-s-4-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.4.5 Justification of Specification (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Justification of Specification"
+* section[0].code = CtdSectionPq#3.2.S.4.5 "Justification of Specification"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-4-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.4.5 Justification of Specification"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.4.5 Justification of Specification, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:ca53d654-7e7f-54af-8806-1bbd82681c0e"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:51b6cfe4-f1a3-5e7c-8eba-94f2e9861d17"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-4-5
 
 Instance: composition-pqi-type1-template-3-2-s-5
 InstanceOf: CompositionType1Pq
@@ -327,6 +624,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
 * title = "[Product name] - 3.2.S.5 Reference Standards or Materials (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Reference Standards or Materials"
 * section[0].code = CtdSectionPq#3.2.S.5 "Reference Standards or Materials"
 * section[0].text.status = #empty
@@ -356,6 +654,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
 * title = "[Product name] - 3.2.S.6 Container Closure System (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Container Closure System"
 * section[0].code = CtdSectionPq#3.2.S.6 "Container Closure System"
 * section[0].text.status = #empty
@@ -374,7 +673,7 @@ Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.6 Container Cl
 * entry[composition].fullUrl = "urn:uuid:f85a8120-c30c-51b6-b7ae-7c9b5e16c852"
 * entry[composition].resource = composition-pqi-type1-template-3-2-s-6
 
-Instance: composition-pqi-type1-template-3-2-s-7
+Instance: composition-pqi-type1-template-3-2-s-7-1
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -384,36 +683,85 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug substance name, manufacturer]"
-* title = "[Product name] - 3.2.S.7 Stability (PQI Type 1 template)"
-* section[0].title = "Stability"
-* section[0].code = CtdSectionPq#3.2.S.7 "Stability"
-* section[0].section[0].title = "Stability Summary and Conclusions"
-* section[0].section[0].code = CtdSectionPq#3.2.S.7.1 "Stability Summary and Conclusions"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Post-approval Stability Protocol and Stability Commitment"
-* section[0].section[1].code = CtdSectionPq#3.2.S.7.2 "Post-approval Stability Protocol and Stability Commitment"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Stability Data"
-* section[0].section[2].code = CtdSectionPq#3.2.S.7.3 "Stability Data"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.S.7.1 Stability Summary and Conclusions (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Stability Summary and Conclusions"
+* section[0].code = CtdSectionPq#3.2.S.7.1 "Stability Summary and Conclusions"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-s-7
+Instance: bundle-pqi-type1-template-3-2-s-7-1
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.S.7 Stability"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.7 Stability, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.S.7.1 Stability Summary and Conclusions"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.7.1 Stability Summary and Conclusions, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:a801fb55-6656-58e7-bbcb-b53342c88cf3"
+* identifier.value = "urn:uuid:0272801f-1531-58ac-a088-62f6d7bac2b7"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:789c4426-792e-5c7a-a299-2153c4c3003c"
-* entry[composition].resource = composition-pqi-type1-template-3-2-s-7
+* entry[composition].fullUrl = "urn:uuid:aa060e90-9f5b-56d7-aae7-ff7058720241"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-7-1
+
+Instance: composition-pqi-type1-template-3-2-s-7-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Post-approval Stability Protocol and Stability Commitment"
+* section[0].code = CtdSectionPq#3.2.S.7.2 "Post-approval Stability Protocol and Stability Commitment"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-7-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.7.2 Post-approval Stability Protocol and Stability Commitment, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:8a676d32-d76a-5356-bf8a-a3329325392b"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:b11d50d9-0a47-577b-8e54-22ac834198fa"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-7-2
+
+Instance: composition-pqi-type1-template-3-2-s-7-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug substance name, manufacturer]"
+* title = "[Product name] - 3.2.S.7.3 Stability Data (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Stability Data"
+* section[0].code = CtdSectionPq#3.2.S.7.3 "Stability Data"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-s-7-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.S.7.3 Stability Data"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.S.7.3 Stability Data, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:94216189-d111-51bc-99ce-7fe744b9309f"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:1e381ab6-5952-5912-b4ad-5725bfc27152"
+* entry[composition].resource = composition-pqi-type1-template-3-2-s-7-3
 
 Instance: composition-pqi-type1-template-3-2-p-1
 InstanceOf: CompositionType1Pq
@@ -426,6 +774,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.P.1 Description and Composition of the Drug Product (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Description and Composition of the Drug Product"
 * section[0].code = CtdSectionPq#3.2.P.1 "Description and Composition of the Drug Product"
 * section[0].text.status = #empty
@@ -444,7 +793,7 @@ Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.1 Description 
 * entry[composition].fullUrl = "urn:uuid:62cffe53-7494-5c5e-a866-895d9979198f"
 * entry[composition].resource = composition-pqi-type1-template-3-2-p-1
 
-Instance: composition-pqi-type1-template-3-2-p-2
+Instance: composition-pqi-type1-template-3-2-p-2-1
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -454,123 +803,34 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
-* title = "[Product name] - 3.2.P.2 Pharmaceutical Development (PQI Type 1 template)"
-* section[0].title = "Pharmaceutical Development"
-* section[0].code = CtdSectionPq#3.2.P.2 "Pharmaceutical Development"
-* section[0].section[0].title = "Components of the Drug Product"
-* section[0].section[0].code = CtdSectionPq#3.2.P.2.1 "Components of the Drug Product"
-* section[0].section[0].section[0].title = "Drug Substance"
-* section[0].section[0].section[0].code = CtdSectionPq#3.2.P.2.1.1 "Drug Substance"
-* section[0].section[0].section[0].text.status = #empty
-* section[0].section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[0].section[1].title = "Excipients"
-* section[0].section[0].section[1].code = CtdSectionPq#3.2.P.2.1.2 "Excipients"
-* section[0].section[0].section[1].text.status = #empty
-* section[0].section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Drug Product"
-* section[0].section[1].code = CtdSectionPq#3.2.P.2.2 "Drug Product"
-* section[0].section[1].section[0].title = "Formulation Development"
-* section[0].section[1].section[0].code = CtdSectionPq#3.2.P.2.2.1 "Formulation Development"
-* section[0].section[1].section[0].text.status = #empty
-* section[0].section[1].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].section[1].title = "Overages"
-* section[0].section[1].section[1].code = CtdSectionPq#3.2.P.2.2.2 "Overages"
-* section[0].section[1].section[1].text.status = #empty
-* section[0].section[1].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].section[2].title = "Physicochemical and Biological Properties"
-* section[0].section[1].section[2].code = CtdSectionPq#3.2.P.2.2.3 "Physicochemical and Biological Properties"
-* section[0].section[1].section[2].text.status = #empty
-* section[0].section[1].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Manufacturing Process Development"
-* section[0].section[2].code = CtdSectionPq#3.2.P.2.3 "Manufacturing Process Development"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Container Closure System"
-* section[0].section[3].code = CtdSectionPq#3.2.P.2.4 "Container Closure System"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Microbiological Attributes"
-* section[0].section[4].code = CtdSectionPq#3.2.P.2.5 "Microbiological Attributes"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[5].title = "Compatibility"
-* section[0].section[5].code = CtdSectionPq#3.2.P.2.6 "Compatibility"
-* section[0].section[5].text.status = #empty
-* section[0].section[5].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[5].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-
-Instance: bundle-pqi-type1-template-3-2-p-2
-InstanceOf: BundleDocumentType1Pq
-Usage: #example
-Title: "PQI Type 1 template: 3.2.P.2 Pharmaceutical Development"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2 Pharmaceutical Development, with every sub-heading coded. Replace the bracketed metadata and add content."
-* identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:d35ae805-4b04-5fc7-91ff-ff6d7036a1c3"
-* type = #document
-* timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:75d715e3-b4c3-5df7-ae9e-a89015cc6370"
-* entry[composition].resource = composition-pqi-type1-template-3-2-p-2
-
-Instance: composition-pqi-type1-template-3-2-p-3
-InstanceOf: CompositionType1Pq
-Usage: #inline
-* status = #preliminary
-* type = PqiDocumentType#m3-2-quality
-* category = PqiMaturityType#type-1
-* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
-* date.extension[0].valueCode = #unknown
-* author.display = "[Applicant]"
-* subject.display = "[Drug product name, dosage form]"
-* title = "[Product name] - 3.2.P.3 Manufacture (PQI Type 1 template)"
-* section[0].title = "Manufacture"
-* section[0].code = CtdSectionPq#3.2.P.3 "Manufacture"
-* section[0].section[0].title = "Manufacturer(s)"
-* section[0].section[0].code = CtdSectionPq#3.2.P.3.1 "Manufacturer(s)"
+* title = "[Product name] - 3.2.P.2.1 Components of the Drug Product (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Components of the Drug Product"
+* section[0].code = CtdSectionPq#3.2.P.2.1 "Components of the Drug Product"
+* section[0].section[0].title = "Drug Substance"
+* section[0].section[0].code = CtdSectionPq#3.2.P.2.1.1 "Drug Substance"
 * section[0].section[0].text.status = #empty
 * section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
 * section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Batch Formula"
-* section[0].section[1].code = CtdSectionPq#3.2.P.3.2 "Batch Formula"
+* section[0].section[1].title = "Excipients"
+* section[0].section[1].code = CtdSectionPq#3.2.P.2.1.2 "Excipients"
 * section[0].section[1].text.status = #empty
 * section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
 * section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Description of Manufacturing Process and Process Controls"
-* section[0].section[2].code = CtdSectionPq#3.2.P.3.3 "Description of Manufacturing Process and Process Controls"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Controls of Critical Steps and Intermediates"
-* section[0].section[3].code = CtdSectionPq#3.2.P.3.4 "Controls of Critical Steps and Intermediates"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Process Validation and/or Evaluation"
-* section[0].section[4].code = CtdSectionPq#3.2.P.3.5 "Process Validation and/or Evaluation"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-p-3
+Instance: bundle-pqi-type1-template-3-2-p-2-1
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.P.3 Manufacture"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3 Manufacture, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.P.2.1 Components of the Drug Product"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.1 Components of the Drug Product, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:7b782535-5679-5a31-855c-ba93a763badf"
+* identifier.value = "urn:uuid:058cb700-658b-58e9-a260-1d54b4419158"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:c8092cfe-63b8-5950-9a9f-ebac2a79c2d9"
-* entry[composition].resource = composition-pqi-type1-template-3-2-p-3
+* entry[composition].fullUrl = "urn:uuid:57260e8b-25e6-578c-b2de-4c9bf31094d8"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-1
 
-Instance: composition-pqi-type1-template-3-2-p-4
+Instance: composition-pqi-type1-template-3-2-p-2-2
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -580,53 +840,39 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
-* title = "[Product name] - 3.2.P.4 Control of Excipients (PQI Type 1 template)"
-* section[0].title = "Control of Excipients"
-* section[0].code = CtdSectionPq#3.2.P.4 "Control of Excipients"
-* section[0].section[0].title = "Specifications"
-* section[0].section[0].code = CtdSectionPq#3.2.P.4.1 "Specifications"
+* title = "[Product name] - 3.2.P.2.2 Drug Product (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Drug Product"
+* section[0].code = CtdSectionPq#3.2.P.2.2 "Drug Product"
+* section[0].section[0].title = "Formulation Development"
+* section[0].section[0].code = CtdSectionPq#3.2.P.2.2.1 "Formulation Development"
 * section[0].section[0].text.status = #empty
 * section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
 * section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Analytical Procedures"
-* section[0].section[1].code = CtdSectionPq#3.2.P.4.2 "Analytical Procedures"
+* section[0].section[1].title = "Overages"
+* section[0].section[1].code = CtdSectionPq#3.2.P.2.2.2 "Overages"
 * section[0].section[1].text.status = #empty
 * section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
 * section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Validation of Analytical Procedures"
-* section[0].section[2].code = CtdSectionPq#3.2.P.4.3 "Validation of Analytical Procedures"
+* section[0].section[2].title = "Physicochemical and Biological Properties"
+* section[0].section[2].code = CtdSectionPq#3.2.P.2.2.3 "Physicochemical and Biological Properties"
 * section[0].section[2].text.status = #empty
 * section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
 * section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Justification of Specifications"
-* section[0].section[3].code = CtdSectionPq#3.2.P.4.4 "Justification of Specifications"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Excipients of Human or Animal Origin"
-* section[0].section[4].code = CtdSectionPq#3.2.P.4.5 "Excipients of Human or Animal Origin"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[5].title = "Novel Excipients"
-* section[0].section[5].code = CtdSectionPq#3.2.P.4.6 "Novel Excipients"
-* section[0].section[5].text.status = #empty
-* section[0].section[5].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[5].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-p-4
+Instance: bundle-pqi-type1-template-3-2-p-2-2
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.P.4 Control of Excipients"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4 Control of Excipients, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.P.2.2 Drug Product"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.2 Drug Product, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:838ad97e-f317-5b75-9341-bf2535c1766b"
+* identifier.value = "urn:uuid:b7f40115-4f99-59ea-94cf-61c9d1559cf3"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:886a5f7d-7eef-5c00-8154-3f29732b4d4e"
-* entry[composition].resource = composition-pqi-type1-template-3-2-p-4
+* entry[composition].fullUrl = "urn:uuid:7fe3d012-08a5-583f-a01b-0a7f0686f33e"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-2
 
-Instance: composition-pqi-type1-template-3-2-p-5
+Instance: composition-pqi-type1-template-3-2-p-2-3
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -636,51 +882,625 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
-* title = "[Product name] - 3.2.P.5 Control of Drug Product (PQI Type 1 template)"
-* section[0].title = "Control of Drug Product"
-* section[0].code = CtdSectionPq#3.2.P.5 "Control of Drug Product"
-* section[0].section[0].title = "Specification(s)"
-* section[0].section[0].code = CtdSectionPq#3.2.P.5.1 "Specification(s)"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Analytical Procedures"
-* section[0].section[1].code = CtdSectionPq#3.2.P.5.2 "Analytical Procedures"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Validation of Analytical Procedures"
-* section[0].section[2].code = CtdSectionPq#3.2.P.5.3 "Validation of Analytical Procedures"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[3].title = "Batch Analyses"
-* section[0].section[3].code = CtdSectionPq#3.2.P.5.4 "Batch Analyses"
-* section[0].section[3].text.status = #empty
-* section[0].section[3].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[3].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[4].title = "Characterisation of Impurities"
-* section[0].section[4].code = CtdSectionPq#3.2.P.5.5 "Characterisation of Impurities"
-* section[0].section[4].text.status = #empty
-* section[0].section[4].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[4].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[5].title = "Justification of Specification(s)"
-* section[0].section[5].code = CtdSectionPq#3.2.P.5.6 "Justification of Specification(s)"
-* section[0].section[5].text.status = #empty
-* section[0].section[5].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[5].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.P.2.3 Manufacturing Process Development (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Manufacturing Process Development"
+* section[0].code = CtdSectionPq#3.2.P.2.3 "Manufacturing Process Development"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-p-5
+Instance: bundle-pqi-type1-template-3-2-p-2-3
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.P.5 Control of Drug Product"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5 Control of Drug Product, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.P.2.3 Manufacturing Process Development"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.3 Manufacturing Process Development, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:a68d76f7-a3ce-55c1-a468-4038d5b8bbdc"
+* identifier.value = "urn:uuid:395204c9-112d-5653-abbb-7e59fd912f4e"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:a925c843-82b1-5dfd-874a-4fcd17fdcd78"
-* entry[composition].resource = composition-pqi-type1-template-3-2-p-5
+* entry[composition].fullUrl = "urn:uuid:5975c25f-5cd2-51e8-a039-2e6ed0be0764"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-3
+
+Instance: composition-pqi-type1-template-3-2-p-2-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.2.4 Container Closure System (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Container Closure System"
+* section[0].code = CtdSectionPq#3.2.P.2.4 "Container Closure System"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-2-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.2.4 Container Closure System"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.4 Container Closure System, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:9e1793eb-3e2d-5fbb-b13c-b30abde0a637"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:298b919c-1b02-56da-aca6-823c3ab48325"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-4
+
+Instance: composition-pqi-type1-template-3-2-p-2-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.2.5 Microbiological Attributes (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Microbiological Attributes"
+* section[0].code = CtdSectionPq#3.2.P.2.5 "Microbiological Attributes"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-2-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.2.5 Microbiological Attributes"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.5 Microbiological Attributes, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:887b3e8c-f4ac-542e-b0c2-0ae008fab371"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:f12ebd4f-3708-598f-be0f-170fa3314cc2"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-5
+
+Instance: composition-pqi-type1-template-3-2-p-2-6
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.2.6 Compatibility (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Compatibility"
+* section[0].code = CtdSectionPq#3.2.P.2.6 "Compatibility"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-2-6
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.2.6 Compatibility"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.2.6 Compatibility, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:de243b69-a230-57b2-ab40-7260732c7f23"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:2f0d3085-1255-54a7-a714-d20f9fe0df32"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-2-6
+
+Instance: composition-pqi-type1-template-3-2-p-3-1
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.3.1 Manufacturer(s) (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Manufacturer(s)"
+* section[0].code = CtdSectionPq#3.2.P.3.1 "Manufacturer(s)"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-3-1
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.3.1 Manufacturer(s)"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3.1 Manufacturer(s), with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:04e528f0-f44c-54a5-9e89-00dfc9cec6ec"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:752b1716-5838-583c-bcbc-71413c7d8a6a"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-3-1
+
+Instance: composition-pqi-type1-template-3-2-p-3-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.3.2 Batch Formula (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Batch Formula"
+* section[0].code = CtdSectionPq#3.2.P.3.2 "Batch Formula"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-3-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.3.2 Batch Formula"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3.2 Batch Formula, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:ee424bf1-7a81-59e5-8ce4-9710d6e42dcc"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:cb151e41-903a-55b6-a961-535b9bd56ee9"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-3-2
+
+Instance: composition-pqi-type1-template-3-2-p-3-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.3.3 Description of Manufacturing Process and Process Controls (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Description of Manufacturing Process and Process Controls"
+* section[0].code = CtdSectionPq#3.2.P.3.3 "Description of Manufacturing Process and Process Controls"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-3-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.3.3 Description of Manufacturing Process and Process Controls"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3.3 Description of Manufacturing Process and Process Controls, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:84409e44-ef10-568a-9b2f-3eb8349d28ca"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:04fd950f-21d4-5f1d-95ab-2c2c7a25edf8"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-3-3
+
+Instance: composition-pqi-type1-template-3-2-p-3-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.3.4 Controls of Critical Steps and Intermediates (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Controls of Critical Steps and Intermediates"
+* section[0].code = CtdSectionPq#3.2.P.3.4 "Controls of Critical Steps and Intermediates"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-3-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.3.4 Controls of Critical Steps and Intermediates"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3.4 Controls of Critical Steps and Intermediates, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:a48ca3f3-1e46-57c7-a2a1-a4a4d0ad0681"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:260fc23c-427c-55d5-aeba-a330856316f2"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-3-4
+
+Instance: composition-pqi-type1-template-3-2-p-3-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.3.5 Process Validation and/or Evaluation (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Process Validation and/or Evaluation"
+* section[0].code = CtdSectionPq#3.2.P.3.5 "Process Validation and/or Evaluation"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-3-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.3.5 Process Validation and/or Evaluation"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.3.5 Process Validation and/or Evaluation, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:567fb16f-da45-5e8b-97a7-de9994763652"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:a86a4519-82fd-5839-b54d-91e8548bad75"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-3-5
+
+Instance: composition-pqi-type1-template-3-2-p-4-1
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.1 Specifications (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Specifications"
+* section[0].code = CtdSectionPq#3.2.P.4.1 "Specifications"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-1
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.1 Specifications"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.1 Specifications, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:3c621ad6-2860-5f65-9b3e-1e7d12dbd8e5"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:7c9814b7-8291-5bb7-9717-9eb902273e78"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-1
+
+Instance: composition-pqi-type1-template-3-2-p-4-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.2 Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.P.4.2 "Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.2 Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.2 Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:d11f78e0-08af-5f5a-8437-f9e973e91bf4"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:fc06dbfc-3682-5c1f-b007-dd566d7f2fad"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-2
+
+Instance: composition-pqi-type1-template-3-2-p-4-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.3 Validation of Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Validation of Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.P.4.3 "Validation of Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.3 Validation of Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.3 Validation of Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:270693fb-b8f2-5769-962c-9238ae8dedce"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:84eecc67-6a43-5c94-ae3d-c7a8240b481e"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-3
+
+Instance: composition-pqi-type1-template-3-2-p-4-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.4 Justification of Specifications (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Justification of Specifications"
+* section[0].code = CtdSectionPq#3.2.P.4.4 "Justification of Specifications"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.4 Justification of Specifications"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.4 Justification of Specifications, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:8078a640-4f03-570f-bf9a-b69502061ca2"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:d252d366-f903-504b-ab3c-4a108eeb1854"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-4
+
+Instance: composition-pqi-type1-template-3-2-p-4-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.5 Excipients of Human or Animal Origin (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Excipients of Human or Animal Origin"
+* section[0].code = CtdSectionPq#3.2.P.4.5 "Excipients of Human or Animal Origin"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.5 Excipients of Human or Animal Origin"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.5 Excipients of Human or Animal Origin, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:9aaeb071-03e9-57ef-876c-b77dc4cf226c"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:5b9c9ffd-ffcc-54ba-a001-6f607ec61084"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-5
+
+Instance: composition-pqi-type1-template-3-2-p-4-6
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.4.6 Novel Excipients (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Novel Excipients"
+* section[0].code = CtdSectionPq#3.2.P.4.6 "Novel Excipients"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-4-6
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.4.6 Novel Excipients"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.4.6 Novel Excipients, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:0490d718-90f4-5b32-8d26-1166bfd4f56a"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:90f66ab2-3445-5336-996c-cd86ff9e6fa1"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-4-6
+
+Instance: composition-pqi-type1-template-3-2-p-5-1
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.1 Specification(s) (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Specification(s)"
+* section[0].code = CtdSectionPq#3.2.P.5.1 "Specification(s)"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-1
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.1 Specification(s)"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.1 Specification(s), with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:f527a8a8-1199-5997-b963-35da1c1c76fc"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:b6f2b007-2916-515d-9db4-2ce74e938913"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-1
+
+Instance: composition-pqi-type1-template-3-2-p-5-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.2 Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.P.5.2 "Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.2 Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.2 Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:a6faec9a-4000-59b2-bd22-5f3b58761da2"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:c2f99594-239e-5786-9c60-6f5872c23cbb"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-2
+
+Instance: composition-pqi-type1-template-3-2-p-5-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.3 Validation of Analytical Procedures (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Validation of Analytical Procedures"
+* section[0].code = CtdSectionPq#3.2.P.5.3 "Validation of Analytical Procedures"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.3 Validation of Analytical Procedures"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.3 Validation of Analytical Procedures, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:0b5737a2-89e1-58cd-b5df-1a5bfd95f5c8"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:126da775-349e-56bf-aff2-ca8d3a1a33ce"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-3
+
+Instance: composition-pqi-type1-template-3-2-p-5-4
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.4 Batch Analyses (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Batch Analyses"
+* section[0].code = CtdSectionPq#3.2.P.5.4 "Batch Analyses"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-4
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.4 Batch Analyses"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.4 Batch Analyses, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:91f3227a-5e6a-5f2b-b1fd-c76aeaf7e167"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:9b7cddfb-1ba0-5831-a3dc-f915b826e7ec"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-4
+
+Instance: composition-pqi-type1-template-3-2-p-5-5
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.5 Characterisation of Impurities (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Characterisation of Impurities"
+* section[0].code = CtdSectionPq#3.2.P.5.5 "Characterisation of Impurities"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-5
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.5 Characterisation of Impurities"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.5 Characterisation of Impurities, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:c807ee92-e74a-5c13-a546-6295d220a216"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:eb1744b2-cbd8-57c3-b015-8629cf075053"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-5
+
+Instance: composition-pqi-type1-template-3-2-p-5-6
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.5.6 Justification of Specification(s) (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Justification of Specification(s)"
+* section[0].code = CtdSectionPq#3.2.P.5.6 "Justification of Specification(s)"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-5-6
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.5.6 Justification of Specification(s)"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.5.6 Justification of Specification(s), with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:49a8a8c5-5653-5a78-8f01-84e2161f36e1"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:7a61ea92-fafd-5084-a51f-a3ec444d176d"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-5-6
 
 Instance: composition-pqi-type1-template-3-2-p-6
 InstanceOf: CompositionType1Pq
@@ -693,6 +1513,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.P.6 Reference Standards or Materials (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Reference Standards or Materials"
 * section[0].code = CtdSectionPq#3.2.P.6 "Reference Standards or Materials"
 * section[0].text.status = #empty
@@ -722,6 +1543,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.P.7 Container Closure System (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Container Closure System"
 * section[0].code = CtdSectionPq#3.2.P.7 "Container Closure System"
 * section[0].text.status = #empty
@@ -740,7 +1562,7 @@ Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.7 Container Cl
 * entry[composition].fullUrl = "urn:uuid:4b3644bd-4a0b-5ba0-a857-a8fc2d90527c"
 * entry[composition].resource = composition-pqi-type1-template-3-2-p-7
 
-Instance: composition-pqi-type1-template-3-2-p-8
+Instance: composition-pqi-type1-template-3-2-p-8-1
 InstanceOf: CompositionType1Pq
 Usage: #inline
 * status = #preliminary
@@ -750,36 +1572,85 @@ Usage: #inline
 * date.extension[0].valueCode = #unknown
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
-* title = "[Product name] - 3.2.P.8 Stability (PQI Type 1 template)"
-* section[0].title = "Stability"
-* section[0].code = CtdSectionPq#3.2.P.8 "Stability"
-* section[0].section[0].title = "Stability Summary and Conclusion"
-* section[0].section[0].code = CtdSectionPq#3.2.P.8.1 "Stability Summary and Conclusion"
-* section[0].section[0].text.status = #empty
-* section[0].section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[1].title = "Post-approval Stability Protocol and Stability Commitment"
-* section[0].section[1].code = CtdSectionPq#3.2.P.8.2 "Post-approval Stability Protocol and Stability Commitment"
-* section[0].section[1].text.status = #empty
-* section[0].section[1].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[1].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
-* section[0].section[2].title = "Stability Data"
-* section[0].section[2].code = CtdSectionPq#3.2.P.8.3 "Stability Data"
-* section[0].section[2].text.status = #empty
-* section[0].section[2].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
-* section[0].section[2].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+* title = "[Product name] - 3.2.P.8.1 Stability Summary and Conclusion (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Stability Summary and Conclusion"
+* section[0].code = CtdSectionPq#3.2.P.8.1 "Stability Summary and Conclusion"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
 
-Instance: bundle-pqi-type1-template-3-2-p-8
+Instance: bundle-pqi-type1-template-3-2-p-8-1
 InstanceOf: BundleDocumentType1Pq
 Usage: #example
-Title: "PQI Type 1 template: 3.2.P.8 Stability"
-Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.8 Stability, with every sub-heading coded. Replace the bracketed metadata and add content."
+Title: "PQI Type 1 template: 3.2.P.8.1 Stability Summary and Conclusion"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.8.1 Stability Summary and Conclusion, with every sub-heading coded. Replace the bracketed metadata and add content."
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:f9308219-d711-5943-98e6-d6dff240c562"
+* identifier.value = "urn:uuid:0733486e-20c1-5753-815f-14f525a7448e"
 * type = #document
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[composition].fullUrl = "urn:uuid:5fec6994-b5e4-5572-828f-985ad7789238"
-* entry[composition].resource = composition-pqi-type1-template-3-2-p-8
+* entry[composition].fullUrl = "urn:uuid:7a7b16cc-a16b-5bf0-94e8-b09980bd28db"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-8-1
+
+Instance: composition-pqi-type1-template-3-2-p-8-2
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Post-approval Stability Protocol and Stability Commitment"
+* section[0].code = CtdSectionPq#3.2.P.8.2 "Post-approval Stability Protocol and Stability Commitment"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-8-2
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.8.2 Post-approval Stability Protocol and Stability Commitment, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:e899b2fe-5c80-5360-9484-1bb236e387f2"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:913bf52a-e366-5c8c-bdac-7933fc957668"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-8-2
+
+Instance: composition-pqi-type1-template-3-2-p-8-3
+InstanceOf: CompositionType1Pq
+Usage: #inline
+* status = #preliminary
+* type = PqiDocumentType#m3-2-quality
+* category = PqiMaturityType#type-1
+* date.extension[0].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* date.extension[0].valueCode = #unknown
+* author.display = "[Applicant]"
+* subject.display = "[Drug product name, dosage form]"
+* title = "[Product name] - 3.2.P.8.3 Stability Data (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
+* section[0].title = "Stability Data"
+* section[0].code = CtdSectionPq#3.2.P.8.3 "Stability Data"
+* section[0].text.status = #empty
+* section[0].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Not started.</p></div>"
+* section[0].emptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason#notstarted "Not Started"
+
+Instance: bundle-pqi-type1-template-3-2-p-8-3
+InstanceOf: BundleDocumentType1Pq
+Usage: #example
+Title: "PQI Type 1 template: 3.2.P.8.3 Stability Data"
+Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.P.8.3 Stability Data, with every sub-heading coded. Replace the bracketed metadata and add content."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:8a8d5f69-493c-52cc-9cc3-160c08f11d9f"
+* type = #document
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[composition].fullUrl = "urn:uuid:71fe128c-ca79-5db3-b7fd-87c1c7cf5f92"
+* entry[composition].resource = composition-pqi-type1-template-3-2-p-8-3
 
 Instance: composition-pqi-type1-template-3-2-a-1
 InstanceOf: CompositionType1Pq
@@ -792,6 +1663,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.A.1 Facilities and Equipment (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Facilities and Equipment"
 * section[0].code = CtdSectionPq#3.2.A.1 "Facilities and Equipment"
 * section[0].text.status = #empty
@@ -821,6 +1693,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.A.2 Adventitious Agents Safety Evaluation (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Adventitious Agents Safety Evaluation"
 * section[0].code = CtdSectionPq#3.2.A.2 "Adventitious Agents Safety Evaluation"
 * section[0].text.status = #empty
@@ -850,6 +1723,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.A.3 Excipients (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept = http://unstats.un.org/unsd/methods/m49/m49.htm#001 "World"
 * section[0].title = "Excipients"
 * section[0].code = CtdSectionPq#3.2.A.3 "Excipients"
 * section[0].text.status = #empty
@@ -879,6 +1753,7 @@ Usage: #inline
 * author.display = "[Applicant]"
 * subject.display = "[Drug product name, dosage form]"
 * title = "[Product name] - 3.2.R Regional Information (PQI Type 1 template)"
+* useContext[jurisdiction].valueCodeableConcept.text = "[Jurisdiction of the regulator, e.g. urn:iso:std:iso:3166#CA]"
 * section[0].title = "Regional Information"
 * section[0].code = CtdSectionPq#3.2.R "Regional Information"
 * section[0].text.status = #empty
@@ -897,50 +1772,144 @@ Description: "Blank PQI Type 1 document for M4Q(R1) heading 3.2.R Regional Infor
 * entry[composition].fullUrl = "urn:uuid:896cabdf-6e6d-5708-a088-15dbb81d18a8"
 * entry[composition].resource = composition-pqi-type1-template-3-2-r
 
-Instance: bundle-pqi-type1-template-m32-collection
-InstanceOf: BundleDocumentCollectionPq
+Instance: bundle-pqi-type1-template-3-2-s-collection
+InstanceOf: BundleCollectionDrugSubstancePq
 Usage: #example
-Title: "PQI Type 1 templates: Module 3.2 document collection"
-Description: "All blank PQI Type 1 Module 3.2 templates (one document per level-3 M4Q(R1) heading, plus 3.2.R) in one PQI document collection."
+Title: "PQI Type 1 templates: 3.2.S drug substance collection"
+Description: "The 21 blank PQI Type 1 drug substance documents (3.2.S.1.1 to 3.2.S.7.3) for one drug substance. Repeat the collection for each drug substance."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:aba12206-29ce-5884-a728-32156ac12798"
+* type = #collection
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[0].fullUrl = "urn:uuid:f5674cb1-64b1-57c8-af53-d4b7ad101dcb"
+* entry[0].resource = bundle-pqi-type1-template-3-2-s-1-1
+* entry[1].fullUrl = "urn:uuid:ab2bc43d-7f58-50d4-b524-47b6ca9940aa"
+* entry[1].resource = bundle-pqi-type1-template-3-2-s-1-2
+* entry[2].fullUrl = "urn:uuid:6e33a686-de6a-5fb6-9ba9-e6d947344e6c"
+* entry[2].resource = bundle-pqi-type1-template-3-2-s-1-3
+* entry[3].fullUrl = "urn:uuid:70b02ef9-1c54-5e8d-8b24-1c7d35eef8b1"
+* entry[3].resource = bundle-pqi-type1-template-3-2-s-2-1
+* entry[4].fullUrl = "urn:uuid:5107c60d-b521-5de5-ae04-0b601364491c"
+* entry[4].resource = bundle-pqi-type1-template-3-2-s-2-2
+* entry[5].fullUrl = "urn:uuid:55435709-6e2d-5ba5-92d5-39f9b81ca228"
+* entry[5].resource = bundle-pqi-type1-template-3-2-s-2-3
+* entry[6].fullUrl = "urn:uuid:99c52dc2-c56f-5d61-8650-1cb641df5455"
+* entry[6].resource = bundle-pqi-type1-template-3-2-s-2-4
+* entry[7].fullUrl = "urn:uuid:6e38281d-3a81-5597-aa13-88ff99f539de"
+* entry[7].resource = bundle-pqi-type1-template-3-2-s-2-5
+* entry[8].fullUrl = "urn:uuid:d7143e45-430d-55db-a47f-2847833bed82"
+* entry[8].resource = bundle-pqi-type1-template-3-2-s-2-6
+* entry[9].fullUrl = "urn:uuid:95b3c423-af3d-5808-aeef-2917bcfe05c3"
+* entry[9].resource = bundle-pqi-type1-template-3-2-s-3-1
+* entry[10].fullUrl = "urn:uuid:2bb83900-152b-5d34-85bf-9be5381496af"
+* entry[10].resource = bundle-pqi-type1-template-3-2-s-3-2
+* entry[11].fullUrl = "urn:uuid:79c9582f-95c5-5469-addf-23ca9378a182"
+* entry[11].resource = bundle-pqi-type1-template-3-2-s-4-1
+* entry[12].fullUrl = "urn:uuid:da3c923a-3867-5a6f-8bf9-b90b35f2f793"
+* entry[12].resource = bundle-pqi-type1-template-3-2-s-4-2
+* entry[13].fullUrl = "urn:uuid:a9b056e8-e4e6-5daf-abd6-0f85283bcc9b"
+* entry[13].resource = bundle-pqi-type1-template-3-2-s-4-3
+* entry[14].fullUrl = "urn:uuid:7dba9654-7004-57a9-9352-b7ec5acea9b4"
+* entry[14].resource = bundle-pqi-type1-template-3-2-s-4-4
+* entry[15].fullUrl = "urn:uuid:ca53d654-7e7f-54af-8806-1bbd82681c0e"
+* entry[15].resource = bundle-pqi-type1-template-3-2-s-4-5
+* entry[16].fullUrl = "urn:uuid:bd1739d5-f378-5648-8ef0-9c33efa6bcd2"
+* entry[16].resource = bundle-pqi-type1-template-3-2-s-5
+* entry[17].fullUrl = "urn:uuid:3f0959cd-d405-5df8-9e05-831087081feb"
+* entry[17].resource = bundle-pqi-type1-template-3-2-s-6
+* entry[18].fullUrl = "urn:uuid:0272801f-1531-58ac-a088-62f6d7bac2b7"
+* entry[18].resource = bundle-pqi-type1-template-3-2-s-7-1
+* entry[19].fullUrl = "urn:uuid:8a676d32-d76a-5356-bf8a-a3329325392b"
+* entry[19].resource = bundle-pqi-type1-template-3-2-s-7-2
+* entry[20].fullUrl = "urn:uuid:94216189-d111-51bc-99ce-7fe744b9309f"
+* entry[20].resource = bundle-pqi-type1-template-3-2-s-7-3
+
+Instance: bundle-pqi-type1-template-3-2-p-collection
+InstanceOf: BundleCollectionDrugProductPq
+Usage: #example
+Title: "PQI Type 1 templates: 3.2.P drug product collection"
+Description: "The 29 blank PQI Type 1 drug product documents (3.2.P.1 to 3.2.P.8.3)."
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:b29bcae3-ed25-5238-9d91-6828990857c9"
+* type = #collection
+* timestamp = "2026-11-21T00:00:00Z"
+* entry[0].fullUrl = "urn:uuid:b8d5361b-e429-56e3-8804-bb98fc6e57aa"
+* entry[0].resource = bundle-pqi-type1-template-3-2-p-1
+* entry[1].fullUrl = "urn:uuid:058cb700-658b-58e9-a260-1d54b4419158"
+* entry[1].resource = bundle-pqi-type1-template-3-2-p-2-1
+* entry[2].fullUrl = "urn:uuid:b7f40115-4f99-59ea-94cf-61c9d1559cf3"
+* entry[2].resource = bundle-pqi-type1-template-3-2-p-2-2
+* entry[3].fullUrl = "urn:uuid:395204c9-112d-5653-abbb-7e59fd912f4e"
+* entry[3].resource = bundle-pqi-type1-template-3-2-p-2-3
+* entry[4].fullUrl = "urn:uuid:9e1793eb-3e2d-5fbb-b13c-b30abde0a637"
+* entry[4].resource = bundle-pqi-type1-template-3-2-p-2-4
+* entry[5].fullUrl = "urn:uuid:887b3e8c-f4ac-542e-b0c2-0ae008fab371"
+* entry[5].resource = bundle-pqi-type1-template-3-2-p-2-5
+* entry[6].fullUrl = "urn:uuid:de243b69-a230-57b2-ab40-7260732c7f23"
+* entry[6].resource = bundle-pqi-type1-template-3-2-p-2-6
+* entry[7].fullUrl = "urn:uuid:04e528f0-f44c-54a5-9e89-00dfc9cec6ec"
+* entry[7].resource = bundle-pqi-type1-template-3-2-p-3-1
+* entry[8].fullUrl = "urn:uuid:ee424bf1-7a81-59e5-8ce4-9710d6e42dcc"
+* entry[8].resource = bundle-pqi-type1-template-3-2-p-3-2
+* entry[9].fullUrl = "urn:uuid:84409e44-ef10-568a-9b2f-3eb8349d28ca"
+* entry[9].resource = bundle-pqi-type1-template-3-2-p-3-3
+* entry[10].fullUrl = "urn:uuid:a48ca3f3-1e46-57c7-a2a1-a4a4d0ad0681"
+* entry[10].resource = bundle-pqi-type1-template-3-2-p-3-4
+* entry[11].fullUrl = "urn:uuid:567fb16f-da45-5e8b-97a7-de9994763652"
+* entry[11].resource = bundle-pqi-type1-template-3-2-p-3-5
+* entry[12].fullUrl = "urn:uuid:3c621ad6-2860-5f65-9b3e-1e7d12dbd8e5"
+* entry[12].resource = bundle-pqi-type1-template-3-2-p-4-1
+* entry[13].fullUrl = "urn:uuid:d11f78e0-08af-5f5a-8437-f9e973e91bf4"
+* entry[13].resource = bundle-pqi-type1-template-3-2-p-4-2
+* entry[14].fullUrl = "urn:uuid:270693fb-b8f2-5769-962c-9238ae8dedce"
+* entry[14].resource = bundle-pqi-type1-template-3-2-p-4-3
+* entry[15].fullUrl = "urn:uuid:8078a640-4f03-570f-bf9a-b69502061ca2"
+* entry[15].resource = bundle-pqi-type1-template-3-2-p-4-4
+* entry[16].fullUrl = "urn:uuid:9aaeb071-03e9-57ef-876c-b77dc4cf226c"
+* entry[16].resource = bundle-pqi-type1-template-3-2-p-4-5
+* entry[17].fullUrl = "urn:uuid:0490d718-90f4-5b32-8d26-1166bfd4f56a"
+* entry[17].resource = bundle-pqi-type1-template-3-2-p-4-6
+* entry[18].fullUrl = "urn:uuid:f527a8a8-1199-5997-b963-35da1c1c76fc"
+* entry[18].resource = bundle-pqi-type1-template-3-2-p-5-1
+* entry[19].fullUrl = "urn:uuid:a6faec9a-4000-59b2-bd22-5f3b58761da2"
+* entry[19].resource = bundle-pqi-type1-template-3-2-p-5-2
+* entry[20].fullUrl = "urn:uuid:0b5737a2-89e1-58cd-b5df-1a5bfd95f5c8"
+* entry[20].resource = bundle-pqi-type1-template-3-2-p-5-3
+* entry[21].fullUrl = "urn:uuid:91f3227a-5e6a-5f2b-b1fd-c76aeaf7e167"
+* entry[21].resource = bundle-pqi-type1-template-3-2-p-5-4
+* entry[22].fullUrl = "urn:uuid:c807ee92-e74a-5c13-a546-6295d220a216"
+* entry[22].resource = bundle-pqi-type1-template-3-2-p-5-5
+* entry[23].fullUrl = "urn:uuid:49a8a8c5-5653-5a78-8f01-84e2161f36e1"
+* entry[23].resource = bundle-pqi-type1-template-3-2-p-5-6
+* entry[24].fullUrl = "urn:uuid:ef33ee28-24bf-5a64-a1c3-34b096e5cee4"
+* entry[24].resource = bundle-pqi-type1-template-3-2-p-6
+* entry[25].fullUrl = "urn:uuid:be86a8d4-b2f2-5c20-a451-d9b3f85c7c11"
+* entry[25].resource = bundle-pqi-type1-template-3-2-p-7
+* entry[26].fullUrl = "urn:uuid:0733486e-20c1-5753-815f-14f525a7448e"
+* entry[26].resource = bundle-pqi-type1-template-3-2-p-8-1
+* entry[27].fullUrl = "urn:uuid:e899b2fe-5c80-5360-9484-1bb236e387f2"
+* entry[27].resource = bundle-pqi-type1-template-3-2-p-8-2
+* entry[28].fullUrl = "urn:uuid:8a8d5f69-493c-52cc-9cc3-160c08f11d9f"
+* entry[28].resource = bundle-pqi-type1-template-3-2-p-8-3
+
+Instance: bundle-pqi-type1-template-m32-collection
+InstanceOf: BundleCollectionModule3Pq
+Usage: #example
+Title: "PQI Type 1 templates: Module 3.2 collection"
+Description: "All blank PQI Type 1 Module 3.2 templates: the 3.2.S collection, the 3.2.P collection, and the 3.2.A.1 to 3.2.A.3 and 3.2.R documents."
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:c78dc916-af49-5e06-8454-2915423decb7"
 * type = #collection
 * timestamp = "2026-11-21T00:00:00Z"
-* entry[0].fullUrl = "urn:uuid:76c2039d-1c2d-5716-ac30-bc6ad494ae4c"
-* entry[0].resource = bundle-pqi-type1-template-3-2-s-1
-* entry[1].fullUrl = "urn:uuid:e3257d1c-d0a7-58f8-8b4b-a85f1bfbd4f3"
-* entry[1].resource = bundle-pqi-type1-template-3-2-s-2
-* entry[2].fullUrl = "urn:uuid:8a624d61-c743-5fd7-9c18-3c8a3fda356d"
-* entry[2].resource = bundle-pqi-type1-template-3-2-s-3
-* entry[3].fullUrl = "urn:uuid:27ef6160-e5ae-528c-84b4-c6976bae78fb"
-* entry[3].resource = bundle-pqi-type1-template-3-2-s-4
-* entry[4].fullUrl = "urn:uuid:bd1739d5-f378-5648-8ef0-9c33efa6bcd2"
-* entry[4].resource = bundle-pqi-type1-template-3-2-s-5
-* entry[5].fullUrl = "urn:uuid:3f0959cd-d405-5df8-9e05-831087081feb"
-* entry[5].resource = bundle-pqi-type1-template-3-2-s-6
-* entry[6].fullUrl = "urn:uuid:a801fb55-6656-58e7-bbcb-b53342c88cf3"
-* entry[6].resource = bundle-pqi-type1-template-3-2-s-7
-* entry[7].fullUrl = "urn:uuid:b8d5361b-e429-56e3-8804-bb98fc6e57aa"
-* entry[7].resource = bundle-pqi-type1-template-3-2-p-1
-* entry[8].fullUrl = "urn:uuid:d35ae805-4b04-5fc7-91ff-ff6d7036a1c3"
-* entry[8].resource = bundle-pqi-type1-template-3-2-p-2
-* entry[9].fullUrl = "urn:uuid:7b782535-5679-5a31-855c-ba93a763badf"
-* entry[9].resource = bundle-pqi-type1-template-3-2-p-3
-* entry[10].fullUrl = "urn:uuid:838ad97e-f317-5b75-9341-bf2535c1766b"
-* entry[10].resource = bundle-pqi-type1-template-3-2-p-4
-* entry[11].fullUrl = "urn:uuid:a68d76f7-a3ce-55c1-a468-4038d5b8bbdc"
-* entry[11].resource = bundle-pqi-type1-template-3-2-p-5
-* entry[12].fullUrl = "urn:uuid:ef33ee28-24bf-5a64-a1c3-34b096e5cee4"
-* entry[12].resource = bundle-pqi-type1-template-3-2-p-6
-* entry[13].fullUrl = "urn:uuid:be86a8d4-b2f2-5c20-a451-d9b3f85c7c11"
-* entry[13].resource = bundle-pqi-type1-template-3-2-p-7
-* entry[14].fullUrl = "urn:uuid:f9308219-d711-5943-98e6-d6dff240c562"
-* entry[14].resource = bundle-pqi-type1-template-3-2-p-8
-* entry[15].fullUrl = "urn:uuid:5ec839c4-9c99-5070-bc36-0cc06f61f371"
-* entry[15].resource = bundle-pqi-type1-template-3-2-a-1
-* entry[16].fullUrl = "urn:uuid:f1c23a47-680e-52f9-94dc-ff022593879b"
-* entry[16].resource = bundle-pqi-type1-template-3-2-a-2
-* entry[17].fullUrl = "urn:uuid:ef59219a-6b55-52a5-b2c2-3fce4a477c02"
-* entry[17].resource = bundle-pqi-type1-template-3-2-a-3
-* entry[18].fullUrl = "urn:uuid:fe6140f3-c43f-5402-be76-f4a84981eef6"
-* entry[18].resource = bundle-pqi-type1-template-3-2-r
+* entry[0].fullUrl = "urn:uuid:652409a5-bc10-5c6d-84c9-ae0acaf870a8"
+* entry[0].resource = bundle-pqi-type1-template-3-2-s-collection
+* entry[1].fullUrl = "urn:uuid:b3ea7af9-5cf3-551e-844d-2303af956588"
+* entry[1].resource = bundle-pqi-type1-template-3-2-p-collection
+* entry[2].fullUrl = "urn:uuid:5ec839c4-9c99-5070-bc36-0cc06f61f371"
+* entry[2].resource = bundle-pqi-type1-template-3-2-a-1
+* entry[3].fullUrl = "urn:uuid:f1c23a47-680e-52f9-94dc-ff022593879b"
+* entry[3].resource = bundle-pqi-type1-template-3-2-a-2
+* entry[4].fullUrl = "urn:uuid:ef59219a-6b55-52a5-b2c2-3fce4a477c02"
+* entry[4].resource = bundle-pqi-type1-template-3-2-a-3
+* entry[5].fullUrl = "urn:uuid:fe6140f3-c43f-5402-be76-f4a84981eef6"
+* entry[5].resource = bundle-pqi-type1-template-3-2-r

@@ -6,7 +6,7 @@
 <tbody>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.3.1 Manufacturer(s)</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.2.1 Manufacturer(s)</td></tr>
-<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-3.html">3.2.P.3</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-2.html">3.2.S.2</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-3-1.html">3.2.P.3.1</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-2-1.html">3.2.S.2.1</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="structured" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="only" %}</td></tr>
 </tbody></table>
@@ -59,9 +59,9 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 **Sakura Bloom** (synthetic, ICH M4Q(R2) mock-up):
 
-- 3.2.P.3.1 Manufacturer(s) in the 3.2.P.3 document: [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
+- 3.2.P.3.1 Manufacturer(s) document: [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 
-**Type 1 templates** (blank, to load into authoring tools): [3.2.P.3](Bundle-bundle-pqi-type1-template-3-2-p-3.html) · [3.2.S.2](Bundle-bundle-pqi-type1-template-3-2-s-2.html)
+**Type 1 templates** (blank, to load into authoring tools): [3.2.P.3.1](Bundle-bundle-pqi-type1-template-3-2-p-3-1.html) · [3.2.S.2.1](Bundle-bundle-pqi-type1-template-3-2-s-2-1.html)
 
 **Synthetic source documents** (PDF):
 

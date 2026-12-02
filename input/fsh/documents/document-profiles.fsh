@@ -6,8 +6,10 @@
 //   +- CompositionProductPq (abstract)         +- BundleDocumentType2Pq
 //      +- CompositionType2Pq                   +- BundleDocumentType3Pq
 //      +- CompositionLinkedPq (abstract)       +- BundleDocumentType4Pq
-//         +- CompositionType3Pq              BundleDocumentCollectionPq (collection of document Bundles)
-//         +- CompositionType4Pq
+//         +- CompositionType3Pq              BundleDocumentCollectionPq (flat collection of document Bundles)
+//         +- CompositionType4Pq              +- BundleCollectionDrugSubstancePq (3.2.S documents of one drug substance)
+//                                            +- BundleCollectionDrugProductPq (3.2.P documents of one drug product)
+//                                            BundleCollectionModule3Pq (S and P collections + 3.2.A and 3.2.R documents)
 //
 // The abstract intermediates exist because a derived profile cannot relax its parent:
 // Type 2 forbids entries in CTD sections and Types 1-3 require narrative, while Type 4 needs both.
@@ -31,8 +33,18 @@ Description: "Abstract base for the Composition of every PQI document (Types 1-4
 * category ^short = "PQI maturity type (type-1 ... type-4)"
 * subject MS
 * date MS
-* useContext MS
-* useContext ^short = "Market variants only: the jurisdiction(s) this document applies to (absent on global documents)"
+* obeys pqi-jur-1
+* useContext ^slicing.discriminator.type = #pattern
+* useContext ^slicing.discriminator.path = "code"
+* useContext ^slicing.rules = #open
+* useContext ^slicing.description = "The jurisdiction(s) the document's content is written for are identified by the usage context type"
+* useContext contains jurisdiction 1..* MS
+* useContext[jurisdiction] ^short = "Jurisdiction the content is written for: World (001) unless the content is specific to one or more jurisdictions"
+* useContext[jurisdiction] ^definition = "The jurisdiction the document's content is written for. Use World (M49 001) unless the content is specific to one or more jurisdictions; then repeat useContext once per jurisdiction and do not include World. This states the scope of the content, not where a version was submitted or approved: that is recorded in the market dossier (List) or a RIM system."
+* useContext[jurisdiction].code = http://terminology.hl7.org/CodeSystem/usage-context-type#jurisdiction
+* useContext[jurisdiction].value[x] only CodeableConcept
+* useContext[jurisdiction].valueCodeableConcept from http://hl7.org/fhir/ValueSet/jurisdiction (extensible)
+* useContext[jurisdiction].valueCodeableConcept ^short = "One jurisdiction, e.g. m49#001 World, urn:iso:std:iso:3166#JP"
 * author MS
 * title MS
 * relatesTo MS
@@ -266,7 +278,7 @@ Profile: BundleDocumentCollectionPq
 Parent: Bundle
 Id: Bundle-document-collection-pq
 Title: "Bundle - PQI Document Collection"
-Description: "A group of PQI documents sent together, such as a full Module 3.2 (one document per level-3 heading) or a subset of it. Documents in one collection may be at different PQI types: each document Bundle declares its type in meta.profile and is validated against that profile only. A single document Bundle spanning several level-3 headings is not allowed."
+Description: "A flat group of PQI documents sent together, such as the documents changed by one post-approval change. Documents in one collection may be at different PQI types: each document Bundle declares its type in meta.profile and is validated against that profile only. A whole Module 3.2 is sent as a BundleCollectionModule3Pq. A single document Bundle spanning several document root headings is not allowed."
 * ^status = #active
 * obeys pqi-gran-2
 * identifier 1..1 MS
@@ -292,5 +304,60 @@ Description: "A group of PQI documents sent together, such as a full Module 3.2 
 * entry[type3].resource only BundleDocumentType3Pq
 * entry[type3].resource.meta.profile = Canonical(BundleDocumentType3Pq)
 * entry[type4] ^short = "PQI Type 4 document"
+* entry[type4].resource only BundleDocumentType4Pq
+* entry[type4].resource.meta.profile = Canonical(BundleDocumentType4Pq)
+
+Profile: BundleCollectionDrugSubstancePq
+Parent: BundleDocumentCollectionPq
+Id: Bundle-collection-drug-substance-pq
+Title: "Bundle - PQI Drug Substance Collection"
+Description: "The 3.2.S documents of one drug substance (one document per 3.2.S document root heading, up to 21). Every document has the same subject. A product with several drug substances has one drug substance collection per substance. Can be sent on its own, for example by a drug substance manufacturer."
+* ^status = #active
+* obeys pqi-col-s and pqi-col-subj
+
+Profile: BundleCollectionDrugProductPq
+Parent: BundleDocumentCollectionPq
+Id: Bundle-collection-drug-product-pq
+Title: "Bundle - PQI Drug Product Collection"
+Description: "The 3.2.P documents of one drug product (one document per 3.2.P document root heading, up to 29). Every document has the same subject. A separate drug product part, such as a reconstitution diluent, is a second drug product collection."
+* ^status = #active
+* obeys pqi-col-p and pqi-col-subj
+
+Profile: BundleCollectionModule3Pq
+Parent: Bundle
+Id: Bundle-collection-module3-pq
+Title: "Bundle - PQI Module 3.2 Collection"
+Description: "A whole Module 3.2: one drug substance collection per drug substance, one drug product collection per drug product part, and the 3.2.A and 3.2.R documents directly. Nesting stops at two levels: the drug substance and drug product collections hold documents only. The 2.3 Quality Overall Summary is not part of Module 3.2 and is sent as its own document."
+* ^status = #active
+* obeys pqi-gran-3 and pqi-col-m3
+* identifier 1..1 MS
+* type = #collection
+* type MS
+* timestamp 1..1 MS
+* entry 1..* MS
+* entry.fullUrl 1..1 MS
+* entry.resource 1..1 MS
+* entry ^slicing.discriminator.type = #value
+* entry ^slicing.discriminator.path = "resource.meta.profile"
+* entry ^slicing.rules = #closed
+* entry ^slicing.ordered = false
+* entry ^slicing.description = "Each entry is matched by its declared profile: a drug substance or drug product collection, or a 3.2.A / 3.2.R document of a PQI type"
+* entry contains substanceCollection 0..* MS and productCollection 0..* MS and type1 0..* MS and type2 0..* MS and type3 0..* MS and type4 0..* MS
+* entry[substanceCollection] ^short = "3.2.S collection (one per drug substance)"
+* entry[substanceCollection].resource only BundleCollectionDrugSubstancePq
+* entry[substanceCollection].resource.meta.profile = Canonical(BundleCollectionDrugSubstancePq)
+* entry[productCollection] ^short = "3.2.P collection (one per drug product part)"
+* entry[productCollection].resource only BundleCollectionDrugProductPq
+* entry[productCollection].resource.meta.profile = Canonical(BundleCollectionDrugProductPq)
+* entry[type1] ^short = "3.2.A or 3.2.R document, PQI Type 1"
+* entry[type1].resource only BundleDocumentType1Pq
+* entry[type1].resource.meta.profile = Canonical(BundleDocumentType1Pq)
+* entry[type2] ^short = "3.2.A or 3.2.R document, PQI Type 2"
+* entry[type2].resource only BundleDocumentType2Pq
+* entry[type2].resource.meta.profile = Canonical(BundleDocumentType2Pq)
+* entry[type3] ^short = "3.2.A or 3.2.R document, PQI Type 3"
+* entry[type3].resource only BundleDocumentType3Pq
+* entry[type3].resource.meta.profile = Canonical(BundleDocumentType3Pq)
+* entry[type4] ^short = "3.2.A or 3.2.R document, PQI Type 4"
 * entry[type4].resource only BundleDocumentType4Pq
 * entry[type4].resource.meta.profile = Canonical(BundleDocumentType4Pq)

@@ -74,7 +74,7 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 **Sakura Bloom** (synthetic, ICH M4Q(R2) mock-up):
 
-- Product data section of the 3.2.P.3 and 3.2.P.7 documents: [Type 2](Bundle-bundle-document-collection-pq-sakura-bloom-type2.html) · [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
+- Product data section of the 3.2.P.3.1 to 3.2.P.3.5 and 3.2.P.7 documents: [Type 2](Bundle-bundle-document-collection-pq-sakura-bloom-type2.html) · [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 
 **Type 1 templates** (blank, to load into authoring tools): [3.2.P.1](Bundle-bundle-pqi-type1-template-3-2-p-1.html) · [3.2.P.6](Bundle-bundle-pqi-type1-template-3-2-p-6.html) · [3.2.S.5](Bundle-bundle-pqi-type1-template-3-2-s-5.html)
 

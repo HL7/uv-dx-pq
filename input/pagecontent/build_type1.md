@@ -31,7 +31,7 @@
 <hr style="border:none; border-top:1px solid #e5e7eb; margin:28px 0;"/>
 <!-- WHAT IS TYPE 1 -->
 <h3 style="font-size:1.35em; font-weight:700; color:#111827; margin-bottom:8px;">What is PQI Type 1?</h3>
-<p style="color:#374151; font-size:.94em; line-height:1.7; margin-bottom:16px;">A PQI Type 1 document is the digital equivalent of a Module 2.3 Quality Overall Summary, or of one level-3 Module 3.2 heading, converted 1:1 into a FHIR document. It keeps the ICH M4Q(R1) headings, the full narrative, tables and images, so the document is machine-readable while remaining human-readable. It is the easiest path to a structured document.</p>
+<p style="color:#374151; font-size:.94em; line-height:1.7; margin-bottom:16px;">A PQI Type 1 document is the digital equivalent of a Module 2.3 Quality Overall Summary, or of one Module 3.2 document root heading (a level-4 heading, a level-3 heading without sub-headings, or 3.2.R), converted 1:1 into a FHIR document. It keeps the ICH M4Q(R1) headings, the full narrative, tables and images, so the document is machine-readable while remaining human-readable. It is the easiest path to a structured document.</p>
 <div style="margin-bottom:8px;"><span style="font-size:.75em; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#9ca3af;">You will create these FHIR resources</span></div>
 <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px;">
   <span style="background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-size:.78em; font-weight:600; padding:4px 12px; border-radius:99px;">📦 Bundle</span>
@@ -57,7 +57,7 @@
   <div style="flex:1; background:#fff; border:1px solid #e5e7eb; border-radius:8px; overflow:hidden;">
     <div style="padding:14px 20px 10px; border-bottom:1px solid #e5e7eb; background:#f9fafb;"><div style="font-weight:700; color:#111827; font-size:.97em;">Pick the document and template</div></div>
     <div style="padding:14px 20px;">
-<p style="font-size:.88em; color:#374151; line-height:1.7; margin-bottom:14px;">One document for Module 2.3; one document per level-3 Module 3.2 heading. Your answers drive the document's core metadata.</p>
+<p style="font-size:.88em; color:#374151; line-height:1.7; margin-bottom:14px;">One document for Module 2.3; one document per Module 3.2 document root heading (55 templates in all). Your answers drive the document's core metadata.</p>
 <table style="width:100%; border-collapse:collapse; font-size:.84em; margin-bottom:14px;">
   <thead><tr style="background:#003087; color:#fff;"><th style="padding:9px 12px; border:1px solid #d0d0d0; text-align:left; width:40%;">Question</th><th style="padding:9px 12px; border:1px solid #d0d0d0; text-align:left;">Drives this field</th></tr></thead>
   <tbody>
@@ -69,7 +69,7 @@
 </table>
 <div style="background:#fffbeb; border:1px solid #fde68a; border-left:3px solid #d97706; border-radius:6px; padding:10px 14px; margin-bottom:10px; font-size:.82em; color:#78350f; display:flex; gap:10px; align-items:flex-start;">
   <span style="flex-shrink:0;">💡</span>
-  <span><strong>Start from a template:</strong> the <a href="pqi-type1-templates.zip" style="color:#92400e; font-weight:600;">PQI Type 1 templates</a> (XML and JSON) hold every M4Q(R1) heading, coded, with each lowest-level heading marked "Not started": one document for 2.3 and one per level-3 Module 3.2 heading (7 for S, 8 for P, 3 appendices, and 3.2.R). Each is also on its own example page, e.g. <a href="Bundle-bundle-pqi-type1-template-m23.html" style="color:#92400e; font-weight:600;">2.3</a> and the <a href="Bundle-bundle-pqi-type1-template-m32-collection.html" style="color:#92400e; font-weight:600;">Module 3.2 collection</a>.</span>
+  <span><strong>Start from a template:</strong> the <a href="pqi-type1-templates.zip" style="color:#92400e; font-weight:600;">PQI Type 1 templates</a> (XML and JSON) hold every M4Q(R1) heading, coded, with each lowest-level heading marked "Not started": one document for 2.3 and one per Module 3.2 document root heading (21 for S, 29 for P, 3 appendices, and 3.2.R), each with useContext World except 3.2.R, plus the 3.2.S, 3.2.P and Module 3.2 collections. Each is also on its own example page, e.g. <a href="Bundle-bundle-pqi-type1-template-m23.html" style="color:#92400e; font-weight:600;">2.3</a>, <a href="Bundle-bundle-pqi-type1-template-3-2-p-3-1.html" style="color:#92400e; font-weight:600;">3.2.P.3.1</a> and the <a href="Bundle-bundle-pqi-type1-template-m32-collection.html" style="color:#92400e; font-weight:600;">Module 3.2 collection</a>.</span>
 </div>
     </div>
   </div>
@@ -88,7 +88,7 @@
   </div>
   <div style="border:1px solid #bbf7d0; border-radius:8px; overflow:hidden;">
     <div style="padding:7px 12px; background:#f0fdf4; border-bottom:1px solid #bbf7d0;"><span style="font-size:.7em; font-weight:700; text-transform:uppercase; color:#15803d;">✓ PQI: coded sections</span></div>
-    <div style="padding:10px 12px; font-size:.76em; font-family:ui-monospace,'SF Mono',monospace; color:#374151; line-height:1.9;"><span style="color:#0891b2;">&lt;section code="3.2.P.3"&gt;</span><br/>&nbsp;&nbsp;<span style="color:#2563eb;">&lt;section code="3.2.P.3.1"/&gt;</span><br/>&nbsp;&nbsp;<span style="color:#2563eb;">&lt;section code="3.2.P.3.2"/&gt;</span><br/>&nbsp;&nbsp;<span style="color:#2563eb;">&lt;section code="3.2.P.3.3"/&gt;</span><br/><span style="color:#0891b2;">&lt;/section&gt;</span></div>
+    <div style="padding:10px 12px; font-size:.76em; font-family:ui-monospace,'SF Mono',monospace; color:#374151; line-height:1.9;"><span style="color:#9ca3af;">&lt;!-- one document per heading --&gt;</span><br/>📄 <span style="color:#2563eb;">&lt;section code="3.2.P.3.1"/&gt;</span><br/>📄 <span style="color:#2563eb;">&lt;section code="3.2.P.3.2"/&gt;</span><br/>📄 <span style="color:#2563eb;">&lt;section code="3.2.P.3.3"/&gt;</span><br/><span style="color:#9ca3af;">… in a 3.2.P collection</span></div>
   </div>
 </div>
 <div style="background:#fffbeb; border:1px solid #fde68a; border-left:3px solid #d97706; border-radius:6px; padding:10px 14px; margin-bottom:10px; font-size:.82em; color:#78350f; display:flex; gap:10px; align-items:flex-start;">
@@ -183,10 +183,10 @@
   <div style="flex:1; background:#fff; border:1px solid #e5e7eb; border-radius:8px; overflow:hidden;">
     <div style="padding:14px 20px 10px; border-bottom:1px solid #e5e7eb; background:#f9fafb;"><div style="font-weight:700; color:#111827; font-size:.97em;">Group documents that are sent together</div></div>
     <div style="padding:14px 20px;">
-<p style="font-size:.88em; color:#374151; line-height:1.7; margin-bottom:10px;">Send a full Module 3.2, or any subset of documents, as a <a href="StructureDefinition-Bundle-document-collection-pq.html" style="color:#2563eb; font-weight:600;">BundleDocumentCollectionPq</a>. Related documents can also point to each other with <code style="font-family:monospace; font-size:.8em; color:#0891b2;">Composition.relatesTo</code>.</p>
+<p style="font-size:.88em; color:#374151; line-height:1.7; margin-bottom:10px;">Send a full Module 3.2 as a <a href="StructureDefinition-Bundle-collection-module3-pq.html" style="color:#2563eb; font-weight:600;">Module 3.2 collection</a> holding a 3.2.S collection per drug substance, a 3.2.P collection and the 3.2.A and 3.2.R documents (see <a href="build.html#collections" style="color:#2563eb; font-weight:600;">Collections</a>); send any other group of documents as a <a href="StructureDefinition-Bundle-document-collection-pq.html" style="color:#2563eb; font-weight:600;">BundleDocumentCollectionPq</a>. Related documents can also point to each other with <code style="font-family:monospace; font-size:.8em; color:#0891b2;">Composition.relatesTo</code>.</p>
 <div style="background:#eff6ff; border:1px solid #bfdbfe; border-left:4px solid #2563eb; border-radius:8px; padding:14px 18px; margin-bottom:16px;">
   <div style="font-size:.72em; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:#1d4ed8; margin-bottom:6px;">📏 Granularity rule</div>
-  <div style="font-size:.88em; color:#1e40af; line-height:1.7; margin:0;">Never merge several level-3 headings into one Composition, and never merge small documents into larger ones. See <a href="build.html#document-granularity" style="color:#1d4ed8; font-weight:600;">Document granularity</a>.</div>
+  <div style="font-size:.88em; color:#1e40af; line-height:1.7; margin:0;">Never merge several document root headings into one Composition, and never merge small documents into larger ones. See <a href="build.html#document-granularity" style="color:#1d4ed8; font-weight:600;">Document granularity</a>.</div>
 </div>
     </div>
   </div>
@@ -205,12 +205,13 @@
 }</code></pre>
 <div style="background:#fffbeb; border:1px solid #fde68a; border-left:3px solid #d97706; border-radius:6px; padding:10px 14px; margin-bottom:10px; font-size:.82em; color:#78350f; display:flex; gap:10px; align-items:flex-start;">
   <span style="flex-shrink:0;">💡</span>
-  <span><strong>Example:</strong> <a href="Bundle-bundle-document-collection-pq-sakura-bloom-type1.html" style="color:#92400e; font-weight:600;">Sakura Bloom Type 1 collection</a> — 3.2.P.3, 3.2.P.7 and 3.2.R (US) from the ICH Sakura Bloom mock-up. The mock-up extract has no image files, so figures are labelled placeholder images. All example data is synthetic, drawn from the ICH Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the HL7 FHIR PQI team’s example data; anything none of these provide is marked as synthetic where it appears.</span>
+  <span><strong>Example:</strong> <a href="Bundle-bundle-document-collection-pq-sakura-bloom-type1.html" style="color:#92400e; font-weight:600;">Sakura Bloom Type 1 collection</a> — a Module 3.2 collection holding a 3.2.P collection (3.2.P.3.1 to 3.2.P.3.5 and 3.2.P.7) and the 3.2.R (US) document, from the ICH Sakura Bloom mock-up. The mock-up extract has no image files, so figures are labelled placeholder images. All example data is synthetic, drawn from the ICH Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the HL7 FHIR PQI team’s example data; anything none of these provide is marked as synthetic where it appears.</span>
 </div>
 <hr style="border:none; border-top:1px solid #e5e7eb; margin:28px 0;"/>
 <h3 style="font-size:1.35em; font-weight:700; color:#111827; margin-bottom:12px;">Checklist</h3>
 <div style="background:#fff; border:1px solid #e5e7eb; border-radius:8px; padding:14px 20px; margin-bottom:16px;">
-  <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>One document per Module 2.3, or per level-3 Module 3.2 heading</div>
+  <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>One document per Module 2.3, or per Module 3.2 document root heading</div>
+  <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>Jurisdiction <code style="font-family:monospace; font-size:.8em; color:#0891b2;">useContext</code>: World, unless the content is specific to one or more jurisdictions</div>
   <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>Every template heading present, in order, coded and titled</div>
   <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>Every leaf section has narrative; no embedded styling</div>
   <div style="font-size:.88em; color:#374151; line-height:1.6; padding:5px 0; border-bottom:1px dashed #f1f5f9;"><span style="color:#16a34a; font-weight:700; margin-right:8px;">☐</span>Every image is a <code style="font-family:monospace; font-size:.8em; color:#0891b2;">Binary</code> + <code style="font-family:monospace; font-size:.8em; color:#0891b2;">DocumentReference</code> pair, shown with <code style="font-family:monospace; font-size:.8em; color:#0891b2;">&lt;img src="Binary/[id]"/&gt;</code></div>

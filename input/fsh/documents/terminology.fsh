@@ -241,24 +241,59 @@ Description: "Headings that may repeat inside one PQI document (one per drug sub
 ValueSet: VsCtdDocumentRootPq
 Id: vs-ctd-document-root-pq
 Title: "CTD Module 3.2 Document Root Headings PQ"
-Description: "The level-3 Module 3.2 headings (plus 3.2.R) that are the single top-level section of a Module 3.2 PQI document."
+Description: "The headings that are the single top-level section of a Module 3.2 PQI document: each level-4 heading, each level-3 heading that has no sub-headings (3.2.S.5, 3.2.S.6, 3.2.P.1, 3.2.P.6, 3.2.P.7, 3.2.A.1 to 3.2.A.3), and 3.2.R. Level-5 headings stay as sections inside their level-4 document."
 * ^status = #active
 * ^experimental = false
-* CtdSectionPq#3.2.S.1 "General Information"
-* CtdSectionPq#3.2.S.2 "Manufacture"
-* CtdSectionPq#3.2.S.3 "Characterisation"
-* CtdSectionPq#3.2.S.4 "Control of Drug Substance"
+* CtdSectionPq#3.2.S.1.1 "Nomenclature"
+* CtdSectionPq#3.2.S.1.2 "Structure"
+* CtdSectionPq#3.2.S.1.3 "General Properties"
+* CtdSectionPq#3.2.S.2.1 "Manufacturer(s)"
+* CtdSectionPq#3.2.S.2.2 "Description of Manufacturing Process and Process Controls"
+* CtdSectionPq#3.2.S.2.3 "Control of Materials"
+* CtdSectionPq#3.2.S.2.4 "Controls of Critical Steps and Intermediates"
+* CtdSectionPq#3.2.S.2.5 "Process Validation and/or Evaluation"
+* CtdSectionPq#3.2.S.2.6 "Manufacturing Process Development"
+* CtdSectionPq#3.2.S.3.1 "Elucidation of Structure and other Characteristics"
+* CtdSectionPq#3.2.S.3.2 "Impurities"
+* CtdSectionPq#3.2.S.4.1 "Specification"
+* CtdSectionPq#3.2.S.4.2 "Analytical Procedures"
+* CtdSectionPq#3.2.S.4.3 "Validation of Analytical Procedures"
+* CtdSectionPq#3.2.S.4.4 "Batch Analyses"
+* CtdSectionPq#3.2.S.4.5 "Justification of Specification"
 * CtdSectionPq#3.2.S.5 "Reference Standards or Materials"
 * CtdSectionPq#3.2.S.6 "Container Closure System"
-* CtdSectionPq#3.2.S.7 "Stability"
+* CtdSectionPq#3.2.S.7.1 "Stability Summary and Conclusions"
+* CtdSectionPq#3.2.S.7.2 "Post-approval Stability Protocol and Stability Commitment"
+* CtdSectionPq#3.2.S.7.3 "Stability Data"
 * CtdSectionPq#3.2.P.1 "Description and Composition of the Drug Product"
-* CtdSectionPq#3.2.P.2 "Pharmaceutical Development"
-* CtdSectionPq#3.2.P.3 "Manufacture"
-* CtdSectionPq#3.2.P.4 "Control of Excipients"
-* CtdSectionPq#3.2.P.5 "Control of Drug Product"
+* CtdSectionPq#3.2.P.2.1 "Components of the Drug Product"
+* CtdSectionPq#3.2.P.2.2 "Drug Product"
+* CtdSectionPq#3.2.P.2.3 "Manufacturing Process Development"
+* CtdSectionPq#3.2.P.2.4 "Container Closure System"
+* CtdSectionPq#3.2.P.2.5 "Microbiological Attributes"
+* CtdSectionPq#3.2.P.2.6 "Compatibility"
+* CtdSectionPq#3.2.P.3.1 "Manufacturer(s)"
+* CtdSectionPq#3.2.P.3.2 "Batch Formula"
+* CtdSectionPq#3.2.P.3.3 "Description of Manufacturing Process and Process Controls"
+* CtdSectionPq#3.2.P.3.4 "Controls of Critical Steps and Intermediates"
+* CtdSectionPq#3.2.P.3.5 "Process Validation and/or Evaluation"
+* CtdSectionPq#3.2.P.4.1 "Specifications"
+* CtdSectionPq#3.2.P.4.2 "Analytical Procedures"
+* CtdSectionPq#3.2.P.4.3 "Validation of Analytical Procedures"
+* CtdSectionPq#3.2.P.4.4 "Justification of Specifications"
+* CtdSectionPq#3.2.P.4.5 "Excipients of Human or Animal Origin"
+* CtdSectionPq#3.2.P.4.6 "Novel Excipients"
+* CtdSectionPq#3.2.P.5.1 "Specification(s)"
+* CtdSectionPq#3.2.P.5.2 "Analytical Procedures"
+* CtdSectionPq#3.2.P.5.3 "Validation of Analytical Procedures"
+* CtdSectionPq#3.2.P.5.4 "Batch Analyses"
+* CtdSectionPq#3.2.P.5.5 "Characterisation of Impurities"
+* CtdSectionPq#3.2.P.5.6 "Justification of Specification(s)"
 * CtdSectionPq#3.2.P.6 "Reference Standards or Materials"
 * CtdSectionPq#3.2.P.7 "Container Closure System"
-* CtdSectionPq#3.2.P.8 "Stability"
+* CtdSectionPq#3.2.P.8.1 "Stability Summary and Conclusion"
+* CtdSectionPq#3.2.P.8.2 "Post-approval Stability Protocol and Stability Commitment"
+* CtdSectionPq#3.2.P.8.3 "Stability Data"
 * CtdSectionPq#3.2.A.1 "Facilities and Equipment"
 * CtdSectionPq#3.2.A.2 "Adventitious Agents Safety Evaluation"
 * CtdSectionPq#3.2.A.3 "Excipients"
@@ -297,11 +332,11 @@ Description: "The CTD template a PQI document follows."
 * ^caseSensitive = true
 * ^content = #complete
 * #m2-3-qos "Module 2.3 Quality Overall Summary" "A CTD Module 2.3 Quality Overall Summary document."
-* #m3-2-quality "Module 3.2 Body of Data document" "A CTD Module 3.2 document covering one level-3 heading (or 3.2.R for one region)."
+* #m3-2-quality "Module 3.2 Body of Data document" "A CTD Module 3.2 document covering one document root heading (vs-ctd-document-root-pq): a level-4 heading, a level-3 heading without sub-headings, or 3.2.R."
 
 ValueSet: VsPqiDocumentType
 Id: vs-pqi-document-type
-Title: "PQI Document Type (all)"
+Title: "PQI Document Type"
 Description: "All PQI document types."
 * ^status = #active
 * ^experimental = false
@@ -322,7 +357,7 @@ Description: "The maturity type of a PQI document, from a structured document (T
 
 ValueSet: VsPqiMaturityType
 Id: vs-pqi-maturity-type
-Title: "PQI Maturity Type (all)"
+Title: "PQI Maturity Type"
 Description: "All PQI maturity types."
 * ^status = #active
 * ^experimental = false

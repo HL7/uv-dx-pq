@@ -8,6 +8,9 @@ Adds PQI document maturity Types 1–4 and a Build section that shows how to pro
 - None
 
 #### Compatible, Substantive
+- Document granularity moved one level down: one Module 3.2 document per document root heading (each level-4 heading, each level-3 heading without sub-headings, and 3.2.R), 54 in all plus 2.3, instead of one per level-3 heading. vs-ctd-document-root-pq updated; level-5 headings of 3.2.P.2.1 and 3.2.P.2.2 stay as sections. (FHIR-nnnnn)
+- Added nested collection profiles BundleCollectionModule3Pq, BundleCollectionDrugSubstancePq and BundleCollectionDrugProductPq, with invariants pqi-gran-3, pqi-col-m3, pqi-col-s, pqi-col-p and pqi-col-subj. BundleDocumentCollectionPq remains for flat groups of documents. (FHIR-nnnnn)
+- CompositionDocumentPq: useContext jurisdiction slice (1..*), World unless the content is specific to one or more jurisdictions, never combined with World (invariant pqi-jur-1). (FHIR-nnnnn)
 - Added base document profiles BundleDocumentPq and CompositionDocumentPq, and the abstract intermediates CompositionProductPq and CompositionLinkedPq. (FHIR-nnnnn)
 - Added Bundle and Composition profiles for PQI Types 1, 2, 3 and 4, and the BundleDocumentCollectionPq collection profile. (FHIR-nnnnn)
 - CompositionType1Pq: section narrative status is checked by invariant pqi-t1-2 (authored "additional", or "empty" with emptyReason "notstarted" in a blank template) instead of being fixed to "additional". (FHIR-nnnnn)
@@ -24,8 +27,8 @@ Adds PQI document maturity Types 1–4 and a Build section that shows how to pro
 
 #### Non-Substantive
 - Added the Build menu: overview, one page per type, and validation guidance. (FHIR-nnnnn)
-- Added blank PQI Type 1 templates (ICH M4Q(R1)): one document for 2.3 and one per level-3 Module 3.2 heading, plus a Module 3.2 collection, downloadable as XML and JSON (pqi-type1-templates.zip). (FHIR-nnnnn)
-- Added Sakura Bloom examples at Types 1–4 (3.2.P.3, 3.2.P.7 and 3.2.R US documents in a collection per type). (FHIR-nnnnn)
+- Added blank PQI Type 1 templates (ICH M4Q(R1)): one document for 2.3 and one per Module 3.2 document root heading (55 in all), plus the 3.2.S, 3.2.P and Module 3.2 collections, downloadable as XML and JSON (pqi-type1-templates.zip). (FHIR-nnnnn)
+- Added Sakura Bloom examples at Types 1–4 (3.2.P.3.1 to 3.2.P.3.5 and 3.2.P.7 in a 3.2.P collection, and the 3.2.R US document, in a Module 3.2 collection per type). (FHIR-nnnnn)
 - The Sakura Bloom examples include synthetic content for headings the mock-up does not cover, rebuilt figures and a fictitious US marketing authorization. They are labelled as synthetic test data from the ICH Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the HL7 FHIR PQI team. (FHIR-nnnnn)
 - Updated Home, Getting Started, General Principles & Design and Downloads for the maturity types. (FHIR-nnnnn)
 - Clarified that CompositionDrugPQ is the domain text-section building block. (FHIR-nnnnn)

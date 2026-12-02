@@ -6,7 +6,7 @@
 <tbody>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.3.3 Description of Manufacturing Process and Process Controls<br/>3.2.P.3.4 Controls of Critical Steps and Intermediates</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.2.2 Description of Manufacturing Process and Process Controls</td></tr>
-<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-3.html">3.2.P.3</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-2.html">3.2.S.2</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-3-3.html">3.2.P.3.3</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-p-3-4.html">3.2.P.3.4</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-2-2.html">3.2.S.2.2</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ManufacturedItemDefinition-drug-pq.html">ManufacturedItemDefinition</a> · <a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a> · <a href="StructureDefinition-Ingredient-drug-pq.html">Ingredient</a> · <a href="StructureDefinition-DeviceDefinition-drug-pq.html">DeviceDefinition</a> · <a href="StructureDefinition-DocumentReference-drug-pq.html">DocumentReference</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="linked" %}</td></tr>
 </tbody></table>
@@ -73,9 +73,9 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 **Sakura Bloom** (synthetic, ICH M4Q(R2) mock-up):
 
-- 3.2.P.3.3 in the 3.2.P.3 document: PlanDefinition, DeviceDefinition, Medication and DocumentReference entries: [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
+- 3.2.P.3.3 document: PlanDefinition, DeviceDefinition, Medication and DocumentReference entries: [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 
-**Type 1 templates** (blank, to load into authoring tools): [3.2.P.3](Bundle-bundle-pqi-type1-template-3-2-p-3.html) · [3.2.S.2](Bundle-bundle-pqi-type1-template-3-2-s-2.html)
+**Type 1 templates** (blank, to load into authoring tools): [3.2.P.3.3](Bundle-bundle-pqi-type1-template-3-2-p-3-3.html) · [3.2.P.3.4](Bundle-bundle-pqi-type1-template-3-2-p-3-4.html) · [3.2.S.2.2](Bundle-bundle-pqi-type1-template-3-2-s-2-2.html)
 
 **Synthetic source documents** (PDF):
 

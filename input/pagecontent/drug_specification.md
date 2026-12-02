@@ -6,7 +6,7 @@
 <tbody>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.5.1 Specification(s)<br/>3.2.P.5.6 Justification of Specification(s)</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.4.1 Specification<br/>3.2.S.4.5 Justification of Specification</td></tr>
-<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-5.html">3.2.P.5</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-4.html">3.2.S.4</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-5-1.html">3.2.P.5.1</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-p-5-6.html">3.2.P.5.6</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-4-1.html">3.2.S.4.1</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-4-5.html">3.2.S.4.5</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-ManufacturedItemDefinition-drug-pq.html">ManufacturedItemDefinition</a> · <a href="StructureDefinition-PlanDefinition-drug-pq.html">PlanDefinition</a> · <a href="StructureDefinition-ObservationDefinition-test-method-drug-pq.html">ObservationDefinition</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="none" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="mixed" %}</td></tr>
 </tbody></table>
@@ -67,7 +67,7 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 ### Examples
 
-**Type 1 templates** (blank, to load into authoring tools): [3.2.P.5](Bundle-bundle-pqi-type1-template-3-2-p-5.html) · [3.2.S.4](Bundle-bundle-pqi-type1-template-3-2-s-4.html)
+**Type 1 templates** (blank, to load into authoring tools): [3.2.P.5.1](Bundle-bundle-pqi-type1-template-3-2-p-5-1.html) · [3.2.P.5.6](Bundle-bundle-pqi-type1-template-3-2-p-5-6.html) · [3.2.S.4.1](Bundle-bundle-pqi-type1-template-3-2-s-4-1.html) · [3.2.S.4.5](Bundle-bundle-pqi-type1-template-3-2-s-4-5.html)
 
 **Synthetic source documents** (PDF):
 

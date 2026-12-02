@@ -48,6 +48,36 @@ Description: "A PQI document collection holds only document Bundles."
 Severity: #error
 Expression: "entry.all(resource.is(Bundle) and resource.as(Bundle).type = 'document')"
 
+Invariant: pqi-gran-3
+Description: "A Module 3.2 collection holds document Bundles and drug substance or drug product collections; those collections hold document Bundles only (at most two levels)."
+Severity: #error
+Expression: "entry.all(resource.is(Bundle) and (resource.as(Bundle).type = 'document' or (resource.as(Bundle).type = 'collection' and resource.as(Bundle).entry.all(resource.is(Bundle) and resource.as(Bundle).type = 'document'))))"
+
+Invariant: pqi-col-m3
+Description: "Documents placed directly in a Module 3.2 collection are 3.2.A or 3.2.R documents; 3.2.S and 3.2.P documents go in their collections."
+Severity: #error
+Expression: "entry.resource.ofType(Bundle).where(type = 'document').all(entry.first().resource.as(Composition).section.where(code.coding.where(code = 'pqi-product-data').empty()).code.coding.where(system = 'http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq').code.all(startsWith('3.2.A.') or $this = '3.2.R'))"
+
+Invariant: pqi-col-s
+Description: "A drug substance collection holds only 3.2.S documents."
+Severity: #error
+Expression: "entry.resource.ofType(Bundle).all(entry.first().resource.as(Composition).section.where(code.coding.where(code = 'pqi-product-data').empty()).code.coding.where(system = 'http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq').code.all(startsWith('3.2.S.')))"
+
+Invariant: pqi-col-p
+Description: "A drug product collection holds only 3.2.P documents."
+Severity: #error
+Expression: "entry.resource.ofType(Bundle).all(entry.first().resource.as(Composition).section.where(code.coding.where(code = 'pqi-product-data').empty()).code.coding.where(system = 'http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq').code.all(startsWith('3.2.P.')))"
+
+Invariant: pqi-col-subj
+Description: "All documents in a drug substance or drug product collection have the same subject (reference, or display text in Type 1)."
+Severity: #error
+Expression: "entry.resource.ofType(Bundle).select(entry.first().resource.as(Composition).subject.first().select(iif(reference.exists(), reference, display))).distinct().count() <= 1"
+
+Invariant: pqi-jur-1
+Description: "The jurisdiction usage context is either World (M49 001) alone, or one or more specific jurisdictions without World."
+Severity: #error
+Expression: "useContext.where(code.code = 'jurisdiction').valueCodeableConcept.coding.where(system = 'http://unstats.un.org/unsd/methods/m49/m49.htm' and code = '001').exists() implies useContext.where(code.code = 'jurisdiction').count() = 1"
+
 Invariant: pqi-txt-1
 Description: "Every leaf section (a section without sub-sections) has narrative."
 Severity: #error

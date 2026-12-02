@@ -167,26 +167,66 @@ groups:
       - BundleDocumentType4Pq
       - CompositionType4Pq
       - BundleDocumentCollectionPq
+      - BundleCollectionDrugSubstancePq
+      - BundleCollectionDrugProductPq
+      - BundleCollectionModule3Pq
       - bundle-pqi-type1-template-m23
-      - bundle-pqi-type1-template-3-2-s-1
-      - bundle-pqi-type1-template-3-2-s-2
-      - bundle-pqi-type1-template-3-2-s-3
-      - bundle-pqi-type1-template-3-2-s-4
+      - bundle-pqi-type1-template-3-2-s-1-1
+      - bundle-pqi-type1-template-3-2-s-1-2
+      - bundle-pqi-type1-template-3-2-s-1-3
+      - bundle-pqi-type1-template-3-2-s-2-1
+      - bundle-pqi-type1-template-3-2-s-2-2
+      - bundle-pqi-type1-template-3-2-s-2-3
+      - bundle-pqi-type1-template-3-2-s-2-4
+      - bundle-pqi-type1-template-3-2-s-2-5
+      - bundle-pqi-type1-template-3-2-s-2-6
+      - bundle-pqi-type1-template-3-2-s-3-1
+      - bundle-pqi-type1-template-3-2-s-3-2
+      - bundle-pqi-type1-template-3-2-s-4-1
+      - bundle-pqi-type1-template-3-2-s-4-2
+      - bundle-pqi-type1-template-3-2-s-4-3
+      - bundle-pqi-type1-template-3-2-s-4-4
+      - bundle-pqi-type1-template-3-2-s-4-5
       - bundle-pqi-type1-template-3-2-s-5
       - bundle-pqi-type1-template-3-2-s-6
-      - bundle-pqi-type1-template-3-2-s-7
+      - bundle-pqi-type1-template-3-2-s-7-1
+      - bundle-pqi-type1-template-3-2-s-7-2
+      - bundle-pqi-type1-template-3-2-s-7-3
       - bundle-pqi-type1-template-3-2-p-1
-      - bundle-pqi-type1-template-3-2-p-2
-      - bundle-pqi-type1-template-3-2-p-3
-      - bundle-pqi-type1-template-3-2-p-4
-      - bundle-pqi-type1-template-3-2-p-5
+      - bundle-pqi-type1-template-3-2-p-2-1
+      - bundle-pqi-type1-template-3-2-p-2-2
+      - bundle-pqi-type1-template-3-2-p-2-3
+      - bundle-pqi-type1-template-3-2-p-2-4
+      - bundle-pqi-type1-template-3-2-p-2-5
+      - bundle-pqi-type1-template-3-2-p-2-6
+      - bundle-pqi-type1-template-3-2-p-3-1
+      - bundle-pqi-type1-template-3-2-p-3-2
+      - bundle-pqi-type1-template-3-2-p-3-3
+      - bundle-pqi-type1-template-3-2-p-3-4
+      - bundle-pqi-type1-template-3-2-p-3-5
+      - bundle-pqi-type1-template-3-2-p-4-1
+      - bundle-pqi-type1-template-3-2-p-4-2
+      - bundle-pqi-type1-template-3-2-p-4-3
+      - bundle-pqi-type1-template-3-2-p-4-4
+      - bundle-pqi-type1-template-3-2-p-4-5
+      - bundle-pqi-type1-template-3-2-p-4-6
+      - bundle-pqi-type1-template-3-2-p-5-1
+      - bundle-pqi-type1-template-3-2-p-5-2
+      - bundle-pqi-type1-template-3-2-p-5-3
+      - bundle-pqi-type1-template-3-2-p-5-4
+      - bundle-pqi-type1-template-3-2-p-5-5
+      - bundle-pqi-type1-template-3-2-p-5-6
       - bundle-pqi-type1-template-3-2-p-6
       - bundle-pqi-type1-template-3-2-p-7
-      - bundle-pqi-type1-template-3-2-p-8
+      - bundle-pqi-type1-template-3-2-p-8-1
+      - bundle-pqi-type1-template-3-2-p-8-2
+      - bundle-pqi-type1-template-3-2-p-8-3
       - bundle-pqi-type1-template-3-2-a-1
       - bundle-pqi-type1-template-3-2-a-2
       - bundle-pqi-type1-template-3-2-a-3
       - bundle-pqi-type1-template-3-2-r
+      - bundle-pqi-type1-template-3-2-s-collection
+      - bundle-pqi-type1-template-3-2-p-collection
       - bundle-pqi-type1-template-m32-collection
       - bundle-document-collection-pq-sakura-bloom-type1
       - bundle-document-collection-pq-sakura-bloom-type2

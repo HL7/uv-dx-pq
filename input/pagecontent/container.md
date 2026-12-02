@@ -6,7 +6,7 @@
 <tbody>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug product</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.P.2.4 Container Closure System (development)<br/>3.2.P.7 Container Closure System</td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>CTD headings, drug substance</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">3.2.S.6 Container Closure System</td></tr>
-<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-2.html">3.2.P.2</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-p-7.html">3.2.P.7</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-6.html">3.2.S.6</a></td></tr>
+<tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Type 1 templates</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="Bundle-bundle-pqi-type1-template-3-2-p-2-4.html">3.2.P.2.4</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-p-7.html">3.2.P.7</a> · <a href="Bundle-bundle-pqi-type1-template-3-2-s-6.html">3.2.S.6</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>Main profiles</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-PackagedProductDefinition-drug-pq.html">PackagedProductDefinition</a> · <a href="StructureDefinition-ManufacturedItemDefinition-drug-pq.html">ManufacturedItemDefinition</a> · <a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td></tr>
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><strong>PQI types</strong></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">Type 1 {% include type-badge.html kind="none" %} &nbsp; Type 2 {% include type-badge.html kind="structured" %} &nbsp; Type 3 {% include type-badge.html kind="linked" %} &nbsp; Type 4 {% include type-badge.html kind="only" %}</td></tr>
 </tbody></table>
@@ -72,7 +72,7 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 
 - 3.2.P.7 Container Closure System document: [Type 1](Bundle-bundle-document-collection-pq-sakura-bloom-type1.html) · [Type 2](Bundle-bundle-document-collection-pq-sakura-bloom-type2.html) · [Type 3](Bundle-bundle-document-collection-pq-sakura-bloom-type3.html) · [Type 4](Bundle-bundle-document-collection-pq-sakura-bloom-type4.html)
 
-**Type 1 templates** (blank, to load into authoring tools): [3.2.P.2](Bundle-bundle-pqi-type1-template-3-2-p-2.html) · [3.2.P.7](Bundle-bundle-pqi-type1-template-3-2-p-7.html) · [3.2.S.6](Bundle-bundle-pqi-type1-template-3-2-s-6.html)
+**Type 1 templates** (blank, to load into authoring tools): [3.2.P.2.4](Bundle-bundle-pqi-type1-template-3-2-p-2-4.html) · [3.2.P.7](Bundle-bundle-pqi-type1-template-3-2-p-7.html) · [3.2.S.6](Bundle-bundle-pqi-type1-template-3-2-s-6.html)
 
 **Synthetic source documents** (PDF):
 

@@ -109,11 +109,11 @@ Description: "For one product in one market: which version of each PQI document 
 * entry.item.identifier 1..1 MS
 * entry.item.identifier ^short = "Composition.identifier of the document version"
 * entry.item.display MS
-* entry.item.display ^short = "e.g. 3.2.P.8 Stability, version 8"
+* entry.item.display ^short = "e.g. 3.2.P.8.3 Stability Data, version 8"
 
 // ---------------------------------------------------------------- Examples
-// One 3.2.P.8 Stability document (same Bundle.identifier everywhere) at different versions in three markets,
-// plus a Japan-specific 3.2.P.5 variant. Versions match the worked example on the Lifecycle page.
+// One 3.2.P.8.3 Stability Data document (same Bundle.identifier everywhere) at different versions in three markets,
+// plus a Japan-specific 3.2.P.5.1 Specification(s) variant. Versions match the worked example on the Lifecycle page.
 
 RuleSet: PqiMarketEntry(i, lineage, comp, flag, date, display)
 * entry[{i}].extension[lineage].valueIdentifier.system = "urn:ietf:rfc:3986"
@@ -129,7 +129,7 @@ Instance: list-market-dossier-us-ex1
 InstanceOf: ListMarketDossierPq
 Usage: #example
 Title: "Market dossier example: United States"
-Description: "The United States has approved version 8 of the 3.2.P.8 Stability document."
+Description: "The United States has approved version 8 of the 3.2.P.8.3 Stability Data document."
 * extension[market].valueCodeableConcept = urn:iso:std:iso:3166#US "United States of America"
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:4d2c8a10-61f3-4e7b-a0d5-9b3e2c7f11a1"
@@ -139,13 +139,13 @@ Description: "The United States has approved version 8 of the 3.2.P.8 Stability 
 * code = PqiListTypePq#market-dossier
 * subject = Reference(medicinalproductdefinition-drug-product-pq-ex1)
 * date = "2026-11-28"
-* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:e84d7f19-2b6c-4e83-b5a4-0d9c1e7a6a08, approved, 2026-09-15, 3.2.P.8 Stability\, version 8)
+* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:e84d7f19-2b6c-4e83-b5a4-0d9c1e7a6a08, approved, 2026-09-15, 3.2.P.8.3 Stability Data\, version 8)
 
 Instance: list-market-dossier-ca-ex1
 InstanceOf: ListMarketDossierPq
 Usage: #example
 Title: "Market dossier example: Canada"
-Description: "Canada has approved version 7 of the 3.2.P.8 Stability document; version 8 is under review."
+Description: "Canada has approved version 7 of the 3.2.P.8.3 Stability Data document; version 8 is under review."
 * extension[market].valueCodeableConcept = urn:iso:std:iso:3166#CA "Canada"
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:4d2c8a10-61f3-4e7b-a0d5-9b3e2c7f11a2"
@@ -155,14 +155,14 @@ Description: "Canada has approved version 7 of the 3.2.P.8 Stability document; v
 * code = PqiListTypePq#market-dossier
 * subject = Reference(medicinalproductdefinition-drug-product-pq-ex1)
 * date = "2026-11-28"
-* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:2f96c4a8-1e35-4d7b-9a60-3c2d8e5fb707, approved, 2026-06-02, 3.2.P.8 Stability\, version 7)
-* insert PqiMarketEntry(1, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:e84d7f19-2b6c-4e83-b5a4-0d9c1e7a6a08, under-review, 2026-10-20, 3.2.P.8 Stability\, version 8)
+* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:2f96c4a8-1e35-4d7b-9a60-3c2d8e5fb707, approved, 2026-06-02, 3.2.P.8.3 Stability Data\, version 7)
+* insert PqiMarketEntry(1, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:e84d7f19-2b6c-4e83-b5a4-0d9c1e7a6a08, under-review, 2026-10-20, 3.2.P.8.3 Stability Data\, version 8)
 
 Instance: list-market-dossier-jp-ex1
 InstanceOf: ListMarketDossierPq
 Usage: #example
 Title: "Market dossier example: Japan"
-Description: "Japan still has version 3 of the 3.2.P.8 Stability document approved (later versions not yet filed), and a Japan-specific 3.2.P.5 Control of Drug Product variant."
+Description: "Japan still has version 3 of the 3.2.P.8.3 Stability Data document approved (later versions not yet filed), and a Japan-specific 3.2.P.5.1 Specification(s) variant."
 * extension[market].valueCodeableConcept = urn:iso:std:iso:3166#JP "Japan"
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:4d2c8a10-61f3-4e7b-a0d5-9b3e2c7f11a3"
@@ -172,5 +172,5 @@ Description: "Japan still has version 3 of the 3.2.P.8 Stability document approv
 * code = PqiListTypePq#market-dossier
 * subject = Reference(medicinalproductdefinition-drug-product-pq-ex1)
 * date = "2026-11-28"
-* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:d03f5b2e-4a71-4c9d-8e12-7b6a9f0e1c03, approved, 2025-03-10, 3.2.P.8 Stability\, version 3)
-* insert PqiMarketEntry(1, urn:uuid:b71c09d4-3a5e-4f26-8c1b-6e2d4a9fe5a0, urn:uuid:0a6e3c57-9d12-4b8f-a3e4-71c5b2d8f001, approved, 2025-03-10, 3.2.P.5 Control of Drug Product - Japan variant\, version 1)
+* insert PqiMarketEntry(0, urn:uuid:3f2a6c11-7d4e-4b9a-9c21-5e8f1a2b0b8d, urn:uuid:d03f5b2e-4a71-4c9d-8e12-7b6a9f0e1c03, approved, 2025-03-10, 3.2.P.8.3 Stability Data\, version 3)
+* insert PqiMarketEntry(1, urn:uuid:b71c09d4-3a5e-4f26-8c1b-6e2d4a9fe5a0, urn:uuid:0a6e3c57-9d12-4b8f-a3e4-71c5b2d8f001, approved, 2025-03-10, 3.2.P.5.1 Specification(s\) - Japan variant\, version 1)
