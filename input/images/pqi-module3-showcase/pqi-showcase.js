@@ -8,11 +8,11 @@ function toggleTheme() {
 }
 
 // Tab Logic
-function switchTab(tabId) {
+function switchTab(tabId, btn) {
     document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
     document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
     
-    event.target.classList.add('active');
+    (btn || event.target).classList.add('active');
     document.getElementById(tabId).classList.add('active');
 }
 
@@ -3408,3 +3408,19 @@ function closeDrawer() {
     document.getElementById('drawer-overlay').classList.remove('open');
     document.getElementById('resource-drawer').classList.remove('open');
 }
+
+// Event wiring without inline handlers (required by the IG Publisher content security policy)
+document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-drawer],[data-action],[data-tab]');
+    if (!el) return;
+    if (el.hasAttribute('data-drawer')) {
+        if (el.hasAttribute('data-drawer-prevent')) e.preventDefault();
+        openDrawer(el.getAttribute('data-drawer'));
+    } else if (el.hasAttribute('data-tab')) {
+        switchTab(el.getAttribute('data-tab'), el);
+    } else if (el.getAttribute('data-action') === 'close-drawer') {
+        closeDrawer();
+    } else if (el.getAttribute('data-action') === 'toggle-theme') {
+        toggleTheme();
+    }
+});

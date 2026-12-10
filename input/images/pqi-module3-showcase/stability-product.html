@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark"><head>
+<meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
+<style>[data-hover]:hover{background:var(--bg-card-hover)!important}</style>
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Drug Product Stability Study - PQI</title>
@@ -468,7 +470,7 @@
 <body>
   <!--ReleaseHeader--><p id="publish-box">Publish Box goes here</p><!--EndReleaseHeader-->
 
-    <button class="theme-toggle" onclick="toggleTheme()">
+    <button class="theme-toggle" data-action="toggle-theme">
         <span id="theme-icon">☀️</span> Toggle Theme
     </button>
 
@@ -501,7 +503,7 @@
             </div>
             <div class="card">
                 <h3>Study Conclusion</h3>
-                <div class="conclusion-box" onclick="openDrawer('DiagnosticReport/diagnosticreport-analysis-drug-pq-stability-prod')">
+                <div class="conclusion-box" data-drawer="DiagnosticReport/diagnosticreport-analysis-drug-pq-stability-prod">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
                     <span>The shelf life can be <strong>18 months</strong></span>
                 </div>
@@ -629,8 +631,8 @@
         <!-- Results Table -->
         <h2 class="section-title">Stability Results</h2>
         <div class="tabs">
-            <button class="tab-btn active" onclick="switchTab('longterm')">Long-Term (25°C/60% RH)</button>
-            <button class="tab-btn" onclick="switchTab('accelerated')">Accelerated (40°C/75% RH)</button>
+            <button class="tab-btn active" data-tab="longterm">Long-Term (25°C/60% RH)</button>
+            <button class="tab-btn" data-tab="accelerated">Accelerated (40°C/75% RH)</button>
         </div>
 
         <div id="longterm" class="tab-content active" style="overflow-x: auto;">
@@ -769,7 +771,7 @@
                 <summary class="tree-summary">
                     <span class="tree-icon">▼ 📄</span>
                     DiagnosticReport
-                    <button class="view-btn" onclick="openDrawer('DiagnosticReport'); event.preventDefault();">View Resource</button>
+                    <button class="view-btn" data-drawer="DiagnosticReport" data-drawer-prevent="">View Resource</button>
                     <span class="tree-badge blue">1 resource</span>
                 </summary>
                 <div class="tree-children">
@@ -778,7 +780,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 📋</span>
                             PlanDefinition
-                            <button class="view-btn" onclick="openDrawer('PlanDefinition'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="PlanDefinition" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">1 definition</span>
                         </summary>
                         <div class="tree-children">
@@ -789,16 +791,16 @@
                                     <span class="tree-badge">10 activities</span>
                                 </summary>
                                 <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/610ca25c-6126-6117-8d4d-9458ccc33ce2'); event.stopPropagation();">📄 ActivityDefinition/610ca25c-6126-6117-8d4d-9458ccc33ce2</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/d99c1b63-2d32-4887-8157-525cc8ae4732'); event.stopPropagation();">📄 ActivityDefinition/d99c1b63-2d32-4887-8157-525cc8ae4732</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/38704856-0acf-95f0-000f-a933b6862fa0'); event.stopPropagation();">📄 ActivityDefinition/38704856-0acf-95f0-000f-a933b6862fa0</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/4bfe1ee8-91ed-5c1b-3045-c749bb9d1d90'); event.stopPropagation();">📄 ActivityDefinition/4bfe1ee8-91ed-5c1b-3045-c749bb9d1d90</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/f19a68b0-4ba1-7288-635e-12783035935b'); event.stopPropagation();">📄 ActivityDefinition/f19a68b0-4ba1-7288-635e-12783035935b</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/ce2df6ab-5087-435c-35cb-a84572e756a2'); event.stopPropagation();">📄 ActivityDefinition/ce2df6ab-5087-435c-35cb-a84572e756a2</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/cf2df6ab-5087-435c-35cb-a84572e756a2'); event.stopPropagation();">📄 ActivityDefinition/cf2df6ab-5087-435c-35cb-a84572e756a2</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/096e3f32-798e-6792-76ad-4ea783521c50'); event.stopPropagation();">📄 ActivityDefinition/096e3f32-798e-6792-76ad-4ea783521c50</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/77f86b13-8193-3df7-8362-ab5e79ba541d'); event.stopPropagation();">📄 ActivityDefinition/77f86b13-8193-3df7-8362-ab5e79ba541d</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ActivityDefinition/6b96124b-1a44-0b6b-6783-d6c49360230b'); event.stopPropagation();">📄 ActivityDefinition/6b96124b-1a44-0b6b-6783-d6c49360230b</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/610ca25c-6126-6117-8d4d-9458ccc33ce2" data-drawer-stop="">📄 ActivityDefinition/610ca25c-6126-6117-8d4d-9458ccc33ce2</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/d99c1b63-2d32-4887-8157-525cc8ae4732" data-drawer-stop="">📄 ActivityDefinition/d99c1b63-2d32-4887-8157-525cc8ae4732</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/38704856-0acf-95f0-000f-a933b6862fa0" data-drawer-stop="">📄 ActivityDefinition/38704856-0acf-95f0-000f-a933b6862fa0</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/4bfe1ee8-91ed-5c1b-3045-c749bb9d1d90" data-drawer-stop="">📄 ActivityDefinition/4bfe1ee8-91ed-5c1b-3045-c749bb9d1d90</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/f19a68b0-4ba1-7288-635e-12783035935b" data-drawer-stop="">📄 ActivityDefinition/f19a68b0-4ba1-7288-635e-12783035935b</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/ce2df6ab-5087-435c-35cb-a84572e756a2" data-drawer-stop="">📄 ActivityDefinition/ce2df6ab-5087-435c-35cb-a84572e756a2</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/cf2df6ab-5087-435c-35cb-a84572e756a2" data-drawer-stop="">📄 ActivityDefinition/cf2df6ab-5087-435c-35cb-a84572e756a2</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/096e3f32-798e-6792-76ad-4ea783521c50" data-drawer-stop="">📄 ActivityDefinition/096e3f32-798e-6792-76ad-4ea783521c50</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ActivityDefinition/77f86b13-8193-3df7-8362-ab5e79ba541d" data-drawer-stop="">📄 ActivityDefinition/77f86b13-8193-3df7-8362-ab5e79ba541d</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="ActivityDefinition/6b96124b-1a44-0b6b-6783-d6c49360230b" data-drawer-stop="">📄 ActivityDefinition/6b96124b-1a44-0b6b-6783-d6c49360230b</div>
 </div>
                             </details>
                             <details class="tree-node">
@@ -808,17 +810,17 @@
                                     <span class="tree-badge">11 definitions</span>
                                 </summary>
                                 <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/d1d252cf-9d58-43a0-85f6-56a7f7f92774'); event.stopPropagation();">📄 ObservationDefinition/d1d252cf-9d58-43a0-85f6-56a7f7f92774</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/1178fc31-0cfd-8c60-0b5b-9ae2850c6774'); event.stopPropagation();">📄 ObservationDefinition/1178fc31-0cfd-8c60-0b5b-9ae2850c6774</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/2c5683d6-6e94-825b-056a-129a04c95e2f'); event.stopPropagation();">📄 ObservationDefinition/2c5683d6-6e94-825b-056a-129a04c95e2f</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/186eb33e-a01d-4252-166c-b5ba5e8a697c'); event.stopPropagation();">📄 ObservationDefinition/186eb33e-a01d-4252-166c-b5ba5e8a697c</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/b62b9524-53af-84ae-1071-2867a2169851'); event.stopPropagation();">📄 ObservationDefinition/b62b9524-53af-84ae-1071-2867a2169851</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/73d9d304-a0b8-31b6-1165-346563b9305e'); event.stopPropagation();">📄 ObservationDefinition/73d9d304-a0b8-31b6-1165-346563b9305e</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/363384c8-0d79-5ff0-5538-4933f99d6409'); event.stopPropagation();">📄 ObservationDefinition/363384c8-0d79-5ff0-5538-4933f99d6409</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/ef781c18-8e86-7859-209b-469ee9ad42d8'); event.stopPropagation();">📄 ObservationDefinition/ef781c18-8e86-7859-209b-469ee9ad42d8</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/792ae02e-5ba3-13d1-8cc2-fd24a22f7f0b'); event.stopPropagation();">📄 ObservationDefinition/792ae02e-5ba3-13d1-8cc2-fd24a22f7f0b</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/58cb0710-0ee6-1b7a-2a64-61a01df95ac2'); event.stopPropagation();">📄 ObservationDefinition/58cb0710-0ee6-1b7a-2a64-61a01df95ac2</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('ObservationDefinition/9bc183ee-6017-789b-8a6f-6a5c339f9ae0'); event.stopPropagation();">📄 ObservationDefinition/9bc183ee-6017-789b-8a6f-6a5c339f9ae0</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/d1d252cf-9d58-43a0-85f6-56a7f7f92774" data-drawer-stop="">📄 ObservationDefinition/d1d252cf-9d58-43a0-85f6-56a7f7f92774</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/1178fc31-0cfd-8c60-0b5b-9ae2850c6774" data-drawer-stop="">📄 ObservationDefinition/1178fc31-0cfd-8c60-0b5b-9ae2850c6774</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/2c5683d6-6e94-825b-056a-129a04c95e2f" data-drawer-stop="">📄 ObservationDefinition/2c5683d6-6e94-825b-056a-129a04c95e2f</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/186eb33e-a01d-4252-166c-b5ba5e8a697c" data-drawer-stop="">📄 ObservationDefinition/186eb33e-a01d-4252-166c-b5ba5e8a697c</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/b62b9524-53af-84ae-1071-2867a2169851" data-drawer-stop="">📄 ObservationDefinition/b62b9524-53af-84ae-1071-2867a2169851</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/73d9d304-a0b8-31b6-1165-346563b9305e" data-drawer-stop="">📄 ObservationDefinition/73d9d304-a0b8-31b6-1165-346563b9305e</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/363384c8-0d79-5ff0-5538-4933f99d6409" data-drawer-stop="">📄 ObservationDefinition/363384c8-0d79-5ff0-5538-4933f99d6409</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/ef781c18-8e86-7859-209b-469ee9ad42d8" data-drawer-stop="">📄 ObservationDefinition/ef781c18-8e86-7859-209b-469ee9ad42d8</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/792ae02e-5ba3-13d1-8cc2-fd24a22f7f0b" data-drawer-stop="">📄 ObservationDefinition/792ae02e-5ba3-13d1-8cc2-fd24a22f7f0b</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="ObservationDefinition/58cb0710-0ee6-1b7a-2a64-61a01df95ac2" data-drawer-stop="">📄 ObservationDefinition/58cb0710-0ee6-1b7a-2a64-61a01df95ac2</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="ObservationDefinition/9bc183ee-6017-789b-8a6f-6a5c339f9ae0" data-drawer-stop="">📄 ObservationDefinition/9bc183ee-6017-789b-8a6f-6a5c339f9ae0</div>
 </div>
                             </details>
                         </div>
@@ -828,7 +830,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
-                            <button class="view-btn" onclick="openDrawer('Specimen'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Specimen" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">7 samples</span>
                         </summary>
                         <div class="tree-children">
@@ -839,8 +841,8 @@
                                     <span class="tree-badge">2 definitions</span>
                                 </summary>
                                 <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('SpecimenDefinition/3a0cde98-4a73-6d67-1dfc-08e3fc9646a2'); event.stopPropagation();">📄 SpecimenDefinition/3a0cde98-4a73-6d67-1dfc-08e3fc9646a2</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('SpecimenDefinition/e95109ac-5ef9-1723-3506-2ef2f2e33d87'); event.stopPropagation();">📄 SpecimenDefinition/e95109ac-5ef9-1723-3506-2ef2f2e33d87</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="SpecimenDefinition/3a0cde98-4a73-6d67-1dfc-08e3fc9646a2" data-drawer-stop="">📄 SpecimenDefinition/3a0cde98-4a73-6d67-1dfc-08e3fc9646a2</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="SpecimenDefinition/e95109ac-5ef9-1723-3506-2ef2f2e33d87" data-drawer-stop="">📄 SpecimenDefinition/e95109ac-5ef9-1723-3506-2ef2f2e33d87</div>
 </div>
                             </details>
                         </div>
@@ -850,17 +852,17 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▶ 📊</span>
                             Observation
-                            <button class="view-btn" onclick="openDrawer('Observation'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Observation" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">7 Observations</span>
                         </summary>
                         <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/6fabbf78-9678-8030-485f-b149956308d5'); event.stopPropagation();">📄 Observation/6fabbf78-9678-8030-485f-b149956308d5</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/74535cc6-5232-5ab5-81cf-167a480795e5'); event.stopPropagation();">📄 Observation/74535cc6-5232-5ab5-81cf-167a480795e5</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/8bf75da1-9221-66fe-6725-c64cb45a57e6'); event.stopPropagation();">📄 Observation/8bf75da1-9221-66fe-6725-c64cb45a57e6</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/e803ad6d-0cb3-87dd-6af1-4b88c654a47c'); event.stopPropagation();">📄 Observation/e803ad6d-0cb3-87dd-6af1-4b88c654a47c</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/3519f84a-2889-90a0-a6b7-ff2f1be66a73'); event.stopPropagation();">📄 Observation/3519f84a-2889-90a0-a6b7-ff2f1be66a73</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/2ef362f1-0b65-3578-7f06-fbd74a24694a'); event.stopPropagation();">📄 Observation/2ef362f1-0b65-3578-7f06-fbd74a24694a</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Observation/72e0640b-094b-909e-5268-3dee92af4bbd'); event.stopPropagation();">📄 Observation/72e0640b-094b-909e-5268-3dee92af4bbd</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/6fabbf78-9678-8030-485f-b149956308d5" data-drawer-stop="">📄 Observation/6fabbf78-9678-8030-485f-b149956308d5</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/74535cc6-5232-5ab5-81cf-167a480795e5" data-drawer-stop="">📄 Observation/74535cc6-5232-5ab5-81cf-167a480795e5</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/8bf75da1-9221-66fe-6725-c64cb45a57e6" data-drawer-stop="">📄 Observation/8bf75da1-9221-66fe-6725-c64cb45a57e6</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/e803ad6d-0cb3-87dd-6af1-4b88c654a47c" data-drawer-stop="">📄 Observation/e803ad6d-0cb3-87dd-6af1-4b88c654a47c</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/3519f84a-2889-90a0-a6b7-ff2f1be66a73" data-drawer-stop="">📄 Observation/3519f84a-2889-90a0-a6b7-ff2f1be66a73</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Observation/2ef362f1-0b65-3578-7f06-fbd74a24694a" data-drawer-stop="">📄 Observation/2ef362f1-0b65-3578-7f06-fbd74a24694a</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="Observation/72e0640b-094b-909e-5268-3dee92af4bbd" data-drawer-stop="">📄 Observation/72e0640b-094b-909e-5268-3dee92af4bbd</div>
 </div>
                     </details>
                     <!-- Child 4 -->
@@ -871,10 +873,10 @@
                             <span class="tree-badge">4 resources</span>
                         </summary>
                         <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Organization/033ce81d-5f0d-7a3e-93d3-fc64e122a1fd'); event.stopPropagation();">📄 Organization/033ce81d-5f0d-7a3e-93d3-fc64e122a1fd</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Organization/2dd49242-4bf1-9ec1-5f1e-22ba8d4d5ccc'); event.stopPropagation();">📄 Organization/2dd49242-4bf1-9ec1-5f1e-22ba8d4d5ccc</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Organization/e3d2bc19-2f10-2b4d-1741-e4135fe612a9'); event.stopPropagation();">📄 Organization/e3d2bc19-2f10-2b4d-1741-e4135fe612a9</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Organization/49d2f0c0-4b28-9271-8aaf-2996a8b9739c'); event.stopPropagation();">📄 Organization/49d2f0c0-4b28-9271-8aaf-2996a8b9739c</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Organization/033ce81d-5f0d-7a3e-93d3-fc64e122a1fd" data-drawer-stop="">📄 Organization/033ce81d-5f0d-7a3e-93d3-fc64e122a1fd</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Organization/2dd49242-4bf1-9ec1-5f1e-22ba8d4d5ccc" data-drawer-stop="">📄 Organization/2dd49242-4bf1-9ec1-5f1e-22ba8d4d5ccc</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Organization/e3d2bc19-2f10-2b4d-1741-e4135fe612a9" data-drawer-stop="">📄 Organization/e3d2bc19-2f10-2b4d-1741-e4135fe612a9</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="Organization/49d2f0c0-4b28-9271-8aaf-2996a8b9739c" data-drawer-stop="">📄 Organization/49d2f0c0-4b28-9271-8aaf-2996a8b9739c</div>
 </div>
                     </details>
                     <details class="tree-node">
@@ -884,9 +886,9 @@
                             <span class="tree-badge">3 resources</span>
                         </summary>
                         <div class="tree-children" style="padding-top: 0;">
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Substance/fc078762-81c5-5656-9744-13c7ad1e595b'); event.stopPropagation();">📄 Substance/fc078762-81c5-5656-9744-13c7ad1e595b</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Substance/cb31d747-2338-88d5-342c-8e9c097e4dad'); event.stopPropagation();">📄 Substance/cb31d747-2338-88d5-342c-8e9c097e4dad</div>
-    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" onmouseover="this.style.background='var(--bg-card-hover)'" onmouseout="this.style.background='transparent'" onclick="openDrawer('Substance/1551f97b-6f6d-825e-1fb3-44b0b090808c'); event.stopPropagation();">📄 Substance/1551f97b-6f6d-825e-1fb3-44b0b090808c</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Substance/fc078762-81c5-5656-9744-13c7ad1e595b" data-drawer-stop="">📄 Substance/fc078762-81c5-5656-9744-13c7ad1e595b</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px; border-bottom: 1px solid var(--border-color); border-bottom-left-radius: 0; border-bottom-right-radius: 0;" data-hover="" data-drawer="Substance/cb31d747-2338-88d5-342c-8e9c097e4dad" data-drawer-stop="">📄 Substance/cb31d747-2338-88d5-342c-8e9c097e4dad</div>
+    <div style="padding: 0.5rem 0.5rem; font-family: monospace; font-size: 0.85em; color: var(--text-secondary); cursor: pointer; transition: background 0.2s; border-radius: 4px;" data-hover="" data-drawer="Substance/1551f97b-6f6d-825e-1fb3-44b0b090808c" data-drawer-stop="">📄 Substance/1551f97b-6f6d-825e-1fb3-44b0b090808c</div>
 </div>
                     </details>
                 </div>
@@ -898,7 +900,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
-                            <button class="view-btn" onclick="openDrawer('Specimen'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Specimen" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">7 samples</span>
                         </summary>
                         <div class="tree-children">
@@ -920,7 +922,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▶ 📊</span>
                             Observation
-                            <button class="view-btn" onclick="openDrawer('Observation'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Observation" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">7 Observations</span>
                         </summary>
                         <div class="tree-children" style="padding-top: 0;">
@@ -968,7 +970,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▼ 🧪</span>
                             Specimen
-                            <button class="view-btn" onclick="openDrawer('Specimen'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Specimen" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">28 samples</span>
                         </summary>
                         <div class="tree-children">
@@ -986,7 +988,7 @@
                         <summary class="tree-summary">
                             <span class="tree-icon">▶ 📊</span>
                             Observation
-                            <button class="view-btn" onclick="openDrawer('Observation'); event.preventDefault();">View Resource</button>
+                            <button class="view-btn" data-drawer="Observation" data-drawer-prevent="">View Resource</button>
                             <span class="tree-badge green">189 Observations</span>
                         </summary>
                     </details>
@@ -1160,11 +1162,11 @@
     
 
     <!-- Drawer Overlay -->
-    <div class="drawer-overlay" id="drawer-overlay" onclick="closeDrawer()"></div>
+    <div class="drawer-overlay" id="drawer-overlay" data-action="close-drawer"></div>
     <div class="drawer" id="resource-drawer">
         <div class="drawer-header">
             <h3 id="drawer-title">Resource Detail</h3>
-            <button class="drawer-close" onclick="closeDrawer()">×</button>
+            <button class="drawer-close" data-action="close-drawer">×</button>
         </div>
         <div class="drawer-content" id="drawer-content">
             <!-- Dynamic content injected by JS -->
