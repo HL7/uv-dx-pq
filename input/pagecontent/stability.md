@@ -75,7 +75,7 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
 <tr><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;"><a href="StructureDefinition-Organization-drug-pq.html">Organization</a></td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">The site that performed the testing</td><td style="padding:9px 12px; border:1px solid #d0d0d0; vertical-align:top;">&ndash;</td></tr>
 </tbody></table>
 
-### Examples and showcase
+### Examples
 
 <!-- DRUG PRODUCT SECTION -->
 <div style="margin-bottom:48px;">
@@ -83,29 +83,9 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
   
   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
     
-    <!-- Right Column: Interactive Showcase & Examples -->
+    <!-- Source documents -->
     <div style="display:flex; flex-direction:column; gap:16px;">
       
-      <!-- Feature Card: HTML Showcase -->
-      <div style="background:linear-gradient(135deg,#eff6ff,#f0fdf4); border:1px solid #bfdbfe; border-radius:10px; padding:24px; position:relative; overflow:hidden;">
-        <div style="font-size:2em; margin-bottom:12px;">📈</div>
-        <h3 style="font-size:1.15em; font-weight:800; color:#1e40af; margin-bottom:8px; margin-top:0;">Interactive Showcase</h3>
-        <p style="font-size:.85em; color:#1e3a8a; line-height:1.6; margin-bottom:16px;">
-          Experience how computable FHIR quality data can be dynamically rendered into premium, human-readable stability reports with trend visualizations and protocol matrices.
-        </p>
-        <a href="pqi-module3-showcase/stability-product.html" target="_blank" style="display:inline-block; background:#2563eb; color:#fff; padding:10px 20px; border-radius:6px; font-weight:600; font-size:.9em; text-decoration:none;">View Product Showcase &rarr;</a>
-      </div>
-
-      <!-- Feature Card: Authoring Template -->
-      <div style="background:linear-gradient(135deg,#ecfeff,#eff6ff); border:1px solid #a5f3fc; border-radius:10px; padding:24px;">
-        <div style="font-size:2em; margin-bottom:12px;">📝</div>
-        <h3 style="font-size:1.15em; font-weight:800; color:#0e7490; margin-bottom:8px; margin-top:0;">Bundle Authoring Template</h3>
-        <p style="font-size:.85em; color:#155e75; line-height:1.6; margin-bottom:16px;">
-          A guided, business-friendly form that assembles a compliant Bundle-drug-stability-pq package and exports FHIR R5 JSON. Every field is mapped to its CTD section (3.2.P.8.x), with a paper/PDF dossier view for CMC reviewers.
-        </p>
-        <a href="pqi-module3-showcase/stability-template-mockup.html" target="_blank" style="display:inline-block; background:#0e7490; color:#fff; padding:10px 20px; border-radius:6px; font-weight:600; font-size:.9em; text-decoration:none;">Open Authoring Template &rarr;</a>
-      </div>
-
       <!-- Card: Raw Data Examples -->
       <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:20px;">
         <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Source documents</h3>
@@ -130,19 +110,9 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
   
   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
     
-    <!-- Right Column: Interactive Showcase & Examples -->
+    <!-- Source documents -->
     <div style="display:flex; flex-direction:column; gap:16px;">
       
-      <!-- Feature Card: HTML Showcase -->
-      <div style="background:linear-gradient(135deg,#ecfdf5,#f0fdf4); border:1px solid #a7f3d0; border-radius:10px; padding:24px; position:relative; overflow:hidden;">
-        <div style="font-size:2em; margin-bottom:12px;">🧪</div>
-        <h3 style="font-size:1.15em; font-weight:800; color:#065f46; margin-bottom:8px; margin-top:0;">Interactive Showcase</h3>
-        <p style="font-size:.85em; color:#064e3b; line-height:1.6; margin-bottom:16px;">
-          View the high-fidelity presentation of Drug Substance stability testing, featuring animated impurity trend charts and automated limits validation.
-        </p>
-        <a href="pqi-module3-showcase/stability-substance.html" target="_blank" style="display:inline-block; background:#10b981; color:#fff; padding:10px 20px; border-radius:6px; font-weight:600; font-size:.9em; text-decoration:none;">View Substance Showcase &rarr;</a>
-      </div>
-
       <!-- Card: Raw Data Examples -->
       <div style="background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:20px;">
         <h3 style="font-size:1em; font-weight:700; color:#111827; margin-bottom:12px; margin-top:0;">Source documents</h3>
@@ -317,8 +287,8 @@ Headings are coded with the [CTD section CodeSystem](CodeSystem-ctd-section-pq.h
     </p>
     <table style="font-size:.82em; width:100%; border-collapse:collapse; background:#fff; border-radius:6px; overflow:hidden; border:1px solid #e5e7eb;">
       <tr style="border-bottom:1px solid #e5e7eb;">
-        <td style="padding:8px 12px; font-weight:600; color:#7c3aed; width:30%;">HTML Showcase</td>
-        <td style="padding:8px 12px; color:#4b5563;">Transform the Bundle JSON/XML into a human-readable stability report with trend charts, protocol matrices, and results tables — <a href="pqi-module3-showcase/stability-product.html">see live example</a>.</td>
+        <td style="padding:8px 12px; font-weight:600; color:#7c3aed; width:30%;">HTML report</td>
+        <td style="padding:8px 12px; color:#4b5563;">Transform the Bundle JSON/XML into a human-readable stability report with trend charts, protocol matrices, and results tables.</td>
       </tr>
       <tr>
         <td style="padding:8px 12px; font-weight:600; color:#7c3aed;">FHIR R5 API</td>
